@@ -59,7 +59,7 @@ Run at the end of the scaffold on a clean tree:
 |---|---|
 | `pnpm run validate` (selfcitations:check, parity, counts:check, inventory:check, manifest:check, csl:check, verify) | exit 0 — `csl:check` skips while `citation.csl.json` does not exist |
 | `pnpm run verify` = `type-check` + `test:build` | exit 0 — 32 node:test cases |
-| `pnpm run build` | **blocked**, for two reasons that are both open work: (1) the citation sync refuses to run while `citation.csl.json` is missing, which is the citation wave; (2) the three `\includegraphics` targets are not in the round. `fig_background.pdf` and `fig_levels_clock.pdf` exist in the sibling `05-kk-golden-throat/images/` (the figures of work 9, cited here as `art9`); `anamorfosis_cabezas_vector.pdf` exists nowhere in the family tree or in the operator's downloads, and the plate it names (Bettini, *Apiaria*, via `antiquus2026`) is the only one still to be sourced. |
+| `pnpm run build` | **blocked**, for two reasons that are both open work: (1) the citation sync refuses to run while `citation.csl.json` is missing, which is the citation wave; (2) one of the three `\includegraphics` targets is not in any tree. `fig_background.pdf` and `fig_levels_clock.pdf` — the figures of work 9, cited here as `art9` — were carried byte-identical from the sibling `05-kk-golden-throat/images/` and the preamble resolves them through `\graphicspath{{images/}}` (commit `feat(figures)`); `anamorfosis_cabezas_vector.pdf` exists nowhere in the family tree or in the operator's downloads, and the plate it names (Bettini, *Apiaria*, via `antiquus2026`) is the only asset still to be sourced. |
 
 ## Open, in order
 
@@ -67,8 +67,9 @@ Run at the end of the scaffold on a clean tree:
    against Crossref through donsetch, then `CIT-001` (the 40 keys the
    sibling `06-law-instrument` already carries are imported from its
    verified records rather than re-derived).
-2. **Figure asset** — `anamorfosis_cabezas_vector.pdf` (and the decision
-   to carry the two work-9 figures from `05-kk-golden-throat`).
+2. **Figure asset** — `anamorfosis_cabezas_vector.pdf`, the only
+   `\includegraphics` target no tree carries (the two work-9 figures
+   landed with the `feat(figures)` commit).
 3. **Class conversion** — `article` → amsart with biblatex and
    `\printbibliography`, which also retires the local `\keywords` macro
    (the `MRG-001` wave of this repository; nothing applied yet).
