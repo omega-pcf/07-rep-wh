@@ -407,7 +407,9 @@
     },
     "container-title": "Physical Review Letters",
     "volume": "96",
-    "page": "181602"
+    "page": "181602",
+    "DOI": "10.1103/PhysRevLett.96.181602",
+    "URL": "https://doi.org/10.1103/PhysRevLett.96.181602"
   },
   {
     "id": "swingle2012",
@@ -1057,7 +1059,9 @@
     },
     "container-title": "Reviews of Modern Physics",
     "volume": "85",
-    "page": "1491-1540"
+    "page": "1491-1540",
+    "DOI": "10.1103/RevModPhys.85.1491",
+    "URL": "https://doi.org/10.1103/RevModPhys.85.1491"
   },
   {
     "id": "dorst2003",
@@ -2093,8 +2097,9 @@
       ]
     },
     "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/1903.11115",
-    "note": "arXiv:1903.11115"
+    "note": "arXiv:1903.11115",
+    "DOI": "10.48550/arXiv.1903.11115",
+    "URL": "https://doi.org/10.48550/arXiv.1903.11115"
   },
   {
     "id": "viviani1654",
@@ -2206,7 +2211,9 @@
     "container-title": "The Routledge Companion to Design Research",
     "publisher": "Routledge",
     "publisher-place": "London",
-    "page": "262-276"
+    "page": "262-276",
+    "DOI": "10.4324/9781315758466-25",
+    "URL": "https://doi.org/10.4324/9781315758466-25"
   },
   {
     "id": "munsell1905",
@@ -2527,7 +2534,9 @@
     "container-title": "Annals of Mathematics",
     "volume": "37",
     "issue": "1",
-    "page": "116-229"
+    "page": "116-229",
+    "DOI": "10.2307/1968693",
+    "URL": "https://doi.org/10.2307/1968693"
   },
   {
     "id": "clpw2023",
@@ -2772,8 +2781,9 @@
       ]
     },
     "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/hep-th/0106109",
-    "note": "arXiv:hep-th/0106109"
+    "note": "arXiv:hep-th/0106109",
+    "DOI": "10.48550/arXiv.hep-th/0106109",
+    "URL": "https://doi.org/10.48550/arXiv.hep-th/0106109"
   },
   {
     "id": "lyr2026",
@@ -4135,8 +4145,9 @@
       ]
     },
     "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/hep-th/0302219",
-    "note": "arXiv:hep-th/0302219"
+    "note": "arXiv:hep-th/0302219",
+    "DOI": "10.48550/arXiv.hep-th/0302219",
+    "URL": "https://doi.org/10.48550/arXiv.hep-th/0302219"
   },
   {
     "id": "desargues1639",
