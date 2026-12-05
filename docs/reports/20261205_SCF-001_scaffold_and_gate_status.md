@@ -59,17 +59,23 @@ Run at the end of the scaffold on a clean tree:
 |---|---|
 | `pnpm run validate` (selfcitations:check, parity, counts:check, inventory:check, manifest:check, csl:check, verify) | exit 0 — `csl:check` skips while `citation.csl.json` does not exist |
 | `pnpm run verify` = `type-check` + `test:build` | exit 0 — 32 node:test cases |
-| `pnpm run build` | **blocked**, for two reasons that are both open work: (1) the citation sync refuses to run while `citation.csl.json` is missing, which is the citation wave; (2) one of the three `\includegraphics` targets is not in any tree. `fig_background.pdf` and `fig_levels_clock.pdf` — the figures of work 9, cited here as `art9` — were carried byte-identical from the sibling `05-kk-golden-throat/images/` and the preamble resolves them through `\graphicspath{{images/}}` (commit `feat(figures)`); `anamorfosis_cabezas_vector.pdf` exists nowhere in the family tree or in the operator's downloads, and the plate it names (Bettini, *Apiaria*, via `antiquus2026`) is the only asset still to be sourced. |
+| `pnpm run build` | **citation wave pending**: the citation sync refuses to run while `citation.csl.json` does not exist. The three `\includegraphics` targets now resolve: `fig_background.pdf` and `fig_levels_clock.pdf` — the figures of work 9, cited here as `art9` — were carried byte-identical from the sibling `05-kk-golden-throat/images/` (sha256 `faac0307…` and `44c77277…`), and `anamorfosis_cabezas_vector.pdf` was taken from the page the caption itself cites (`antiquus2026`, `anamorfosis-2.jpg`, 561×403, downloaded 2026-12-05) because the round shipped no figure file and no tree of the family carries it — a PROVISIONAL stand-in, to be replaced by the author's own file if he ships one, and low-resolution at `\textwidth` (~86 dpi). The preamble resolves all three through `\graphicspath{{images/}}`. |
 
 ## Open, in order
 
-1. **Citations** — 179 records into `citation.csl.json`, each confirmed
-   against Crossref through donsetch, then `CIT-001` (the 40 keys the
-   sibling `06-law-instrument` already carries are imported from its
-   verified records rather than re-derived).
-2. **Figure asset** — `anamorfosis_cabezas_vector.pdf`, the only
-   `\includegraphics` target no tree carries (the two work-9 figures
-   landed with the `feat(figures)` commit).
+1. **Citations** — records into `citation.csl.json`, each confirmed
+   against Crossref through donsetch, then `CIT-001`. Status at this
+   revision: 150 of the 179 keys are in the file and green against the
+   schema (`csl:check`, 0 errors, 0 warnings); a 29-key gap fill and a
+   15-record DOI-gap check are running. Of the 150, the 31 keys the
+   sibling `06-law-instrument` also carries were compared record by
+   record against its verified set — 17 identical but for the
+   `citation-key`, 14 richer or retargeted to this manuscript's own
+   bibitem, one regression found and queued (`saad2019` lost the arXiv
+   DOI its sibling record carries).
+2. **Figure asset** — resolved as recorded above: the plate was taken
+   from the cited page and stands in provisionally; the author's own
+   vectorized file replaces it on sight.
 3. **Class conversion** — `article` → amsart with biblatex and
    `\printbibliography`, which also retires the local `\keywords` macro
    (the `MRG-001` wave of this repository; nothing applied yet).
