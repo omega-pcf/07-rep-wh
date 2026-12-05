@@ -100,3 +100,4 @@ evidence and the method.>
 | id | title | status | date | file |
 |---|---|---|---|---|
 | `SCF-001` | Scaffold of 07-rep-wh: donor, method, layout and gate status | applied | 2026-12-05 | [20261205_SCF-001_scaffold_and_gate_status.md](20261205_SCF-001_scaffold_and_gate_status.md) |
+| `CIT-001` | The 179 reference records of `citation.csl.json` and their per-row verification | applied | 2026-12-05 | [20261205_CIT-001_179_record_verification.md](20261205_CIT-001_179_record_verification.md) |
