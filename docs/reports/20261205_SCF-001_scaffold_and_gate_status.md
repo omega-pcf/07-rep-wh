@@ -63,16 +63,10 @@ Run at the end of the scaffold on a clean tree:
 
 ## Open, in order
 
-1. **Citations** — records into `citation.csl.json`, each confirmed
-   against Crossref through donsetch, then `CIT-001`. Status at this
-   revision: 150 of the 179 keys are in the file and green against the
-   schema (`csl:check`, 0 errors, 0 warnings); a 29-key gap fill and a
-   15-record DOI-gap check are running. Of the 150, the 31 keys the
-   sibling `06-law-instrument` also carries were compared record by
-   record against its verified set — 17 identical but for the
-   `citation-key`, 14 richer or retargeted to this manuscript's own
-   bibitem, one regression found and queued (`saad2019` lost the arXiv
-   DOI its sibling record carries).
+1. **Citations** — closed the same day: 179 records in
+   `citation.csl.json`, green against the schema, the seven DOIs of the
+   gap pass applied, and the whole verification recorded per row in
+   [`CIT-001`](20261205_CIT-001_179_record_verification.md).
 2. **Figure asset** — resolved as recorded above: the plate was taken
    from the cited page and stands in provisionally; the author's own
    vectorized file replaces it on sight.
