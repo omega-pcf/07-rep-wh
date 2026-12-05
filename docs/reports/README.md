@@ -101,3 +101,4 @@ evidence and the method.>
 |---|---|---|---|---|
 | `SCF-001` | Scaffold of 07-rep-wh: donor, method, layout and gate status | applied | 2026-12-05 | [20261205_SCF-001_scaffold_and_gate_status.md](20261205_SCF-001_scaffold_and_gate_status.md) |
 | `CIT-001` | The 179 reference records of `citation.csl.json` and their per-row verification | applied | 2026-12-05 | [20261205_CIT-001_179_record_verification.md](20261205_CIT-001_179_record_verification.md) |
+| `RND-001` | Receipt of the complete provenance (`build_articulo_presentacion_v1_en.zip`) and of the figure assets | applied | 2026-12-05 | [20261205_RND-001_complete_provenance_and_figure_assets.md](20261205_RND-001_complete_provenance_and_figure_assets.md) |

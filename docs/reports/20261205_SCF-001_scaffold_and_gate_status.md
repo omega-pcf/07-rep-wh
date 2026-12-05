@@ -67,9 +67,11 @@ Run at the end of the scaffold on a clean tree:
    `citation.csl.json`, green against the schema, the seven DOIs of the
    gap pass applied, and the whole verification recorded per row in
    [`CIT-001`](20261205_CIT-001_179_record_verification.md).
-2. **Figure asset** — resolved as recorded above: the plate was taken
-   from the cited page and stands in provisionally; the author's own
-   vectorized file replaces it on sight.
+2. **Figure asset** — **Superseded (2026-12-05):** the complete
+   provenance delivered all three figures, the plate from the cited page
+   was replaced by the round's own vector plate, and the two figures
+   carried from `05-kk-golden-throat` by this round's renders — see
+   [`RND-001`](20261205_RND-001_complete_provenance_and_figure_assets.md).
 3. **Class conversion** — `article` → amsart with biblatex and
    `\printbibliography`, which also retires the local `\keywords` macro
    (the `MRG-001` wave of this repository; nothing applied yet).
