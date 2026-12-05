@@ -1,0 +1,36 @@
+{
+ "ronda": 3,
+ "fecha": "2026-10-30",
+ "fuente_candidatos": "sintagmas >=2 docs en registros P de r2 y rC (título, resumen, palabras clave)",
+ "filtro": {
+  "retenidos_para_prueba": [
+   "measure problem (vacío)",
+   "theory of everything (metodológica)",
+   "unity of science (metodológica)",
+   "interpretation of quantum mechanics (ontológica)",
+   "research funding (formativa)"
+  ],
+  "excluidos": "cubiertos por semillas (string landscape, vacuum selection, swampland conjecture, empirical testability, falsifiability, physical reality, many-worlds, physics community, theoretical equivalence), técnicos (de Sitter, type IIB, weak gravity conjecture, flux vacua, discrete spacetime, wave function collapse), genéricos o fragmentos"
+ },
+ "incremento_revista": {
+  "theory of everything": 75,
+  "unity of science": 0,
+  "measure problem": 3,
+  "interpretation of quantum mechanics": 20,
+  "research funding": 0
+ },
+ "muestras": {
+  "theory of everything": "4/20 P",
+  "measure problem": "1/3 P (censo)",
+  "interpretation of quantum mechanics": "3/20 P (censo)"
+ },
+ "saturacion": {
+  "seleccion_vacio": "+1 / 433 = 0,2 % satura",
+  "ontologica": "+3 / 132 = 2,3 % satura",
+  "formativa": "sin candidatos retenidos: satura",
+  "metodologica": "theory of everything +15 / 180 = 8,3 % no satura: ronda 4 (última)",
+  "metafisica": "satura (r2)",
+  "epistemologica": "satura (r2)",
+  "representacional": "satura (r2)"
+ }
+}

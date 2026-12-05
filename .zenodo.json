@@ -1,0 +1,900 @@
+{
+  "title": "The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity",
+  "description": "Could the resolution of the problems of quantum gravity be hindered by the man-with-a-hammer syndrome? That is, could it be the representational limitations of the mathematical tools the discipline uses that make its problems hard to solve? In this article we review the relevant literature qualitatively and quantitatively, and we outline a research program supported by preliminary evidence. The procedure and the data are published so that the analysis can be reproduced.",
+  "version": "0.2.1",
+  "publication_date": "2026-12-05",
+  "creators": [
+    {
+      "name": "González García, Jorge Armando",
+      "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico",
+      "orcid": "0009-0000-2845-5486"
+    },
+    {
+      "name": "González García, Víctor Manuel",
+      "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico",
+      "orcid": "0009-0009-0935-2954"
+    },
+    {
+      "name": "Dressler Pérez, Itzel Marion",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "García Ordóñez, Luz María",
+      "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+    }
+  ],
+  "keywords": [
+    "Quantum gravity",
+    "String theory",
+    "Representation",
+    "Critical realism",
+    "Epistemic fallacy",
+    "Law of the instrument",
+    "Kant",
+    "Digital humanities"
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "eng",
+  "doi": "10.5281/zenodo.24850819",
+  "references": [
+    "'t Hooft, G. (1993). Dimensional reduction in quantum gravity. arXiv. https://doi.org/10.48550/arXiv.gr-qc/9310026 https://arxiv.org/abs/gr-qc/9310026",
+    "Al-Amoudi, I. (2007). Redrawing Foucault's Social Ontology. Organization. 14(4), 543-563. https://doi.org/10.1177/1350508407078052",
+    "Al-Amoudi, I.; O'Mahoney, J. (2015). Ontology: Philosophical discussions and implications for organization studies. The Routledge Companion to Philosophy in Organization Studies., 15–32.",
+    "Altland, A.; Zirnbauer, M. R. (1997). Nonstandard symmetry classes in mesoscopic normal-superconducting hybrid structures. Physical Review B. 55(2), 1142–1161. https://doi.org/10.1103/PhysRevB.55.1142",
+    "Archer, M. S. (1988). Culture and Agency: The Place of Culture in Social Theory. Cambridge University Press.",
+    "Archer, M.; Bhaskar, R.; Collier, A.; Lawson, T.; Norrie, A. (1998). Critical Realism: Essential Readings. Routledge.",
+    "Artin, M.; Grothendieck, A.; Verdier, J.-L. (1972). Théorie des topos et cohomologie étale des schémas (SGA 4). Springer.",
+    "Associate Editors of Mathematical Reviews and zbMATH (2020). MSC2020: Mathematics Subject Classification System. American Mathematical Society and FIZ Karlsruhe.",
+    "Baez, J. C. (2002). The octonions. Bulletin of the AMS. 39(2), 145–205. https://doi.org/10.1090/S0273-0979-01-00934-X",
+    "Banks, T.; Fischler, W.; Shenker, S. H.; Susskind, L. (1997). M theory as a matrix model: A conjecture. Physical Review D. 55(8), 5112–5128. https://doi.org/10.1103/PhysRevD.55.5112",
+    "Bao, N.; Penington, G.; Sorce, J.; Wall, A. C. (2019). Beyond toy models: Distilling tensor networks in full AdS/CFT. JHEP. 2019(11), 069. https://doi.org/10.1007/JHEP11(2019)069",
+    "Barrow, J. D. (2011). Gödel and Physics. Kurt Gödel and the Foundations of Mathematics: Horizons of Truth., 255–276. https://doi.org/10.1017/CBO9780511974236.014",
+    "Barthes, R. (1953). Le degré zéro de l'écriture. Seuil.",
+    "Batterman, R. W.; Rice, C. C. (2014). Minimal model explanations. Philosophy of Science. 81(3), 349–376. https://doi.org/10.1086/676677",
+    "Bedini, S. A. (1997). The Pope's Elephant. Carcanet.",
+    "Benacerraf, P. (1965). What numbers could not be. The Philosophical Review. 74(1), 47–73. https://doi.org/10.2307/2183530",
+    "Bender, E. M.; Gebru, T.; McMillan-Major, A.; Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big?. Proceedings of FAccT '21., 610–623. https://doi.org/10.1145/3442188.3445922",
+    "Benioff, P. A. (1976). Models of Zermelo Frankel set theory as carriers for the mathematics of physics. I and II. Journal of Mathematical Physics. 17(5), 618–628 and 629. https://doi.org/10.1063/1.522953",
+    "Benton, T. (1998). Realism and social science: Some comments on Roy Bhaskar's The Possibility of Naturalism. Critical Realism: Essential Readings., 297–312.",
+    "Berry, M. V.; Keating, J. P. (1999). The Riemann zeros and eigenvalue asymptotics. SIAM Review. 41(2), 236–266. https://doi.org/10.1137/S0036144598347497",
+    "Bhaskar, R. (2008). A Realist Theory of Science. Routledge.",
+    "Boecio (1867). De institutione arithmetica libri duo. Teubner.",
+    "Boehm, B. W. (1988). A spiral model of software development and enhancement. Computer. 21(5), 61–72. https://doi.org/10.1109/2.59",
+    "Borger, J. (2009). Λ-rings and the field with one element. arXiv. https://doi.org/10.48550/arXiv.0906.3146 https://arxiv.org/abs/0906.3146",
+    "Bott, R.; Milnor, J. (1958). On the parallelizability of the spheres. Bull. AMS. 64(3), 87–89. https://doi.org/10.1090/S0002-9904-1958-10166-4",
+    "Bousso, R.; Susskind, L. (2012). Multiverse interpretation of quantum mechanics. Phys. Rev. D. 85, 045007. https://doi.org/10.1103/PhysRevD.85.045007",
+    "Cantor, G. (1895). Beiträge zur Begründung der transfiniten Mengenlehre. Mathematische Annalen. 46(4), 481–512. https://doi.org/10.1007/BF02124929",
+    "Cao, T. Y. (2006). Structural realism and quantum gravity. The Structural Foundations of Quantum Gravity., 40–52. https://doi.org/10.1093/acprof:oso/9780199269693.003.0002",
+    "Caramello, O. (2018). Theories, Sites, Toposes: Relating and Studying Mathematical Theories through Topos-Theoretic “Bridges”. Oxford University Press.",
+    "Carlson, J.; Jaffe, A.; Wiles, A. (2006). The Millennium Prize Problems. Clay Mathematics Institute and American Mathematical Society.",
+    "Cassirer, E. (1910). Substanzbegriff und Funktionsbegriff. Bruno Cassirer.",
+    "Chartier, R. (1989). Le monde comme représentation. Annales. Histoire, Sciences Sociales. 44(6), 1505–1520. https://doi.org/10.3406/ahess.1989.283667",
+    "Coleman, S.; Mandula, J. (1967). All possible symmetries of the S matrix. Physical Review. 159(5), 1251–1256. https://doi.org/10.1103/PhysRev.159.1251",
+    "Collier, A. (1998). Stratified explanation and Marx's conception of history. Critical Realism: Essential Readings.",
+    "Connes, A. (1999). Trace formula in noncommutative geometry and the zeros of the Riemann zeta function. Selecta Mathematica. 5(1), 29–106. https://doi.org/10.1007/s000290050042",
+    "Connes, A.; Consani, C. (2010). Schemes over 𝔽₁ and zeta functions. Compositio Mathematica. 146(6), 1383–1415. https://doi.org/10.1112/S0010437X09004692",
+    "Connes, A.; Douglas, M. R.; Schwarz, A. (1998). Noncommutative geometry and Matrix theory. JHEP. 1998(02), 003. https://doi.org/10.1088/1126-6708/1998/02/003",
+    "Cotler, J. S.; Gur-Ari, G.; Hanada, M.; Polchinski, J.; Saad, P.; Shenker, S. H.; Stanford, D.; Streicher, A.; Tezuka, M. (2017). Black holes and random matrices. JHEP. 2017(5), 118. https://doi.org/10.1007/JHEP05(2017)118",
+    "Crowther, K. (2014). Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity.",
+    "Cubitt, T. S.; Pérez-García, D.; Wolf, M. M. (2015). Undecidability of the spectral gap. Nature. 528(7581), 207–211. https://doi.org/10.1038/nature16059",
+    "D'Hoker, E.; Phong, D. H. (1988). The geometry of string perturbation theory. Reviews of Modern Physics. 60(4), 917–1065. https://doi.org/10.1103/RevModPhys.60.917",
+    "D'Ignazio, C.; Klein, L. F. (2020). Data Feminism. MIT Press.",
+    "Dardashti, R.; Dawid, R.; Thébault, K. (2019). Why Trust a Theory?. Cambridge University Press. https://doi.org/10.1017/9781108671224",
+    "Dardashti, R.; Hartmann, S.; Thébault, K.; Winsberg, E. (2019). Hawking radiation and analogue experiments: A Bayesian analysis. Studies in History and Philosophy of Modern Physics. 67, 1–11. https://doi.org/10.1016/j.shpsb.2019.04.004",
+    "Dardashti, R.; Thébault, K. P. Y.; Winsberg, E. (2017). Confirmation via analogue simulation: What dumb holes could tell us about gravity. The British Journal for the Philosophy of Science. 68(1), 55–89. https://doi.org/10.1093/bjps/axv010",
+    "Dawid, R. (2013). String Theory and the Scientific Method. Cambridge University Press. https://doi.org/10.1017/CBO9781139342513",
+    "De Clerck, M.; Hartnoll, S. A.; Yang, M. (2025). Wheeler–DeWitt wavefunctions for 5d BKL dynamics, automorphic L-functions and complex primon gases. arXiv. https://arxiv.org/abs/2507.08788",
+    "De Haro, S. (2017). Dualities and emergent gravity: Gauge/gravity duality. Studies in History and Philosophy of Modern Physics. 59, 109–125. https://doi.org/10.1016/j.shpsb.2015.08.004",
+    "De Haro, S.; Butterfield, J. (2018). A schema for duality, illustrated by bosonization. Foundations of Mathematics and Physics One Century After Hilbert., 305–376. https://doi.org/10.1007/978-3-319-64813-2_12",
+    "Deligne, P. (1974). La conjecture de Weil. I. Publications Mathématiques de l'IHÉS. 43, 273–307. https://doi.org/10.1007/BF02684373",
+    "Deligne, P.; Mumford, D. (1969). The irreducibility of the space of curves of given genus. Publications Mathématiques de l'IHÉS. 36, 75–109. https://doi.org/10.1007/BF02684599",
+    "Descartes, R. (1637). Discours de la méthode pour bien conduire sa raison, et chercher la vérité dans les sciences. Ian Maire.",
+    "Dickens, P. G. (2011). Society, subjectivity and the cosmos. Journal of Critical Realism. 10(1), 5–35. https://doi.org/10.1558/jcr.v10i1.5",
+    "Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. Proceedings of the Royal Society of London A. 133(821), 60–72. https://doi.org/10.1098/rspa.1931.0130",
+    "Döring, A.; Isham, C. J. (2008). A topos foundation for theories of physics: I. Formal languages for physics. Journal of Mathematical Physics. 49(5), 053515. https://doi.org/10.1063/1.2883740",
+    "Drucker, J. (2011). Humanities approaches to graphical display. Digital Humanities Quarterly. 5(1). https://doi.org/10.63744/r4ysrh7ae534",
+    "Dürer, A. (1515). Rhinocerus [woodcut].",
+    "Dürer, A. (1525). Underweysung der Messung mit dem Zirckel und Richtscheyt. Nuremberg.",
+    "Dürer, A. (1528). Vier Bücher von menschlicher Proportion. Nuremberg.",
+    "Dyson, F. J. (1962). The Threefold Way. Algebraic Structure of Symmetry Groups and Ensembles in Quantum Mechanics. Journal of Mathematical Physics. 3, 1199–1215. https://doi.org/10.1063/1.1703863",
+    "Ellis, G.; Silk, J. (2014). Scientific method: Defend the integrity of physics. Nature. 516, 321–323. https://doi.org/10.1038/516321a",
+    "Elvang, H.; Herderschee, A.; Morales, R. (2026). String theory from maximal supersymmetry. arXiv. https://arxiv.org/abs/2601.11705",
+    "Encyclopaedia Britannica (2026). Physics. Encyclopaedia Britannica. https://www.britannica.com/science/physics-science",
+    "Fleck, L. (1935). Entstehung und Entwicklung einer wissenschaftlichen Tatsache. Schwabe.",
+    "Fletcher, A. J. (2020). Critical realism: Philosophical and methodological considerations. Qualitative Analysis: Eight Approaches for the Social Sciences., 173–194. https://doi.org/10.4135/9781529721263.n9",
+    "Foucault, M. (1966). Les mots et les choses. Gallimard.",
+    "Foucault, M. (1969). L'archéologie du savoir. Gallimard.",
+    "Foucault, M. (1975). Surveiller et punir. Naissance de la prison. Gallimard.",
+    "Foucault, M. (1984). What is Enlightenment?. The Foucault Reader., 32–50.",
+    "Frege, G. (1884). Die Grundlagen der Arithmetik. Koebner.",
+    "French, S.; Saatsi, J. (2006). Realism about structure: The semantic view and nonlinguistic representations. Philosophy of Science. 73(5), 548–559. https://doi.org/10.1086/518325",
+    "Freund, P. G. O.; Witten, E. (1987). Adelic string amplitudes. Physics Letters B. 199(2), 191–194. https://doi.org/10.1016/0370-2693(87)91357-8",
+    "Friedman, M. (2001). Dynamics of Reason. CSLI.",
+    "Friedman, M. (2002). Kant, Kuhn, and the rationality of science. Philosophy of Science. 69(2), 171–190. https://doi.org/10.1086/341048",
+    "Frigg, R.; Hartmann, S. (2018). Models in Science. The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/archives/sum2018/entries/models-science/",
+    "Frigg, R.; Hartmann, S. (2025). Models in Science. The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/models-science/",
+    "Frigg, R.; Nguyen, J. (2020). Modelling Nature: An Opinionated Introduction to Scientific Representation. Springer. https://doi.org/10.1007/978-3-030-45153-0",
+    "Frigg, Roman; Nguyen, James (2026). Scientific Representation. https://plato.stanford.edu/entries/scientific-representation/",
+    "Frobenius, F. G. (1878). Über lineare Substitutionen und bilineare Formen. Journal für die reine und angewandte Mathematik. 84, 1–63. https://doi.org/10.1515/crll.1878.84.1",
+    "Fulton, W.; Harris, J. (1991). Representation Theory: A First Course. Springer. https://doi.org/10.1007/978-1-4612-0979-9",
+    "Fumagalli, R. (2016). Why we cannot learn from minimal models. Erkenntnis. 81(3), 433–455. https://doi.org/10.1007/s10670-015-9749-7",
+    "Gelfert, A. (2016). How to Do Science with Models. Springer. https://doi.org/10.1007/978-3-319-27954-1",
+    "Gelfert, A. (2019). Probing possibilities: Toy models, minimal models, and exploratory models. Model-Based Reasoning in Science and Technology., 3–19. https://doi.org/10.1007/978-3-030-32722-4_1",
+    "Gibbard, A.; Varian, H. R. (1978). Economic models. The Journal of Philosophy. 75(11), 664–677. https://doi.org/10.5840/jphil1978751111",
+    "Ginzburg, C. (1993). Microhistory: Two or three things that I know about it. Critical Inquiry. 20(1), 10–35. https://doi.org/10.1086/448699",
+    "Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. Monatsh. Math. Phys. 38, 173–198. https://doi.org/10.1007/bf01700692",
+    "González, J. et al. (). Articles of the program (OZ, HPPS, CR, CW6, Fun).",
+    "Grüne-Yanoff, T. (2009). Learning from minimal economic models. Erkenntnis. 70(1), 81–99. https://doi.org/10.1007/s10670-008-9138-6",
+    "Grüninger, M.; Fox, M. S. (1995). Methodology for the design and evaluation of ontologies. IJCAI Workshop on Basic Ontological Issues in Knowledge Sharing.",
+    "Gubser, S. S.; Knaute, J.; Parikh, S.; Samberg, A.; Witaszczyk, P. (2017). p-adic AdS/CFT. Communications in Mathematical Physics. 352(3), 1019–1059. https://doi.org/10.1007/s00220-016-2813-6",
+    "Haag, R.; Łopuszański, J. T.; Sohnius, M. (1975). All possible generators of supersymmetries of the S-matrix. Nuclear Physics B. 88(2), 257–274. https://doi.org/10.1016/0550-3213(75)90279-5",
+    "Hacking, I. (1983). Representing and Intervening. Cambridge University Press. https://doi.org/10.1017/cbo9780511814563",
+    "Haraway, D. (1988). Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective. Feminist Studies. 14(3), 575–599. https://doi.org/10.2307/3178066",
+    "Harding, S. (1987). Introduction: Is there a feminist method?. Feminism and Methodology., 1–14.",
+    "Harré, R.; Madden, E. H. (1998). Conceptual and natural necessity. Critical Realism: Essential Readings., 104–119.",
+    "Hartmann, S. (1995). Models as a tool for theory construction: Some strategies of preliminary physics. Theories and Models in Scientific Processes., 49–67. https://doi.org/10.1163/9789004457430_006",
+    "Hartnoll, S. A.; Yang, M. (2025). The conformal primon gas at the end of time. JHEP. 2025(07), 281. https://doi.org/10.1007/jhep07(2025)281",
+    "Hawking, S. W. (2002). Gödel and the End of Physics. https://www.damtp.cam.ac.uk/events/strings02/dirac/hawking.html",
+    "Heemskerk, I.; Penedones, J.; Polchinski, J.; Sully, J. (2009). Holography from conformal field theory. JHEP. 2009(10), 079. https://doi.org/10.1088/1126-6708/2009/10/079",
+    "Heidelberger, M. (2007). From neo-Kantianism to critical realism: Space and the mind-body problem in Riehl and Schlick. Perspectives on Science. 15(1), 26–48. https://doi.org/10.1162/posc.2007.15.1.26",
+    "Hermite, C. (1858). Sur la résolution de l'équation du cinquième degré. Comptes rendus de l'Académie des sciences. 46, 508–515.",
+    "Hessen, J.; Messer, A.; Besteiro, J. (). Teoría del conocimiento. Porrúa.",
+    "Heydeman, M.; Marcolli, M.; Saberi, I. A.; Stoica, B. (2018). Tensor networks, p-adic fields, and algebraic curves: Arithmetic and the AdS₃/CFT₂ correspondence. Advances in Theoretical and Mathematical Physics. 22(1), 93–176. https://doi.org/10.4310/atmp.2018.v22.n1.a4",
+    "Houde, S.; Hill, C. (1997). What do prototypes prototype?. Handbook of Human-Computer Interaction., 367–381. https://doi.org/10.1016/b978-044481862-1.50082-0",
+    "Huerta, J.; Schreiber, U. (2018). M-theory from the superpoint. Lett. Math. Phys. 108(12), 2695–2727. https://doi.org/10.1007/s11005-018-1110-z",
+    "Huggett, N.; Wüthrich, C. (2025). Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity. Oxford University Press. https://doi.org/10.1093/oso/9780198758501.001.0001",
+    "Hurwitz, A. (1898). Über die Composition der quadratischen Formen von beliebig vielen Variabeln. Nachr. Ges. Wiss. Göttingen., 309–316.",
+    "Jaffe, A.; Quinn, F. (1993). “Theoretical mathematics”: Toward a cultural synthesis of mathematics and theoretical physics. Bulletin of the AMS. 29(1), 1–13. https://doi.org/10.1090/s0273-0979-1993-00413-0",
+    "Jaramillo Uribe, J. M. (2014). Realismo estructural y estructuralismo metateórico. Estudios de Filosofía.(50), 171–193. https://doi.org/10.17533/udea.ef.21144",
+    "Joyeux-Prunel, B. (2024). Digital humanities in the era of digital reproducibility: Towards a fairest and post-computational framework. International Journal of Digital Humanities. 6(1), 23–43. https://doi.org/10.1007/s42803-023-00079-6",
+    "Julia, B. (1990). Statistical theory of numbers. Number Theory and Physics., 276–293. https://doi.org/10.1007/978-3-642-75405-0_3",
+    "Kachru, S.; Kallosh, R.; Linde, A.; Trivedi, S. P. (2003). De Sitter vacua in string theory. Physical Review D. 68(4), 046005. https://doi.org/10.1103/physrevd.68.046005",
+    "Kant, I. (1787). Kritik der reinen Vernunft. Johann Friedrich Hartknoch.",
+    "Kant, I. (1790). Kritik der Urteilskraft. Lagarde und Friederich.",
+    "Kaplan, A. (1964). The Conduct of Inquiry: Methodology for Behavioral Science. Chandler.",
+    "Kapustin, A.; Witten, E. (2007). Electric-magnetic duality and the geometric Langlands program. Communications in Number Theory and Physics. 1(1), 1–236. https://doi.org/10.4310/cntp.2007.v1.n1.a1",
+    "Koselleck, R. (1979). Vergangene Zukunft. Suhrkamp.",
+    "Krantz, D. H.; Luce, R. D.; Suppes, P.; Tversky, A. (1971). Foundations of Measurement. Academic Press. I.",
+    "Krippendorff, K. (2004). Content Analysis. Sage.",
+    "Ladyman, J. (1998). What is structural realism?. Stud. Hist. Phil. Sci. 29(3), 409–424. https://doi.org/10.1016/s0039-3681(98)80129-5",
+    "Laporta, S.; Remiddi, E. (1996). The analytical value of the electron (g−2) at order α<sup>3</sup> in QED. Phys. Lett. B. 379(1-4), 283–291. https://doi.org/10.1016/0370-2693(96)00439-x",
+    "Lawson, T. (1998). Economic science without experimentation. Critical Realism: Essential Readings.",
+    "Lawson, T. (2003). Reorienting Economics. Routledge.",
+    "Lawvere, F. W. (1963). Functorial semantics of algebraic theories. Proceedings of the National Academy of Sciences. 50(5), 869–872. https://doi.org/10.1073/pnas.50.5.869",
+    "Lawvere, F. W. (1969). Diagonal arguments and cartesian closed categories. Lecture Notes in Mathematics. 92, 134–145. https://doi.org/10.1007/bfb0080769",
+    "Lawvere, F. W. (1996). Unity and identity of opposites in calculus and physics. Applied Categorical Structures. 4(2-3), 167–174. https://doi.org/10.1007/BF00122250",
+    "Lim, Y.-K.; Stolterman, E.; Tenenberg, J. (2008). The anatomy of prototypes: Prototypes as filters, prototypes as manifestations of design ideas. ACM Transactions on Computer-Human Interaction. 15(2), 1–27. https://doi.org/10.1145/1375761.1375762",
+    "Lindström, P. (1969). On extensions of elementary logic. Theoria. 35(1), 1–11. https://doi.org/10.1111/j.1755-2567.1969.tb00356.x",
+    "Luczak, J. (2017). Talk about toy models. Studies in History and Philosophy of Modern Physics. 57, 1–7. https://doi.org/10.1016/j.shpsb.2016.11.002",
+    "Maldacena, J. (1998). The large N limit of superconformal field theories and supergravity. Advances in Theoretical and Mathematical Physics. 2, 231–252. https://doi.org/10.4310/atmp.1998.v2.n2.a1",
+    "Manin, Yu. I. (1989). Reflections on arithmetical physics. Conformal Invariance and String Theory., 293–303. https://doi.org/10.1016/b978-0-12-218100-9.50017-0",
+    "Manin, Yu. I. (1995). Lectures on zeta functions and motives (according to Deninger and Kurokawa). Astérisque. 228, 121–163.",
+    "Manin, Yu. I. (2004). Real multiplication and noncommutative geometry. The Legacy of Niels Henrik Abel., 685–727. https://doi.org/10.1007/978-3-642-18908-1_23",
+    "Manin, Yu. I. (2008). Cyclotomy and analytic geometry over 𝔽₁. arXiv. https://doi.org/10.48550/arXiv.0809.1564 https://arxiv.org/abs/0809.1564",
+    "Marin, L. (1993). Des pouvoirs de l'image. Seuil.",
+    "Marolf, D.; Maxfield, H. (2020). Transcending the ensemble: Baby universes, spacetime wormholes, and the order and disorder of black hole information. JHEP. 2020(8), 44. https://doi.org/10.1007/JHEP08(2020)044",
+    "Maslow, A. H. (1966). The Psychology of Science: A Reconnaissance. Harper & Row.",
+    "Mason, P. S. (2015). Does quantum theory redefine realism? The neo-Copenhagen view. Journal of Critical Realism. 14(2), 137–163. https://doi.org/10.1179/1572513814Y.0000000009",
+    "Massimi, M. (2018). Perspectival modeling. Philosophy of Science. 85(3), 335–359. https://doi.org/10.1086/697745",
+    "Massimi, M. (2019). Two kinds of exploratory models. Philosophy of Science. 86(5), 869–881. https://doi.org/10.1086/705494",
+    "Matsubara, K. (2013). Realism, underdetermination and string theory dualities. Synthese. 190(3), 471–489. https://doi.org/10.1007/s11229-011-0041-3",
+    "Montgomery, H. L. (1973). The pair correlation of zeros of the zeta function. Proceedings of Symposia in Pure Mathematics. 24, 181–193. https://doi.org/10.1090/pspum/024/9944",
+    "Moretti, F. (2013). Distant Reading. Verso.",
+    "Muntean, I. (2015). Structural pluralism and S-dualities: A project in string realism. Romanian Studies in Philosophy of Science., 199–219. https://doi.org/10.1007/978-3-319-16655-1_13",
+    "Nguyen, J. (2020). It's not a game: Accurate representation with toy models. The British Journal for the Philosophy of Science. 71(3), 1013–1041. https://doi.org/10.1093/bjps/axz010",
+    "Odlyzko, A. M. (1987). On the distribution of spacings between zeros of the zeta function. Mathematics of Computation. 48, 273–308. https://doi.org/10.1090/s0025-5718-1987-0866115-0",
+    "Ozawa, M. (2007). Transfer principle in quantum set theory. Journal of Symbolic Logic. 72(2), 625–648. https://doi.org/10.2178/jsl/1185803627",
+    "Pastawski, F.; Yoshida, B.; Harlow, D.; Preskill, J. (2015). Holographic quantum error-correcting codes: Toy models for the bulk/boundary correspondence. JHEP. 2015(6), 149. https://doi.org/10.1007/JHEP06(2015)149",
+    "PhilPapers (2026). Philosophy of Physics (category). https://philpapers.org/browse/philosophy-of-physics",
+    "Pickering, A. (1984). Constructing Quarks. University of Chicago Press.",
+    "Pincock, C. (2012). Mathematics and Scientific Representation. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199757107.001.0001",
+    "Plotnitsky, A.; Khrennikov, A. (2015). Reality without realism: On the ontological and epistemological architecture of quantum mechanics. Foundations of Physics. 45(10), 1269–1300. https://doi.org/10.1007/s10701-015-9942-1",
+    "Polchinski, J. (2017). Dualities of fields and strings. Studies in History and Philosophy of Modern Physics. 59, 6–20. https://doi.org/10.1016/j.shpsb.2015.08.011",
+    "Polyakov, A. M. (1981). Quantum geometry of bosonic strings. Physics Letters B. 103(3), 207–210. https://doi.org/10.1016/0370-2693(81)90743-7",
+    "Priem, J.; Piwowar, H.; Orr, R. (2022). OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts. arXiv. https://doi.org/10.48550/arXiv.2205.01833 https://arxiv.org/abs/2205.01833",
+    "Rattazzi, R.; Rychkov, V. S.; Tonni, E.; Vichi, A. (2008). Bounding scalar operator dimensions in 4D CFT. JHEP. 2008(12), 031. https://doi.org/10.1088/1126-6708/2008/12/031",
+    "Read, J.; Møller-Nielsen, T. (2020). Motivating dualities. Synthese. 197, 263–291. https://doi.org/10.1007/s11229-018-1817-5",
+    "Research Division, Legislative Counsel Bureau (2016). Gaming in Nevada. Nevada Legislature.",
+    "Reutlinger, A.; Hangleiter, D.; Hartmann, S. (2018). Understanding (with) toy models. The British Journal for the Philosophy of Science. 69(4), 1069–1099. https://doi.org/10.1093/bjps/axx005",
+    "Rickles, D. (2017). Dual theories: ‘Same but different’ or ‘different but same’?. Studies in History and Philosophy of Modern Physics. 59, 62–67. https://doi.org/10.1016/j.shpsb.2015.09.005",
+    "Riemann, B. (1857). Theorie der Abel'schen Functionen. Journal für die reine und angewandte Mathematik. 54, 115–155. https://doi.org/10.1515/crll.1857.54.115",
+    "Rittel, H. W. J.; Webber, M. M. (1973). Dilemmas in a general theory of planning. Policy Sciences. 4(2), 155–169. https://doi.org/10.1007/BF01405730",
+    "Rudd, J.; Stern, K.; Isensee, S. (1996). Low vs. high-fidelity prototyping debate. interactions. 3(1), 76–85. https://doi.org/10.1145/223500.223514",
+    "Russell, B. (1903). The Principles of Mathematics. Cambridge University Press.",
+    "Saad, P.; Shenker, S. H.; Stanford, D. (2019). JT gravity as a matrix integral. arXiv. https://doi.org/10.48550/arXiv.1903.11115 https://arxiv.org/abs/1903.11115",
+    "Sandberg, J.; Alvesson, M. (2011). Ways of constructing research questions: Gap-spotting or problematization?. Organization. 18(1), 23–44. https://doi.org/10.1177/1350508410372151",
+    "Sierra, G. (2009). A physics pathway to the Riemann hypothesis. Mathematical Physics and Field Theory: Julio Abad, in Memoriam. https://arxiv.org/abs/1012.4264",
+    "Sjölin Wirling, Y. (2021). Is credibility a guide to possibility? A challenge for toy models in science. Analysis. 81(3), 470–478. https://doi.org/10.1093/analys/anab013",
+    "Sjölin Wirling, Y.; Grüne-Yanoff, T. (2021). The epistemology of modal modeling. Philosophy Compass. 16(10), e12775. https://doi.org/10.1111/phc3.12775",
+    "Sonnino, G.; Nardone, P. (2024). The golden ratio family of extremal Kerr–Newman black holes and its implications for the cosmological constant. Axioms. 13(12), 862. https://doi.org/10.3390/axioms13120862",
+    "Stanford Encyclopedia of Philosophy (2024). Quantum Gravity. https://plato.stanford.edu/entries/quantum-gravity/",
+    "Steiner, M. (1998). The Applicability of Mathematics as a Philosophical Problem. Harvard University Press.",
+    "Stevens, S. S. (1946). On the theory of scales of measurement. Science. 103(2684), 677–680. https://doi.org/10.1126/science.103.2684.677",
+    "Sugden, R. (2000). Credible worlds: The status of theoretical models in economics. Journal of Economic Methodology. 7(1), 1–31. https://doi.org/10.1080/135017800362220",
+    "Susskind, L. (1995). The world as a hologram. Journal of Mathematical Physics. 36(11), 6377–6396. https://doi.org/10.1063/1.531249",
+    "Takeuti, G. (1981). Quantum Set Theory. Current Issues in Quantum Logic., 303–322. https://doi.org/10.1007/978-1-4613-3228-2_19",
+    "Tamayo y Tamayo, M. (2009). El proceso de la investigación científica. Limusa.",
+    "Tarski, A. (1935). Der Wahrheitsbegriff in den formalisierten Sprachen. Studia Philosophica. 1, 261–405.",
+    "Tarski, A. (1951). A Decision Method for Elementary Algebra and Geometry. University of California Press.",
+    "Traweek, S. (1988). Beamtimes and Lifetimes. Harvard University Press.",
+    "Tukey, J. W. (1977). Exploratory Data Analysis. Addison-Wesley.",
+    "Tyson, P. (2003). A sense of scale. NOVA: The Elegant Universe. https://www.pbs.org/wgbh/nova/elegant/scale.html",
+    "Vafa, C. (2005). The string landscape and the swampland. arXiv. https://doi.org/10.48550/arXiv.hep-th/0509212 https://arxiv.org/abs/hep-th/0509212",
+    "van Fraassen, B. C. (2006). Representation: The problem for structuralism. Philosophy of Science. 73(5), 536–547. https://doi.org/10.1086/518323",
+    "Verreault-Julien, P. (2019). How could models possibly provide how-possibly explanations?. Studies in History and Philosophy of Science. 73, 22–33. https://doi.org/10.1016/j.shpsa.2018.06.008",
+    "Verreault-Julien, P. (2023). Toy models, dispositions, and the power to explain. Synthese. 201, 171. https://doi.org/10.1007/s11229-023-04084-8",
+    "von Neumann, J. (1923). Zur Einführung der transfiniten Zahlen. Acta Scientiarum Mathematicarum (Szeged). 1(4), 199–208.",
+    "Wallerstein, I. (1991). Geopolitics and Geoculture: Essays on the Changing World-System. Cambridge University Press.",
+    "Weil, A. (1948). Sur les courbes algébriques et les variétés qui s'en déduisent. Hermann.",
+    "Weil, A. (1979). Une lettre et un extrait de lettre à Simone Weil. Œuvres scientifiques / Collected Papers. I, 244–255. https://doi.org/10.1007/978-1-4757-1705-1_33",
+    "Weisberg, M. (2007). Three kinds of idealization. The Journal of Philosophy. 104(12), 639–659. https://doi.org/10.5840/jphil20071041240",
+    "Weisberg, M. (2013). Simulation and Similarity: Using Models to Understand the World. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199933662.001.0001",
+    "Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. Annals of Mathematics. 40(1), 149–204. https://doi.org/10.2307/1968551",
+    "Wigner, E. P. (1960). The unreasonable effectiveness of mathematics in the natural sciences. Communications on Pure and Applied Mathematics. 13(1), 1–14. https://doi.org/10.1002/cpa.3160130102",
+    "Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. Journal of the American Statistical Association. 22(158), 209–212. https://doi.org/10.1080/01621459.1927.10502953",
+    "Witten, E. (1995). String theory dynamics in various dimensions. Nuclear Physics B. 443, 85–126. https://doi.org/10.1016/0550-3213(95)00158-O",
+    "Witten, E. (1998). Anti de Sitter space and holography. Advances in Theoretical and Mathematical Physics. 2(2), 253–291. https://doi.org/10.4310/ATMP.1998.v2.n2.a2",
+    "Worrall, J. (1989). Structural realism: The best of both worlds?. Dialectica. 43, 99–124. https://doi.org/10.1111/j.1746-8361.1989.tb00933.x",
+    "Yanofsky, N. S. (2003). A universal approach to self-referential paradoxes, incompleteness and fixed points. Bull. Symbolic Logic. 9(3), 362–386. https://doi.org/10.2178/bsl/1058448677"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/omega-pcf/06-law-instrument",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1177/1350508407078052",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/PhysRevB.55.1142",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1090/S0273-0979-01-00934-X",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/PhysRevD.55.5112",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/JHEP11(2019)069",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/CBO9780511974236.014",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1086/676677",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.2307/2183530",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1145/3442188.3445922",
+      "relation": "cites",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.1063/1.522953",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1137/S0036144598347497",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1109/2.59",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.0906.3146",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1090/S0002-9904-1958-10166-4",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/PhysRevD.85.045007",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/BF02124929",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/acprof:oso/9780199269693.003.0002",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.3406/ahess.1989.283667",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/PhysRev.159.1251",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s000290050042",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1112/S0010437X09004692",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1088/1126-6708/1998/02/003",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/JHEP05(2017)118",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/nature16059",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/9781108671224",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1016/j.shpsb.2019.04.004",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/bjps/axv010",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/CBO9781139342513",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1016/j.shpsb.2015.08.004",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-3-319-64813-2_12",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/BF02684599",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/BF02684373",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/RevModPhys.60.917",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1558/jcr.v10i1.5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1098/rspa.1931.0130",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1063/1.2883740",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.63744/r4ysrh7ae534",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1063/1.1703863",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/516321a",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4135/9781529721263.n9",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1086/518325",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0370-2693(87)91357-8",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1086/341048",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-3-030-45153-0",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1515/crll.1878.84.1",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-1-4612-0979-9",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1007/s10670-015-9749-7",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-3-319-27954-1",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1007/978-3-030-32722-4_1",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5840/jphil1978751111",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1086/448699",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/bf01700692",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10670-008-9138-6",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s00220-016-2813-6",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0550-3213(75)90279-5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/cbo9780511814563",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.2307/3178066",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1163/9789004457430_006",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/jhep07(2025)281",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1088/1126-6708/2009/10/079",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1162/posc.2007.15.1.26",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4310/atmp.2018.v22.n1.a4",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/b978-044481862-1.50082-0",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/s11005-018-1110-z",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/oso/9780198758501.001.0001",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1090/s0273-0979-1993-00413-0",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.17533/udea.ef.21144",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s42803-023-00079-6",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-3-642-75405-0_3",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1103/physrevd.68.046005",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4310/cntp.2007.v1.n1.a1",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/s0039-3681(98)80129-5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0370-2693(96)00439-x",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1073/pnas.50.5.869",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/bfb0080769",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/BF00122250",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1145/1375761.1375762",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1111/j.1755-2567.1969.tb00356.x",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.shpsb.2016.11.002",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4310/atmp.1998.v2.n2.a1",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/b978-0-12-218100-9.50017-0",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/978-3-642-18908-1_23",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.48550/arXiv.0809.1564",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/JHEP08(2020)044",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1179/1572513814Y.0000000009",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1086/697745",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1086/705494",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s11229-011-0041-3",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1090/pspum/024/9944",
+      "relation": "cites",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.1007/978-3-319-16655-1_13",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1093/bjps/axz010",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1090/s0025-5718-1987-0866115-0",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.2178/jsl/1185803627",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/JHEP06(2015)149",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/acprof:oso/9780199757107.001.0001",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.1007/s10701-015-9942-1",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.shpsb.2015.08.011",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0370-2693(81)90743-7",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.2205.01833",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1088/1126-6708/2008/12/031",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s11229-018-1817-5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/bjps/axx005",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.shpsb.2015.09.005",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1515/crll.1857.54.115",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/BF01405730",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1145/223500.223514",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.1903.11115",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1177/1350508410372151",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/analys/anab013",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1111/phc3.12775",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.3390/axioms13120862",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1126/science.103.2684.677",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1080/135017800362220",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1063/1.531249",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-1-4613-3228-2_19",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.48550/arXiv.gr-qc/9310026",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.hep-th/0509212",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1086/518323",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.shpsa.2018.06.008",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s11229-023-04084-8",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-1-4757-1705-1_33",
+      "relation": "cites",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5840/jphil20071041240",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/acprof:oso/9780199933662.001.0001",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.2307/1968551",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1002/cpa.3160130102",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1080/01621459.1927.10502953",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0550-3213(95)00158-O",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4310/ATMP.1998.v2.n2.a2",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1111/j.1746-8361.1989.tb00933.x",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.2178/bsl/1058448677",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}

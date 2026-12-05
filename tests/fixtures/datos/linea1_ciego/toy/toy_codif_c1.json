@@ -1,0 +1,402 @@
+[
+ {
+  "id": "W2921753206",
+  "titulo": "A random matrix model with non-pairwise contracted indices",
+  "clase": "U",
+  "motivo": "Aplica un modelo de matrices aleatorias a la función de onda de un modelo de juguete ligado a un modelo tensorial.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4380149214",
+  "titulo": "Emergent Diffeomorphism Invariance in Toy Models",
+  "clase": "U",
+  "motivo": "Estudia una clase de modelos de juguete con invariancia por reparametrización emergente para versiones de juguete de problemas de gravedad cuántica.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2062264412",
+  "titulo": "Applications of a new proposal for solving the problem of time to some simple quantum cosmological models",
+  "clase": "U",
+  "motivo": "Aplica una propuesta para el problema del tiempo al modelo de juguete de una partícula Klein-Gordon y a cosmología cuántica.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2125333040",
+  "titulo": "Coupled intertwiner dynamics: A toy model for coupling matter to spin foam models",
+  "clase": "U",
+  "motivo": "Introduce un modelo de Ising acoplado a modelos de entrelazadores como modelo de juguete de materia acoplada a espumas de espín.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1991139311",
+  "titulo": "Two-dimensional gravity with a dynamical aether",
+  "clase": "T",
+  "motivo": "Estudia soluciones clásicas de Einstein-éter en 2D; los modelos de juguete solo se mencionan como trabajo futuro.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2620152797",
+  "titulo": "Classical Collapse to Black Holes and Quantum Bounces: A Review",
+  "clase": "T",
+  "motivo": "Revisión del colapso gravitacional con rebote; el nuevo modelo de juguete es un añadido marginal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3184175790",
+  "titulo": "Towards a Higgs mass determination in asymptotically safe gravity with a dark portal",
+  "clase": "U",
+  "motivo": "Usa un modelo de juguete del Modelo Estándar con gravedad cuántica y sector oscuro para predecir la masa del Higgs.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2797808001",
+  "titulo": "What Constitutes Emergent Quantum Reality? A Complex System Exploration from Entropic Gravity and the Universal Constants",
+  "clase": "U",
+  "motivo": "Propone una identificación de modelo de juguete de microconstituyentes subcuánticos desde la gravedad entrópica.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4407073338",
+  "titulo": "Bound states of massive complex ghosts in superrenormalizable quantum gravity theories",
+  "clase": "U",
+  "motivo": "Usa un modelo de juguete escalar euclídeo para mostrar el confinamiento de fantasmas masivos complejos.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2143030161",
+  "titulo": "Notes on Quantum Liouville Theory and Quantum Gravity",
+  "clase": "U",
+  "motivo": "Revisa la gravedad cuántica 2D de Liouville estudiada como modelo de juguete de la gravedad 4D, sin discutir el modelo como tal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2104260463",
+  "titulo": "Dwalls and junctions in supersymmetric gluodynamics in the large N limit suggest the existence of heavy hadrons",
+  "clase": "U",
+  "motivo": "Estudia el ancho de paredes BPS en modelos de juguete que capturan rasgos de la gluodinámica supersimétrica.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2052926614",
+  "titulo": "Towards the graviton from spinfoams: the 3d toy model",
+  "clase": "U",
+  "motivo": "Sin resumen; el título indica el uso de un modelo de juguete 3D de espumas de espín para el gravitón.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2028767050",
+  "titulo": "Macrostates Thermodynamics and Its Stable Classical Limit in Global One-Dimensional Quantum General Relativity",
+  "clase": "U",
+  "motivo": "Construye la termodinámica de macroestados en un modelo de juguete de gravedad cuántica unidimensional global.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2810767255",
+  "titulo": "Self-organized criticality and pattern emergence through the lens of tropical geometry",
+  "clase": "U",
+  "motivo": "Propone un modelo tropical continuo de criticidad autoorganizada como modelo de juguete idealizado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3038303915",
+  "titulo": "Interplay between Swampland and Bayesian Machine Learning in constraining cosmological models",
+  "clase": "T",
+  "motivo": "Restringe energía oscura con aprendizaje bayesiano y criterios Swampland; los modelos de juguete son meras parametrizaciones.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4412177306",
+  "titulo": "An entropic puzzle in periodic dilaton gravity and DSSYK",
+  "clase": "U",
+  "motivo": "Estudia gravedad de dilatón periódica y la presenta como modelos de juguete de cosmología cuántica 2D.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2949278550",
+  "titulo": "SPONTANEOUS COMPACTIFICATION IN 2D INDUCED QUANTUM GRAVITY",
+  "clase": "U",
+  "motivo": "Analiza la compactificación espontánea en gravedad cuántica inducida 2D, tomada como modelo de juguete.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2027548982",
+  "titulo": "Critical Gravity in Four Dimensions",
+  "clase": "T",
+  "motivo": "Estudia gravedad crítica con términos de curvatura cuadrática; el modelo de juguete solo se menciona como posible uso final.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4396975575",
+  "titulo": "Coloured combinatorial maps and quartic bi-tracial 2-matrix ensembles from noncommutative geometry",
+  "clase": "U",
+  "motivo": "Calcula momentos de ensambles 2-matriciales que son modelos de juguete de gravedad cuántica euclídea.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2067999916",
+  "titulo": "About Lorentz invariance in a discrete quantum setting",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de invariancia de Lorentz en un marco cuántico discreto.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2088600371",
+  "titulo": "A solvable toy model for tachyon condensation in string field theory",
+  "clase": "U",
+  "motivo": "Sin resumen; el título indica un modelo de juguete soluble para la condensación de taquiones.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2105177209",
+  "titulo": "Light scalars from a compact fifth dimension",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de escalares ligeros de una quinta dimensión compacta.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2150273961",
+  "titulo": "The Gauge-String Duality and Heavy Ion Collisions",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de dualidad gauge-cuerda y colisiones de iones pesados.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2052107698",
+  "titulo": "A NOTE ON EFFECTIVE STRING THEORY",
+  "clase": "U",
+  "motivo": "Presenta un modelo de juguete de superficies aleatorias como teoría efectiva de cuerdas para Yang-Mills.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2893035239",
+  "titulo": "Accretion disks around the Gibbons–Maeda–Garfinkle–Horowitz–Strominger charged black holes",
+  "clase": "T",
+  "motivo": "Estudia discos de acreción en agujeros negros GMGHS; el modelo de juguete es solo un caso ilustrativo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2032796516",
+  "titulo": "Propagator with positive cosmological constant in the 3D Euclidean quantum gravity toy model",
+  "clase": "U",
+  "motivo": "Calcula el propagador en un modelo de juguete 3D de gravedad cuántica con amplitud de Turaev-Viro.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2758350953",
+  "titulo": "Simplicity constraints: A 3D toy model for loop quantum gravity",
+  "clase": "U",
+  "motivo": "Define un modelo 3D con restricciones de simplicidad análogas para explorar su cuantización en LQG.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1999928914",
+  "titulo": "Exploring a simple sector of the Einstein-Maxwell landscape",
+  "clase": "U",
+  "motivo": "Explora el paisaje Einstein-Maxwell como modelo de juguete del paisaje de cuerdas y lo compara con Bousso-Polchinski.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2155117012",
+  "titulo": "Exact duality symmetries in CFT and string theory",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de simetrías de dualidad en CFT y cuerdas.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2037834457",
+  "titulo": "Entropy and entanglement in polymer quantization",
+  "clase": "U",
+  "motivo": "Analiza entropías en cuantización polimérica, tomada como modelo de juguete de LQG.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4411180135",
+  "titulo": "Regge bootstrap: From linear to nonlinear trajectories",
+  "clase": "U",
+  "motivo": "Introduce una deformación de juguete a trayectorias no lineales que imita rasgos de QCD dentro de un bootstrap numérico.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2156876323",
+  "titulo": "Exploring the diffeomorphism-invariant Hilbert space of a scalar field",
+  "clase": "U",
+  "motivo": "Estudia el espacio de Hilbert invariante por difeomorfismos de un campo escalar como modelo de juguete de LQG.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2033294156",
+  "titulo": "An inhomogeneous toy model of the quantum gravity with the explicitly evolvable observables",
+  "clase": "U",
+  "motivo": "Sin resumen; el título indica la construcción de un modelo de juguete inhomogéneo de gravedad cuántica.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2080103674",
+  "titulo": "Lessons from Toy-Models for the Dynamics of Loop Quantum Gravity",
+  "clase": "U",
+  "motivo": "Revisa la dinámica hamiltoniana de LQG usando modelos de juguete (BF, Regge, campos parametrizados) para iluminar el hamiltoniano de Thiemann.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W7162790408",
+  "titulo": "Symmetry breaking and phase transitions in random non-commutative geometries and related random-matrix ensembles",
+  "clase": "U",
+  "motivo": "Analiza transiciones de fase en ensambles de Barrett-Glaser usados como modelo de juguete de gravedad cuántica.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2157114685",
+  "titulo": "Clifford Space as a Generalization of Spacetime: Prospects for QFT of Point Particles and Strings",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata del espacio de Clifford como generalización del espaciotiempo.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1973040403",
+  "titulo": "A Toy Model of Quantum Gravity with a Quantized Cosmological Constant",
+  "clase": "U",
+  "motivo": "Formula la integral de camino del átomo de hidrógeno como gravedad cuántica 1D con constante cosmológica cuantizada.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3012284929",
+  "titulo": "Note on the mass–radius relations for spherical compact objects in general relativity with semi-classical corrections",
+  "clase": "U",
+  "motivo": "Usa modelos de juguete estándar de objetos compactos (politrópico, bolsa del MIT) con correcciones semiclásicas.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2001190789",
+  "titulo": "Caustic Formation in Tachyon Effective Field Theories",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de cáusticas en teorías efectivas de taquiones.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W4297822210",
+  "titulo": "From noncommutative geometry to random matrix theory",
+  "clase": "U",
+  "motivo": "Revisa ensambles de operadores de Dirac difusos construidos como modelos de juguete de gravedad cuántica euclídea.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2951242960",
+  "titulo": "Supersymmetry, Cosmological Constant and Inflation: Towards a fundamental cosmic picture via running vacuum",
+  "clase": "U",
+  "motivo": "Usa un modelo de juguete de supergravedad N=1 con condensados de gravitinos para enlazar constante cosmológica e inflación.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2810953035",
+  "titulo": "Strings on warped AdS3 via TJbar deformations",
+  "clase": "U",
+  "motivo": "Estudia un modelo de juguete de la correspondencia Kerr/CFT con cuerdas en AdS3xS3 y una deformación TJbar.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2064449945",
+  "titulo": "Quantum properties of topological black holes",
+  "clase": "U",
+  "motivo": "Usa un modelo de juguete bidimensional exactamente soluble para estudiar vacíos cuánticos en agujeros negros AdS topológicos.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W2074696793",
+  "titulo": "The phase space structure of multi-particle models in 2+1 gravity",
+  "clase": "U",
+  "motivo": "Deriva el espacio de fases reducido de partículas puntuales en gravedad 2+1 como modelo de juguete, sin analizar el modelo como tal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3010269833",
+  "titulo": "Bootstrapped Newtonian quantum gravity",
+  "clase": "U",
+  "motivo": "Calcula correcciones cuánticas al potencial gravitatorio con autoacoplamiento como modelo de juguete del régimen fuerte.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1978753211",
+  "titulo": "Nonlinear model of a quantum minisuperspace system with back reaction",
+  "clase": "P",
+  "motivo": "Desarrolla criterios sobre cuándo un minisuperespacio reducido da información útil sobre la evolución verdadera del sistema mayor, como modelo de la validez de los minisuperespacios gravitatorios.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3202667012",
+  "titulo": "Generalized uncertainty principle: from the harmonic oscillator to a QFT toy model",
+  "clase": "U",
+  "motivo": "Construye un modelo de juguete de teoría cuántica de campos basado en el principio de incertidumbre generalizado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1970544876",
+  "titulo": "Brane surgery: energy conditions, traversable wormholes, and voids",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de agujeros de gusano y branas, no de modelos de juguete.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W3092205202",
+  "titulo": "The Linear Dilaton: from the Clockwork Mechanism to Its Supergravity Embedding",
+  "clase": "U",
+  "motivo": "Revisa el encaje en supergravedad de una teoría dilatón-gravedad que sirve de modelo de juguete del dual holográfico.",
+  "solo_titulo": false,
+  "codificador": "agente-toy-1"
+ },
+ {
+  "id": "W1999364688",
+  "titulo": "Noncommutative superspace and super Heisenberg group",
+  "clase": "T",
+  "motivo": "Sin resumen; el título trata de superespacio no conmutativo.",
+  "solo_titulo": true,
+  "codificador": "agente-toy-1"
+ }
+]

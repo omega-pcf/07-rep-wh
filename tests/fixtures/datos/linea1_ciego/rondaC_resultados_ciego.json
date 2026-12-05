@@ -1,0 +1,50 @@
+{
+ "ronda": "C",
+ "fecha": "2026-10-30",
+ "via": "API OpenAlex directa desde el navegador del escritorio (fetch con clave en tiempo de consulta, no guardada); I_rev coincide con el conector OpenAlex",
+ "conteos": {
+  "epistemologica": {
+   "C_rev": 10,
+   "C_todos": 32,
+   "I_rev": 92,
+   "I_todos": 500
+  },
+  "formativa": {
+   "C_rev": 144,
+   "C_todos": 585,
+   "I_rev": 212,
+   "I_todos": 750
+  },
+  "metafisica": {
+   "C_rev": 39,
+   "C_todos": 147,
+   "I_rev": 224,
+   "I_todos": 751
+  },
+  "metodologica": {
+   "C_rev": 143,
+   "C_todos": 845,
+   "I_rev": 1865,
+   "I_todos": 6687
+  },
+  "ontologica": {
+   "C_rev": 84,
+   "C_todos": 539,
+   "I_rev": 497,
+   "I_todos": 3061
+  },
+  "representacional": {
+   "C_rev": 257,
+   "C_todos": 853,
+   "I_rev": 368,
+   "I_todos": 1310
+  },
+  "seleccion_vacio": {
+   "C_rev": 1201,
+   "C_todos": 2393,
+   "I_rev": 1754,
+   "I_todos": 4016
+  }
+ },
+ "nota_criterio4": "2026-10-30: excluidos de metafísica por precisión (0 P en muestra ciega de su término): \"symmetry principle\" 0/10, \"logical consistency\" 0/2, \"self-reference\" 0/1. Conteos recalculados."
+}

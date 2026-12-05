@@ -1,0 +1,70 @@
+{
+ "relacion": "amplitudes_periodos",
+ "fecha": "2026-10-30",
+ "motivo": "Jorge pregunta por conexiones conocidas entre física y teoría de números no cubiertas: integrales de camino, amplitud de Veneziano, etc.",
+ "conteos_por_termino_[revista,todos]": {
+  "Veneziano amplitude": [
+   39,
+   72
+  ],
+  "multiple zeta values": [
+   10,
+   24
+  ],
+  "polylogarithms": [
+   8,
+   15
+  ],
+  "motivic": [
+   32,
+   110
+  ],
+  "p-adic": [
+   124,
+   280
+  ],
+  "trace formula": [
+   10,
+   38
+  ],
+  "moonshine": [
+   40,
+   116
+  ],
+  "Rademacher": [
+   14,
+   36
+  ],
+  "Bost-Connes": [
+   0,
+   4
+  ],
+  "cosmic Galois": [
+   0,
+   0
+  ],
+  "Hopf algebra renormalization": [
+   6,
+   16
+  ],
+  "Feynman integrals x NT": [
+   2,
+   6
+  ],
+  "path integral x NT": [
+   8,
+   39
+  ]
+ },
+ "union": [
+  278,
+  701
+ ],
+ "muestra": {
+  "n": 50,
+  "R": 27,
+  "T": 17,
+  "N": 6,
+  "R_est_revista": 150
+ }
+}

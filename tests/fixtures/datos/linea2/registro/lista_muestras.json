@@ -1,0 +1,762 @@
+[
+ {
+  "item": "rel:zeta_L",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"zeta function\" OR \"L-function\" OR \"Riemann hypothesis\" OR \"Dirichlet series\" OR \"Riemann zeta\" OR \"zeta values\" OR \"Hilbert-Polya\" OR \"Euler product\" OR \"zeta regularization\")",
+  "total_revista": 47,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:primos",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"prime numbers\" OR primon OR \"number theory\")",
+  "total_revista": 18,
+  "n_muestra": 18
+ },
+ {
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"automorphic forms\" OR \"automorphic representations\" OR \"modular forms\" OR Langlands OR \"Eisenstein series\" OR \"theta functions\" OR \"elliptic genus\" OR \"modular invariance\")",
+  "total_revista": 58,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"noncommutative geometry\" OR \"field with one element\" OR Arakelov OR \"noncommutative torus\" OR \"noncommutative tori\" OR \"real multiplication\" OR \"Witt vectors\" OR \"Lambda-ring\" OR \"spectral triples\")",
+  "total_revista": 89,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:categorias_topos",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (topos OR toposes OR \"category theory\" OR Lawvere OR \"cohesive homotopy\" OR superpoint OR \"higher structures\")",
+  "total_revista": 7,
+  "n_muestra": 7
+ },
+ {
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"random matrix\" OR \"random matrices\" OR GUE OR \"orthogonal polynomials\" OR \"matrix models\")",
+  "total_revista": 132,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:razon_aurea",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"golden ratio\")",
+  "total_revista": 9,
+  "n_muestra": 9
+ },
+ {
+  "item": "rel:separaciones",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"division algebra\" OR \"division algebras\" OR incompleteness OR Godel OR decidability OR undecidable OR \"o-minimal\" OR \"self-reference\")",
+  "total_revista": 537,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"Veneziano amplitude\" OR \"multiple zeta values\" OR polylogarithms OR (motivic OR motives) OR (\"p-adic\" OR adelic) OR \"trace formula\" OR moonshine OR Rademacher OR \"Bost-Connes\" OR \"cosmic Galois\" OR (\"Hopf algebra\" AND renormalization) OR (\"Feynman integrals\" AND (periods OR motives OR motivic OR \"multiple zeta\" OR polylogarithms)) OR (\"path integral\" AND (\"number theory\" OR \"zeta function\" OR \"modular forms\" OR \"p-adic\" OR \"prime numbers\")))",
+  "total_revista": 55,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:03",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"mathematical logic\" OR \"model theory\" OR \"recursion theory\" OR \"set theory\" OR \"proof theory\" OR \"algebraic logic\" OR \"nonstandard models\")",
+  "total_revista": 86,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:03",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"mathematical logic\" OR \"model theory\" OR \"recursion theory\" OR \"set theory\" OR \"proof theory\" OR \"algebraic logic\" OR \"nonstandard models\")",
+  "total_revista": 33,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:05",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (combinatorics OR \"enumerative combinatorics\" OR \"graph theory\" OR \"extremal combinatorics\" OR \"algebraic combinatorics\")",
+  "total_revista": 80,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:05",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (combinatorics OR \"enumerative combinatorics\" OR \"graph theory\" OR \"extremal combinatorics\" OR \"algebraic combinatorics\")",
+  "total_revista": 13,
+  "n_muestra": 13
+ },
+ {
+  "item": "sec:06",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"ordered sets\" OR \"Boolean algebras\" OR \"distributive lattices\" OR \"modular lattices\")",
+  "total_revista": 17,
+  "n_muestra": 17
+ },
+ {
+  "item": "sec:06",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"ordered sets\" OR \"Boolean algebras\" OR \"distributive lattices\" OR \"modular lattices\")",
+  "total_revista": 1,
+  "n_muestra": 1
+ },
+ {
+  "item": "sec:08",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic structures\" OR \"general algebraic systems\")",
+  "total_revista": 137,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:08",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic structures\" OR \"general algebraic systems\")",
+  "total_revista": 29,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:11",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"number theory\" OR \"automorphic forms\" OR diophantine OR \"L-functions\" OR \"zeta functions\" OR \"finite fields\" OR \"algebraic number theory\" OR \"multiplicative number theory\" OR \"additive number theory\" OR \"geometry of numbers\" OR \"exponential sums\")",
+  "total_revista": 122,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:11",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"number theory\" OR \"automorphic forms\" OR diophantine OR \"L-functions\" OR \"zeta functions\" OR \"finite fields\" OR \"algebraic number theory\" OR \"multiplicative number theory\" OR \"additive number theory\" OR \"geometry of numbers\" OR \"exponential sums\")",
+  "total_revista": 30,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:12",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"field extensions\" OR \"differential algebra\" OR \"difference algebra\")",
+  "total_revista": 23,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:12",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"field extensions\" OR \"differential algebra\" OR \"difference algebra\")",
+  "total_revista": 4,
+  "n_muestra": 4
+ },
+ {
+  "item": "sec:13",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"commutative algebra\" OR \"commutative rings\" OR \"local rings\" OR \"integral domains\")",
+  "total_revista": 27,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:13",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"commutative algebra\" OR \"commutative rings\" OR \"local rings\" OR \"integral domains\")",
+  "total_revista": 2,
+  "n_muestra": 2
+ },
+ {
+  "item": "sec:14",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic geometry\" OR \"birational geometry\" OR \"abelian varieties\" OR \"algebraic groups\" OR \"enumerative algebraic geometry\" OR \"tropical geometry\" OR \"real algebraic geometry\" OR \"diophantine geometry\" OR \"special varieties\")",
+  "total_revista": 87,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:14",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic geometry\" OR \"birational geometry\" OR \"abelian varieties\" OR \"algebraic groups\" OR \"enumerative algebraic geometry\" OR \"tropical geometry\" OR \"real algebraic geometry\" OR \"diophantine geometry\" OR \"special varieties\")",
+  "total_revista": 3,
+  "n_muestra": 3
+ },
+ {
+  "item": "sec:15",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"linear algebra\" OR \"multilinear algebra\" OR \"matrix theory\" OR \"special matrices\")",
+  "total_revista": 289,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:15",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"linear algebra\" OR \"multilinear algebra\" OR \"matrix theory\" OR \"special matrices\")",
+  "total_revista": 65,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:16",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"associative algebras\" OR \"associative rings\" OR \"Hopf algebras\" OR \"quantum groups\" OR \"division rings\")",
+  "total_revista": 192,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:16",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"associative algebras\" OR \"associative rings\" OR \"Hopf algebras\" OR \"quantum groups\" OR \"division rings\")",
+  "total_revista": 16,
+  "n_muestra": 16
+ },
+ {
+  "item": "sec:17",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (nonassociative OR \"Lie algebras\" OR \"Lie superalgebras\" OR \"Jordan algebras\")",
+  "total_revista": 389,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:17",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (nonassociative OR \"Lie algebras\" OR \"Lie superalgebras\" OR \"Jordan algebras\")",
+  "total_revista": 89,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:18",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"category theory\" OR \"homological algebra\" OR \"derived categories\" OR \"monoidal categories\" OR operads OR \"higher categories\" OR \"homotopical algebra\")",
+  "total_revista": 69,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:18",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"category theory\" OR \"homological algebra\" OR \"derived categories\" OR \"monoidal categories\" OR operads OR \"higher categories\" OR \"homotopical algebra\")",
+  "total_revista": 7,
+  "n_muestra": 7
+ },
+ {
+  "item": "sec:19",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"K-theory\" OR \"Grothendieck groups\" OR \"Whitehead groups\" OR \"Steinberg groups\")",
+  "total_revista": 130,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:19",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"K-theory\" OR \"Grothendieck groups\" OR \"Whitehead groups\" OR \"Steinberg groups\")",
+  "total_revista": 8,
+  "n_muestra": 8
+ },
+ {
+  "item": "sec:20",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"group theory\" OR \"permutation groups\" OR \"finite groups\" OR \"abelian groups\" OR groupoids OR semigroups OR \"linear algebraic groups\" OR \"representation theory\")",
+  "total_revista": 275,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:20",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"group theory\" OR \"permutation groups\" OR \"finite groups\" OR \"abelian groups\" OR groupoids OR semigroups OR \"linear algebraic groups\" OR \"representation theory\")",
+  "total_revista": 49,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:22",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"topological groups\" OR \"Lie groups\" OR \"locally compact groups\" OR \"compact groups\" OR \"transformation groups\")",
+  "total_revista": 167,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:22",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"topological groups\" OR \"Lie groups\" OR \"locally compact groups\" OR \"compact groups\" OR \"transformation groups\")",
+  "total_revista": 46,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:26",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"real functions\" OR \"real analysis\")",
+  "total_revista": 8,
+  "n_muestra": 8
+ },
+ {
+  "item": "sec:26",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"real functions\" OR \"real analysis\")",
+  "total_revista": 8,
+  "n_muestra": 8
+ },
+ {
+  "item": "sec:28",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"measure theory\" OR \"measure and integration\")",
+  "total_revista": 7,
+  "n_muestra": 7
+ },
+ {
+  "item": "sec:28",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"measure theory\" OR \"measure and integration\")",
+  "total_revista": 1,
+  "n_muestra": 1
+ },
+ {
+  "item": "sec:30",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"complex variable\" OR \"Riemann surfaces\" OR \"geometric function theory\" OR \"meromorphic functions\" OR \"entire functions\")",
+  "total_revista": 400,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:30",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"complex variable\" OR \"Riemann surfaces\" OR \"geometric function theory\" OR \"meromorphic functions\" OR \"entire functions\")",
+  "total_revista": 62,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:31",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"potential theory\")",
+  "total_revista": 11,
+  "n_muestra": 11
+ },
+ {
+  "item": "sec:31",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"potential theory\")",
+  "total_revista": 11,
+  "n_muestra": 11
+ },
+ {
+  "item": "sec:32",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"several complex variables\" OR \"complex manifolds\" OR \"analytic spaces\" OR \"complex singularities\" OR \"CR manifolds\" OR \"pluripotential theory\" OR \"automorphic functions\" OR \"non-Archimedean analysis\")",
+  "total_revista": 49,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:32",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"several complex variables\" OR \"complex manifolds\" OR \"analytic spaces\" OR \"complex singularities\" OR \"CR manifolds\" OR \"pluripotential theory\" OR \"automorphic functions\" OR \"non-Archimedean analysis\")",
+  "total_revista": 8,
+  "n_muestra": 8
+ },
+ {
+  "item": "sec:33",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"special functions\" OR \"hypergeometric functions\" OR \"basic hypergeometric\")",
+  "total_revista": 82,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:33",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"special functions\" OR \"hypergeometric functions\" OR \"basic hypergeometric\")",
+  "total_revista": 87,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:34",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"ordinary differential equations\" OR \"ordinary differential operators\")",
+  "total_revista": 40,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:34",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"ordinary differential equations\" OR \"ordinary differential operators\")",
+  "total_revista": 141,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:35",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"partial differential equations\" OR \"elliptic equations\" OR \"parabolic equations\" OR \"hyperbolic equations\" OR \"pseudodifferential operators\")",
+  "total_revista": 106,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:35",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"partial differential equations\" OR \"elliptic equations\" OR \"parabolic equations\" OR \"hyperbolic equations\" OR \"pseudodifferential operators\")",
+  "total_revista": 200,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:37",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"dynamical systems\" OR \"ergodic theory\" OR \"topological dynamics\" OR \"bifurcation theory\" OR \"arithmetic dynamical systems\")",
+  "total_revista": 137,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:37",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"dynamical systems\" OR \"ergodic theory\" OR \"topological dynamics\" OR \"bifurcation theory\" OR \"arithmetic dynamical systems\")",
+  "total_revista": 200,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:39",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"difference equations\" OR \"functional equations\")",
+  "total_revista": 72,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:39",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"difference equations\" OR \"functional equations\")",
+  "total_revista": 17,
+  "n_muestra": 17
+ },
+ {
+  "item": "sec:40",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"infinite limiting processes\" OR \"multiple sequences\")",
+  "total_revista": 1,
+  "n_muestra": 1
+ },
+ {
+  "item": "sec:42",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"harmonic analysis\" OR \"nontrigonometric harmonic analysis\")",
+  "total_revista": 27,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:42",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"harmonic analysis\" OR \"nontrigonometric harmonic analysis\")",
+  "total_revista": 13,
+  "n_muestra": 13
+ },
+ {
+  "item": "sec:43",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"abstract harmonic analysis\")",
+  "total_revista": 1,
+  "n_muestra": 1
+ },
+ {
+  "item": "sec:44",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"integral transforms\" OR \"operational calculus\")",
+  "total_revista": 29,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:44",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"integral transforms\" OR \"operational calculus\")",
+  "total_revista": 5,
+  "n_muestra": 5
+ },
+ {
+  "item": "sec:45",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"integral equations\" OR \"Fredholm integral\" OR \"Volterra integral\")",
+  "total_revista": 112,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:45",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"integral equations\" OR \"Fredholm integral\" OR \"Volterra integral\")",
+  "total_revista": 31,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:46",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"functional analysis\" OR \"Banach spaces\" OR \"Hilbert spaces\" OR \"operator algebras\" OR \"von Neumann algebras\" OR \"Banach algebras\" OR \"topological algebras\")",
+  "total_revista": 782,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:46",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"functional analysis\" OR \"Banach spaces\" OR \"Hilbert spaces\" OR \"operator algebras\" OR \"von Neumann algebras\" OR \"Banach algebras\" OR \"topological algebras\")",
+  "total_revista": 199,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:47",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"operator theory\" OR \"linear operators\" OR \"nonlinear operators\" OR \"algebras of operators\")",
+  "total_revista": 20,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:47",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"operator theory\" OR \"linear operators\" OR \"nonlinear operators\" OR \"algebras of operators\")",
+  "total_revista": 5,
+  "n_muestra": 5
+ },
+ {
+  "item": "sec:49",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"calculus of variations\" OR \"optimal control\" OR \"Hamilton-Jacobi theories\" OR \"variational principles\")",
+  "total_revista": 18,
+  "n_muestra": 18
+ },
+ {
+  "item": "sec:49",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"calculus of variations\" OR \"optimal control\" OR \"Hamilton-Jacobi theories\" OR \"variational principles\")",
+  "total_revista": 19,
+  "n_muestra": 19
+ },
+ {
+  "item": "sec:51",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"incidence geometry\" OR \"finite geometry\" OR \"metric geometry\" OR \"distance geometry\" OR \"ordered geometries\" OR \"axiomatic geometry\")",
+  "total_revista": 18,
+  "n_muestra": 18
+ },
+ {
+  "item": "sec:51",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"incidence geometry\" OR \"finite geometry\" OR \"metric geometry\" OR \"distance geometry\" OR \"ordered geometries\" OR \"axiomatic geometry\")",
+  "total_revista": 9,
+  "n_muestra": 9
+ },
+ {
+  "item": "sec:52",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (convexity OR polytopes OR polyhedra OR \"discrete geometry\")",
+  "total_revista": 109,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:52",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (convexity OR polytopes OR polyhedra OR \"discrete geometry\")",
+  "total_revista": 20,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:53",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"differential geometry\" OR \"symplectic geometry\" OR \"contact geometry\" OR \"geometric evolution equations\")",
+  "total_revista": 119,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:53",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"differential geometry\" OR \"symplectic geometry\" OR \"contact geometry\" OR \"geometric evolution equations\")",
+  "total_revista": 51,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:54",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"general topology\" OR \"topological spaces\")",
+  "total_revista": 21,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:54",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"general topology\" OR \"topological spaces\")",
+  "total_revista": 4,
+  "n_muestra": 4
+ },
+ {
+  "item": "sec:55",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic topology\" OR \"homotopy theory\" OR \"homotopy groups\" OR \"cohomology theories\" OR \"spectral sequences\" OR \"fiber spaces\")",
+  "total_revista": 108,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:55",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"algebraic topology\" OR \"homotopy theory\" OR \"homotopy groups\" OR \"cohomology theories\" OR \"spectral sequences\" OR \"fiber spaces\")",
+  "total_revista": 12,
+  "n_muestra": 12
+ },
+ {
+  "item": "sec:57",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"low-dimensional topology\" OR \"topological manifolds\" OR \"differential topology\" OR \"PL-topology\" OR \"cell complexes\" OR \"generalized manifolds\")",
+  "total_revista": 19,
+  "n_muestra": 19
+ },
+ {
+  "item": "sec:57",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"low-dimensional topology\" OR \"topological manifolds\" OR \"differential topology\" OR \"PL-topology\" OR \"cell complexes\" OR \"generalized manifolds\")",
+  "total_revista": 7,
+  "n_muestra": 7
+ },
+ {
+  "item": "sec:58",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"global analysis\" OR \"infinite-dimensional manifolds\" OR \"differentiable groupoids\" OR \"catastrophe theory\" OR \"theory of singularities\")",
+  "total_revista": 19,
+  "n_muestra": 19
+ },
+ {
+  "item": "sec:58",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"global analysis\" OR \"infinite-dimensional manifolds\" OR \"differentiable groupoids\" OR \"catastrophe theory\" OR \"theory of singularities\")",
+  "total_revista": 38,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:60",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"probability theory\" OR \"stochastic processes\" OR \"stochastic analysis\" OR \"Markov processes\" OR \"limit theorems\" OR \"stochastic geometry\" OR \"rough analysis\" OR \"combinatorial probability\")",
+  "total_revista": 69,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:60",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"probability theory\" OR \"stochastic processes\" OR \"stochastic analysis\" OR \"Markov processes\" OR \"limit theorems\" OR \"stochastic geometry\" OR \"rough analysis\" OR \"combinatorial probability\")",
+  "total_revista": 97,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:62",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (statistics OR \"statistical decision theory\" OR \"parametric inference\" OR \"nonparametric inference\" OR \"multivariate analysis\")",
+  "total_revista": 361,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:62",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (statistics OR \"statistical decision theory\" OR \"parametric inference\" OR \"nonparametric inference\" OR \"multivariate analysis\")",
+  "total_revista": 756,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:65",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"numerical analysis\" OR \"numerical linear algebra\" OR \"error analysis\" OR \"interval analysis\" OR \"computational geometry\")",
+  "total_revista": 143,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:65",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"numerical analysis\" OR \"numerical linear algebra\" OR \"error analysis\" OR \"interval analysis\" OR \"computational geometry\")",
+  "total_revista": 194,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:68",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"theory of computing\" OR \"computer science\" OR algorithms OR \"theory of data\" OR \"discrete mathematics\")",
+  "total_revista": 2805,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:68",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"theory of computing\" OR \"computer science\" OR algorithms OR \"theory of data\" OR \"discrete mathematics\")",
+  "total_revista": 2167,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:94",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"information theory\" OR \"communication theory\" OR \"error-correcting codes\" OR \"error-detecting codes\")",
+  "total_revista": 219,
+  "n_muestra": 20
+ },
+ {
+  "item": "sec:94",
+  "estrato": "BH",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"information theory\" OR \"communication theory\" OR \"error-correcting codes\" OR \"error-detecting codes\")",
+  "total_revista": 128,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"zeta function\" OR \"L-function\" OR \"Riemann hypothesis\" OR \"Dirichlet series\" OR \"Riemann zeta\" OR \"zeta values\" OR \"Hilbert-Polya\" OR \"Euler product\" OR \"zeta regularization\")",
+  "total_revista": 114,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:primos",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"prime numbers\" OR primon OR \"number theory\")",
+  "total_revista": 66,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"automorphic forms\" OR \"automorphic representations\" OR \"modular forms\" OR Langlands OR \"Eisenstein series\" OR \"theta functions\" OR \"elliptic genus\" OR \"modular invariance\")",
+  "total_revista": 354,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"noncommutative geometry\" OR \"field with one element\" OR Arakelov OR \"noncommutative torus\" OR \"noncommutative tori\" OR \"real multiplication\" OR \"Witt vectors\" OR \"Lambda-ring\" OR \"spectral triples\")",
+  "total_revista": 206,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (topos OR toposes OR \"category theory\" OR Lawvere OR \"cohesive homotopy\" OR superpoint OR \"higher structures\")",
+  "total_revista": 52,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"random matrix\" OR \"random matrices\" OR GUE OR \"orthogonal polynomials\" OR \"matrix models\")",
+  "total_revista": 1042,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:razon_aurea",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"golden ratio\")",
+  "total_revista": 6,
+  "n_muestra": 6
+ },
+ {
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"division algebra\" OR \"division algebras\" OR incompleteness OR Godel OR decidability OR undecidable OR \"o-minimal\" OR \"self-reference\")",
+  "total_revista": 372,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND (\"Veneziano amplitude\" OR \"multiple zeta values\" OR polylogarithms OR (motivic OR motives) OR (\"p-adic\" OR adelic) OR \"trace formula\" OR moonshine OR Rademacher OR \"Bost-Connes\" OR \"cosmic Galois\" OR (\"Hopf algebra\" AND renormalization) OR (\"Feynman integrals\" AND (periods OR motives OR motivic OR \"multiple zeta\" OR polylogarithms)) OR (\"path integral\" AND (\"number theory\" OR \"zeta function\" OR \"modular forms\" OR \"p-adic\" OR \"prime numbers\")))",
+  "total_revista": 278,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "ronda": "verificacion_ciega_r1",
+  "candidato": "\"noncommutative spacetime\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND \"noncommutative spacetime\" NOT (\"noncommutative geometry\" OR \"field with one element\" OR Arakelov OR \"noncommutative torus\" OR \"noncommutative tori\" OR \"real multiplication\" OR \"Witt vectors\" OR \"Lambda-ring\" OR \"spectral triples\")",
+  "total_revista": 26,
+  "n_muestra": 20
+ },
+ {
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "ronda": "verificacion_ciega_r1",
+  "candidato": "\"noncommutative spacetime\"",
+  "cadena": "(\"black hole\" OR \"black holes\") NOT (\"string theory\" OR \"quantum gravity\" OR holography OR \"AdS/CFT\" OR \"M-theory\") AND \"noncommutative spacetime\" NOT (\"noncommutative geometry\" OR \"field with one element\" OR Arakelov OR \"noncommutative torus\" OR \"noncommutative tori\" OR \"real multiplication\" OR \"Witt vectors\" OR \"Lambda-ring\" OR \"spectral triples\")",
+  "total_revista": 18,
+  "n_muestra": 18
+ }
+]

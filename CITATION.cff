@@ -1,0 +1,3161 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+title: "The Law of the Instrument in Theoretical Physics: Outline of a research
+  program on the problems of quantum gravity"
+type: software
+version: 0.2.1
+date-released: 2026-12-05
+authors:
+  - family-names: González García
+    given-names: Jorge Armando
+    orcid: https://orcid.org/0009-0000-2845-5486
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: González García
+    given-names: Víctor Manuel
+    orcid: https://orcid.org/0009-0009-0935-2954
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: Dressler Pérez
+    given-names: Itzel Marion
+    affiliation: Independent Researcher
+  - family-names: García Ordóñez
+    given-names: Luz María
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+repository-code: https://github.com/omega-pcf/06-law-instrument
+license: CC-BY-4.0
+keywords:
+  - Quantum gravity
+  - String theory
+  - Representation
+  - Critical realism
+  - Epistemic fallacy
+  - Law of the instrument
+  - Kant
+  - Digital humanities
+abstract: Could the resolution of the problems of quantum gravity be hindered by
+  the man-with-a-hammer syndrome? That is, could it be the representational
+  limitations of the mathematical tools the discipline uses that make its
+  problems hard to solve? In this article we review the relevant literature
+  qualitatively and quantitatively, and we outline a research program supported
+  by preliminary evidence. The procedure and the data are published so that the
+  analysis can be reproduced.
+references:
+  - type: article
+    title: Redrawing Foucault's Social Ontology
+    authors:
+      - family-names: Al-Amoudi
+        given-names: I.
+    year: 2007
+    journal: Organization
+    volume: "14"
+    issue: "4"
+    pages: 543-563
+    doi: 10.1177/1350508407078052
+  - authors:
+      - family-names: Al-Amoudi
+        given-names: I.
+      - family-names: O'Mahoney
+        given-names: J.
+    title: "Ontology: Philosophical discussions and implications for organization
+      studies"
+    date-published: 2015-01-01
+    year: 2015
+    editors:
+      - family-names: Mir
+        given-names: R.
+      - family-names: Willmott
+        given-names: H.
+      - family-names: Greenwood
+        given-names: M.
+    journal: The Routledge Companion to Philosophy in Organization Studies
+    publisher:
+      name: Routledge
+    start: "15"
+    end: "32"
+    type: generic
+  - authors:
+      - family-names: Altland
+        given-names: A.
+      - family-names: Zirnbauer
+        given-names: M. R.
+    doi: 10.1103/PhysRevB.55.1142
+    identifiers:
+      - type: doi
+        value: 10.1103/PhysRevB.55.1142
+    title: Nonstandard symmetry classes in mesoscopic normal-superconducting hybrid
+      structures
+    date-published: 1997-01-01
+    year: 1997
+    issue: "2"
+    journal: Physical Review B
+    start: "1142"
+    end: "1161"
+    type: article
+    volume: "55"
+  - authors:
+      - family-names: Archer
+        given-names: M. S.
+    title: "Culture and Agency: The Place of Culture in Social Theory"
+    date-published: 1988-01-01
+    year: 1988
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Archer
+        given-names: M.
+      - family-names: Bhaskar
+        given-names: R.
+      - family-names: Collier
+        given-names: A.
+      - family-names: Lawson
+        given-names: T.
+      - family-names: Norrie
+        given-names: A.
+    title: "Critical Realism: Essential Readings"
+    date-published: 1998-01-01
+    year: 1998
+    publisher:
+      name: Routledge
+    type: book
+  - authors:
+      - family-names: Artin
+        given-names: M.
+      - family-names: Grothendieck
+        given-names: A.
+      - family-names: Verdier
+        given-names: J.-L.
+    title: Théorie des topos et cohomologie étale des schémas (SGA 4)
+    date-published: 1972-01-01
+    year: 1972
+    notes: Lecture Notes in Mathematics 269, 270, 305; the three volumes appeared
+      1972-1973.
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - name: Associate Editors of Mathematical Reviews and zbMATH
+    title: "MSC2020: Mathematics Subject Classification System"
+    date-published: 2020-01-01
+    year: 2020
+    publisher:
+      name: American Mathematical Society and FIZ Karlsruhe
+    type: generic
+  - authors:
+      - family-names: Baez
+        given-names: J. C.
+    doi: 10.1090/S0273-0979-01-00934-X
+    identifiers:
+      - type: doi
+        value: 10.1090/S0273-0979-01-00934-X
+    title: The octonions
+    date-published: 2002-01-01
+    year: 2002
+    issue: "2"
+    journal: Bulletin of the AMS
+    start: "145"
+    end: "205"
+    type: article
+    volume: "39"
+  - authors:
+      - family-names: Banks
+        given-names: T.
+      - family-names: Fischler
+        given-names: W.
+      - family-names: Shenker
+        given-names: S. H.
+      - family-names: Susskind
+        given-names: L.
+    doi: 10.1103/PhysRevD.55.5112
+    identifiers:
+      - type: doi
+        value: 10.1103/PhysRevD.55.5112
+    title: "M theory as a matrix model: A conjecture"
+    date-published: 1997-01-01
+    year: 1997
+    issue: "8"
+    journal: Physical Review D
+    start: "5112"
+    end: "5128"
+    type: article
+    volume: "55"
+  - authors:
+      - family-names: Bao
+        given-names: N.
+      - family-names: Penington
+        given-names: G.
+      - family-names: Sorce
+        given-names: J.
+      - family-names: Wall
+        given-names: A. C.
+    doi: 10.1007/JHEP11(2019)069
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP11(2019)069
+    title: "Beyond toy models: Distilling tensor networks in full AdS/CFT"
+    date-published: 2019-01-01
+    year: 2019
+    issue: "11"
+    journal: JHEP
+    start: "069"
+    type: article
+    volume: "2019"
+  - authors:
+      - family-names: Barrow
+        given-names: J. D.
+    doi: 10.1017/CBO9780511974236.014
+    identifiers:
+      - type: doi
+        value: 10.1017/CBO9780511974236.014
+    title: Gödel and Physics
+    date-published: 2011-01-01
+    year: 2011
+    editors:
+      - family-names: Baaz
+        given-names: M.
+      - family-names: Papadimitriou
+        given-names: C. H.
+      - family-names: Putnam
+        given-names: H. W.
+      - family-names: Scott
+        given-names: D. S.
+      - family-names: Harper
+        given-names: C. L.
+    journal: "Kurt Gödel and the Foundations of Mathematics: Horizons of Truth"
+    publisher:
+      name: Cambridge University Press
+    start: "255"
+    end: "276"
+    type: generic
+  - authors:
+      - family-names: Barthes
+        given-names: R.
+    title: Le degré zéro de l'écriture
+    date-published: 1953-01-01
+    year: 1953
+    publisher:
+      name: Seuil
+    type: book
+  - authors:
+      - family-names: Batterman
+        given-names: R. W.
+      - family-names: Rice
+        given-names: C. C.
+    doi: 10.1086/676677
+    identifiers:
+      - type: doi
+        value: 10.1086/676677
+    title: Minimal model explanations
+    date-published: 2014-01-01
+    year: 2014
+    issue: "3"
+    journal: Philosophy of Science
+    start: "349"
+    end: "376"
+    type: article
+    volume: "81"
+  - authors:
+      - family-names: Bedini
+        given-names: S. A.
+    title: The Pope's Elephant
+    date-published: 1997-01-01
+    year: 1997
+    publisher:
+      name: Carcanet
+    type: book
+  - authors:
+      - family-names: Benacerraf
+        given-names: P.
+    doi: 10.2307/2183530
+    identifiers:
+      - type: doi
+        value: 10.2307/2183530
+    title: What numbers could not be
+    date-published: 1965-01-01
+    year: 1965
+    issue: "1"
+    journal: The Philosophical Review
+    start: "47"
+    end: "73"
+    type: article
+    volume: "74"
+  - authors:
+      - family-names: Bender
+        given-names: E. M.
+      - family-names: Gebru
+        given-names: T.
+      - family-names: McMillan-Major
+        given-names: A.
+      - family-names: Shmitchell
+        given-names: S.
+    doi: 10.1145/3442188.3445922
+    identifiers:
+      - type: doi
+        value: 10.1145/3442188.3445922
+    title: "On the dangers of stochastic parrots: Can language models be too big?"
+    date-published: 2021-01-01
+    year: 2021
+    journal: Proceedings of FAccT '21
+    start: "610"
+    end: "623"
+    type: conference-paper
+  - authors:
+      - family-names: Benioff
+        given-names: P. A.
+    doi: 10.1063/1.522953
+    identifiers:
+      - type: doi
+        value: 10.1063/1.522953
+    title: Models of Zermelo Frankel set theory as carriers for the mathematics of
+      physics. I and II
+    date-published: 1976-01-01
+    year: 1976
+    issue: "5"
+    journal: Journal of Mathematical Physics
+    notes: Two separate papers in one issue; part II has DOI 10.1063/1.522954.
+    start: "618"
+    end: 628 and 629
+    type: article
+    volume: "17"
+  - authors:
+      - family-names: Benton
+        given-names: T.
+    title: "Realism and social science: Some comments on Roy Bhaskar's The
+      Possibility of Naturalism"
+    date-published: 1998-01-01
+    year: 1998
+    editors:
+      - family-names: Archer
+        given-names: M.
+      - family-names: Bhaskar
+        given-names: R.
+      - family-names: Collier
+        given-names: A.
+      - family-names: Lawson
+        given-names: T.
+      - family-names: Norrie
+        given-names: A.
+    journal: "Critical Realism: Essential Readings"
+    notes: First published in Radical Philosophy 27 (1981); reprinted in this volume.
+    publisher:
+      name: Routledge
+    start: "297"
+    end: "312"
+    type: generic
+  - authors:
+      - family-names: Bhaskar
+        given-names: R.
+    title: A Realist Theory of Science
+    date-published: 2008-01-01
+    year: 2008
+    notes: First published 1975; Routledge reissue 2008.
+    publisher:
+      name: Routledge
+    type: book
+  - authors:
+      - family-names: Boecio
+    title: De institutione arithmetica libri duo
+    date-published: 1867-01-01
+    year: 1867
+    editors:
+      - family-names: Friedlein
+        given-names: G.
+    publisher:
+      name: Teubner
+    type: book
+  - authors:
+      - family-names: Berry
+        given-names: M. V.
+      - family-names: Keating
+        given-names: J. P.
+    doi: 10.1137/S0036144598347497
+    identifiers:
+      - type: doi
+        value: 10.1137/S0036144598347497
+    title: The Riemann zeros and eigenvalue asymptotics
+    date-published: 1999-01-01
+    year: 1999
+    issue: "2"
+    journal: SIAM Review
+    start: "236"
+    end: "266"
+    type: article
+    volume: "41"
+  - authors:
+      - family-names: Boehm
+        given-names: B. W.
+    doi: 10.1109/2.59
+    identifiers:
+      - type: doi
+        value: 10.1109/2.59
+    title: A spiral model of software development and enhancement
+    date-published: 1988-01-01
+    year: 1988
+    issue: "5"
+    journal: Computer
+    start: "61"
+    end: "72"
+    type: article
+    volume: "21"
+  - authors:
+      - family-names: Borger
+        given-names: J.
+    doi: 10.48550/arXiv.0906.3146
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.0906.3146
+      - type: url
+        value: https://arxiv.org/abs/0906.3146
+    title: Λ-rings and the field with one element
+    url: https://arxiv.org/abs/0906.3146
+    date-published: 2009-01-01
+    year: 2009
+    journal: arXiv
+    notes: arXiv:0906.3146
+    type: article
+  - authors:
+      - family-names: Bott
+        given-names: R.
+      - family-names: Milnor
+        given-names: J.
+    doi: 10.1090/S0002-9904-1958-10166-4
+    identifiers:
+      - type: doi
+        value: 10.1090/S0002-9904-1958-10166-4
+    title: On the parallelizability of the spheres
+    date-published: 1958-01-01
+    year: 1958
+    issue: "3"
+    journal: Bull. AMS
+    start: "87"
+    end: "89"
+    type: article
+    volume: "64"
+  - authors:
+      - family-names: Bousso
+        given-names: R.
+      - family-names: Susskind
+        given-names: L.
+    doi: 10.1103/PhysRevD.85.045007
+    identifiers:
+      - type: doi
+        value: 10.1103/PhysRevD.85.045007
+    title: Multiverse interpretation of quantum mechanics
+    date-published: 2012-01-01
+    year: 2012
+    journal: Phys. Rev. D
+    notes: Cite key says 2011; Physical Review D published the article on 6 February
+      2012.
+    start: "045007"
+    type: article
+    volume: "85"
+  - authors:
+      - family-names: Cantor
+        given-names: G.
+    doi: 10.1007/BF02124929
+    identifiers:
+      - type: doi
+        value: 10.1007/BF02124929
+    title: Beiträge zur Begründung der transfiniten Mengenlehre
+    date-published: 1895-01-01
+    year: 1895
+    issue: "4"
+    journal: Mathematische Annalen
+    start: "481"
+    end: "512"
+    type: article
+    volume: "46"
+  - authors:
+      - family-names: Cao
+        given-names: T. Y.
+    doi: 10.1093/acprof:oso/9780199269693.003.0002
+    identifiers:
+      - type: doi
+        value: 10.1093/acprof:oso/9780199269693.003.0002
+    title: Structural realism and quantum gravity
+    date-published: 2006-01-01
+    year: 2006
+    editors:
+      - family-names: Rickles
+        given-names: D.
+      - family-names: French
+        given-names: S.
+      - family-names: Saatsi
+        given-names: J.
+    journal: The Structural Foundations of Quantum Gravity
+    publisher:
+      name: Oxford University Press
+    start: "40"
+    end: "52"
+    type: generic
+  - authors:
+      - family-names: Caramello
+        given-names: O.
+    title: "Theories, Sites, Toposes: Relating and Studying Mathematical Theories
+      through Topos-Theoretic “Bridges”"
+    date-published: 2018-01-01
+    year: 2018
+    notes: Cite key says 2017; Oxford University Press published the book on 21
+      February 2018.
+    publisher:
+      name: Oxford University Press
+    type: book
+  - authors:
+      - family-names: Carlson
+        given-names: J.
+      - family-names: Jaffe
+        given-names: A.
+      - family-names: Wiles
+        given-names: A.
+    title: The Millennium Prize Problems
+    date-published: 2006-01-01
+    year: 2006
+    publisher:
+      name: Clay Mathematics Institute and American Mathematical Society
+    type: book
+  - authors:
+      - family-names: Cassirer
+        given-names: E.
+    title: Substanzbegriff und Funktionsbegriff
+    date-published: 1910-01-01
+    year: 1910
+    publisher:
+      name: Bruno Cassirer
+    type: book
+  - authors:
+      - family-names: Chartier
+        given-names: R.
+    doi: 10.3406/ahess.1989.283667
+    identifiers:
+      - type: doi
+        value: 10.3406/ahess.1989.283667
+    title: Le monde comme représentation
+    date-published: 1989-01-01
+    year: 1989
+    issue: "6"
+    journal: Annales. Histoire, Sciences Sociales
+    start: "1505"
+    end: "1520"
+    type: article
+    volume: "44"
+  - authors:
+      - family-names: Coleman
+        given-names: S.
+      - family-names: Mandula
+        given-names: J.
+    doi: 10.1103/PhysRev.159.1251
+    identifiers:
+      - type: doi
+        value: 10.1103/PhysRev.159.1251
+    title: All possible symmetries of the S matrix
+    date-published: 1967-01-01
+    year: 1967
+    issue: "5"
+    journal: Physical Review
+    start: "1251"
+    end: "1256"
+    type: article
+    volume: "159"
+  - authors:
+      - family-names: Collier
+        given-names: A.
+    title: Stratified explanation and Marx's conception of history
+    date-published: 1998-01-01
+    year: 1998
+    editors:
+      - family-names: Archer
+        given-names: M.
+      - family-names: Bhaskar
+        given-names: R.
+      - family-names: Collier
+        given-names: A.
+      - family-names: Lawson
+        given-names: T.
+      - family-names: Norrie
+        given-names: A.
+    journal: "Critical Realism: Essential Readings"
+    publisher:
+      name: Routledge
+    type: generic
+  - authors:
+      - family-names: Connes
+        given-names: A.
+    doi: 10.1007/s000290050042
+    identifiers:
+      - type: doi
+        value: 10.1007/s000290050042
+    title: Trace formula in noncommutative geometry and the zeros of the Riemann
+      zeta function
+    date-published: 1999-01-01
+    year: 1999
+    issue: "1"
+    journal: Selecta Mathematica
+    start: "29"
+    end: "106"
+    type: article
+    volume: "5"
+  - authors:
+      - family-names: Connes
+        given-names: A.
+      - family-names: Consani
+        given-names: C.
+    doi: 10.1112/S0010437X09004692
+    identifiers:
+      - type: doi
+        value: 10.1112/S0010437X09004692
+    title: Schemes over 𝔽₁ and zeta functions
+    date-published: 2010-01-01
+    year: 2010
+    issue: "6"
+    journal: Compositio Mathematica
+    start: "1383"
+    end: "1415"
+    type: article
+    volume: "146"
+  - authors:
+      - family-names: Connes
+        given-names: A.
+      - family-names: Douglas
+        given-names: M. R.
+      - family-names: Schwarz
+        given-names: A.
+    doi: 10.1088/1126-6708/1998/02/003
+    identifiers:
+      - type: doi
+        value: 10.1088/1126-6708/1998/02/003
+    title: Noncommutative geometry and Matrix theory
+    date-published: 1998-01-01
+    year: 1998
+    issue: "02"
+    journal: JHEP
+    start: "003"
+    type: article
+    volume: "1998"
+  - authors:
+      - family-names: Cotler
+        given-names: J. S.
+      - family-names: Gur-Ari
+        given-names: G.
+      - family-names: Hanada
+        given-names: M.
+      - family-names: Polchinski
+        given-names: J.
+      - family-names: Saad
+        given-names: P.
+      - family-names: Shenker
+        given-names: S. H.
+      - family-names: Stanford
+        given-names: D.
+      - family-names: Streicher
+        given-names: A.
+      - family-names: Tezuka
+        given-names: M.
+    doi: 10.1007/JHEP05(2017)118
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP05(2017)118
+    title: Black holes and random matrices
+    date-published: 2017-01-01
+    year: 2017
+    issue: "5"
+    journal: JHEP
+    start: "118"
+    type: article
+    volume: "2017"
+  - authors:
+      - family-names: Crowther
+        given-names: K.
+    title: "Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity"
+    date-published: 2014-01-01
+    year: 2014
+    thesis-type: PhD thesis
+    institution:
+      name: University of Sydney
+    type: thesis
+  - authors:
+      - family-names: Cubitt
+        given-names: T. S.
+      - family-names: Pérez-García
+        given-names: D.
+      - family-names: Wolf
+        given-names: M. M.
+    doi: 10.1038/nature16059
+    identifiers:
+      - type: doi
+        value: 10.1038/nature16059
+    title: Undecidability of the spectral gap
+    date-published: 2015-01-01
+    year: 2015
+    issue: "7581"
+    journal: Nature
+    start: "207"
+    end: "211"
+    type: article
+    volume: "528"
+  - authors:
+      - family-names: Dardashti
+        given-names: R.
+      - family-names: Dawid
+        given-names: R.
+      - family-names: Thébault
+        given-names: K.
+    doi: 10.1017/9781108671224
+    identifiers:
+      - type: doi
+        value: 10.1017/9781108671224
+    title: Why Trust a Theory?
+    date-published: 2019-01-01
+    year: 2019
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Dardashti
+        given-names: R.
+      - family-names: Hartmann
+        given-names: S.
+      - family-names: Thébault
+        given-names: K.
+      - family-names: Winsberg
+        given-names: E.
+    doi: 10.1016/j.shpsb.2019.04.004
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsb.2019.04.004
+    title: "Hawking radiation and analogue experiments: A Bayesian analysis"
+    date-published: 2019-01-01
+    year: 2019
+    journal: Studies in History and Philosophy of Modern Physics
+    start: "1"
+    end: "11"
+    type: article
+    volume: "67"
+  - authors:
+      - family-names: Dardashti
+        given-names: R.
+      - family-names: Thébault
+        given-names: K. P. Y.
+      - family-names: Winsberg
+        given-names: E.
+    doi: 10.1093/bjps/axv010
+    identifiers:
+      - type: doi
+        value: 10.1093/bjps/axv010
+    title: "Confirmation via analogue simulation: What dumb holes could tell us
+      about gravity"
+    date-published: 2017-01-01
+    year: 2017
+    issue: "1"
+    journal: The British Journal for the Philosophy of Science
+    start: "55"
+    end: "89"
+    type: article
+    volume: "68"
+  - authors:
+      - family-names: Dawid
+        given-names: R.
+    doi: 10.1017/CBO9781139342513
+    identifiers:
+      - type: doi
+        value: 10.1017/CBO9781139342513
+    title: String Theory and the Scientific Method
+    date-published: 2013-01-01
+    year: 2013
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: De Clerck
+        given-names: M.
+      - family-names: Hartnoll
+        given-names: S. A.
+      - family-names: Yang
+        given-names: M.
+    identifiers:
+      - type: url
+        value: https://arxiv.org/abs/2507.08788
+    title: Wheeler–DeWitt wavefunctions for 5d BKL dynamics, automorphic L-functions
+      and complex primon gases
+    url: https://arxiv.org/abs/2507.08788
+    date-published: 2025-01-01
+    year: 2025
+    journal: arXiv
+    notes: arXiv:2507.08788
+    type: article
+  - authors:
+      - family-names: De Haro
+        given-names: S.
+    doi: 10.1016/j.shpsb.2015.08.004
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsb.2015.08.004
+    title: "Dualities and emergent gravity: Gauge/gravity duality"
+    date-published: 2017-01-01
+    year: 2017
+    journal: Studies in History and Philosophy of Modern Physics
+    notes: Cite key deharo2015 embeds 2015 (Crossref online-first date); journal
+      publication year is 2017.
+    start: "109"
+    end: "125"
+    type: article
+    volume: "59"
+  - authors:
+      - family-names: De Haro
+        given-names: S.
+      - family-names: Butterfield
+        given-names: J.
+    doi: 10.1007/978-3-319-64813-2_12
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-319-64813-2_12
+    title: A schema for duality, illustrated by bosonization
+    date-published: 2018-01-01
+    year: 2018
+    editors:
+      - family-names: Kouneiher
+        given-names: J.
+    journal: Foundations of Mathematics and Physics One Century After Hilbert
+    publisher:
+      name: Springer
+    start: "305"
+    end: "376"
+    type: generic
+  - authors:
+      - family-names: Deligne
+        given-names: P.
+      - family-names: Mumford
+        given-names: D.
+    doi: 10.1007/BF02684599
+    identifiers:
+      - type: doi
+        value: 10.1007/BF02684599
+    title: The irreducibility of the space of curves of given genus
+    date-published: 1969-01-01
+    year: 1969
+    journal: Publications Mathématiques de l'IHÉS
+    start: "75"
+    end: "109"
+    type: article
+    volume: "36"
+  - authors:
+      - family-names: Deligne
+        given-names: P.
+    doi: 10.1007/BF02684373
+    identifiers:
+      - type: doi
+        value: 10.1007/BF02684373
+    title: La conjecture de Weil. I.
+    date-published: 1974-01-01
+    year: 1974
+    journal: Publications Mathématiques de l'IHÉS
+    start: "273"
+    end: "307"
+    type: article
+    volume: "43"
+  - authors:
+      - family-names: Descartes
+        given-names: R.
+    title: Discours de la méthode pour bien conduire sa raison, et chercher la
+      vérité dans les sciences
+    date-published: 1637-01-01
+    year: 1637
+    publisher:
+      name: Ian Maire
+    type: book
+  - authors:
+      - family-names: D'Hoker
+        given-names: E.
+      - family-names: Phong
+        given-names: D. H.
+    doi: 10.1103/RevModPhys.60.917
+    identifiers:
+      - type: doi
+        value: 10.1103/RevModPhys.60.917
+    title: The geometry of string perturbation theory
+    date-published: 1988-01-01
+    year: 1988
+    issue: "4"
+    journal: Reviews of Modern Physics
+    start: "917"
+    end: "1065"
+    type: article
+    volume: "60"
+  - authors:
+      - family-names: Dickens
+        given-names: P. G.
+    doi: 10.1558/jcr.v10i1.5
+    identifiers:
+      - type: doi
+        value: 10.1558/jcr.v10i1.5
+    title: Society, subjectivity and the cosmos
+    date-published: 2011-01-01
+    year: 2011
+    issue: "1"
+    journal: Journal of Critical Realism
+    start: "5"
+    end: "35"
+    type: article
+    volume: "10"
+  - authors:
+      - family-names: D'Ignazio
+        given-names: C.
+      - family-names: Klein
+        given-names: L. F.
+    title: Data Feminism
+    date-published: 2020-01-01
+    year: 2020
+    publisher:
+      name: MIT Press
+    type: book
+  - authors:
+      - family-names: Dirac
+        given-names: P. A. M.
+    doi: 10.1098/rspa.1931.0130
+    identifiers:
+      - type: doi
+        value: 10.1098/rspa.1931.0130
+    title: Quantised singularities in the electromagnetic field
+    date-published: 1931-01-01
+    year: 1931
+    issue: "821"
+    journal: Proceedings of the Royal Society of London A
+    start: "60"
+    end: "72"
+    type: article
+    volume: "133"
+  - authors:
+      - family-names: Döring
+        given-names: A.
+      - family-names: Isham
+        given-names: C. J.
+    doi: 10.1063/1.2883740
+    identifiers:
+      - type: doi
+        value: 10.1063/1.2883740
+    title: "A topos foundation for theories of physics: I. Formal languages for
+      physics"
+    date-published: 2008-01-01
+    year: 2008
+    issue: "5"
+    journal: Journal of Mathematical Physics
+    start: "053515"
+    type: article
+    volume: "49"
+  - authors:
+      - family-names: Drucker
+        given-names: J.
+    doi: 10.63744/r4ysrh7ae534
+    identifiers:
+      - type: doi
+        value: 10.63744/r4ysrh7ae534
+    title: Humanities approaches to graphical display
+    date-published: 2011-01-01
+    year: 2011
+    issue: "1"
+    journal: Digital Humanities Quarterly
+    type: article
+    volume: "5"
+  - authors:
+      - family-names: Dürer
+        given-names: A.
+    title: Rhinocerus [woodcut]
+    date-published: 1515-01-01
+    year: 1515
+    type: generic
+  - authors:
+      - family-names: Dürer
+        given-names: A.
+    title: Underweysung der Messung mit dem Zirckel und Richtscheyt
+    date-published: 1525-01-01
+    year: 1525
+    publisher:
+      name: Nuremberg
+    type: book
+  - authors:
+      - family-names: Dürer
+        given-names: A.
+    title: Vier Bücher von menschlicher Proportion
+    date-published: 1528-01-01
+    year: 1528
+    publisher:
+      name: Nuremberg
+    type: book
+  - authors:
+      - family-names: Dyson
+        given-names: F. J.
+    doi: 10.1063/1.1703863
+    identifiers:
+      - type: doi
+        value: 10.1063/1.1703863
+    title: The Threefold Way. Algebraic Structure of Symmetry Groups and Ensembles
+      in Quantum Mechanics
+    date-published: 1962-01-01
+    year: 1962
+    journal: Journal of Mathematical Physics
+    start: "1199"
+    end: "1215"
+    type: article
+    volume: "3"
+  - authors:
+      - family-names: Ellis
+        given-names: G.
+      - family-names: Silk
+        given-names: J.
+    doi: 10.1038/516321a
+    identifiers:
+      - type: doi
+        value: 10.1038/516321a
+    title: "Scientific method: Defend the integrity of physics"
+    date-published: 2014-01-01
+    year: 2014
+    journal: Nature
+    start: "321"
+    end: "323"
+    type: article
+    volume: "516"
+  - authors:
+      - family-names: Elvang
+        given-names: H.
+      - family-names: Herderschee
+        given-names: A.
+      - family-names: Morales
+        given-names: R.
+    identifiers:
+      - type: url
+        value: https://arxiv.org/abs/2601.11705
+    title: String theory from maximal supersymmetry
+    url: https://arxiv.org/abs/2601.11705
+    date-published: 2026-01-01
+    year: 2026
+    journal: arXiv
+    notes: arXiv:2601.11705
+    type: article
+  - authors:
+      - name: Encyclopaedia Britannica
+    identifiers:
+      - type: url
+        value: https://www.britannica.com/science/physics-science
+    title: Physics
+    url: https://www.britannica.com/science/physics-science
+    date-published: 2026-01-01
+    year: 2026
+    journal: Encyclopaedia Britannica
+    notes: No publication date stated on the page; accessed November 29, 2026.
+    type: website
+  - authors:
+      - family-names: Fleck
+        given-names: L.
+    title: Entstehung und Entwicklung einer wissenschaftlichen Tatsache
+    date-published: 1935-01-01
+    year: 1935
+    publisher:
+      name: Schwabe
+    type: book
+  - authors:
+      - family-names: Fletcher
+        given-names: A. J.
+    doi: 10.4135/9781529721263.n9
+    identifiers:
+      - type: doi
+        value: 10.4135/9781529721263.n9
+    title: "Critical realism: Philosophical and methodological considerations"
+    date-published: 2020-01-01
+    year: 2020
+    editors:
+      - family-names: Järvinen
+        given-names: M.
+      - family-names: Mik-Meyer
+        given-names: N.
+    journal: "Qualitative Analysis: Eight Approaches for the Social Sciences"
+    publisher:
+      name: SAGE
+    start: "173"
+    end: "194"
+    type: generic
+  - authors:
+      - family-names: Foucault
+        given-names: M.
+    title: Les mots et les choses
+    date-published: 1966-01-01
+    year: 1966
+    publisher:
+      name: Gallimard
+    type: book
+  - authors:
+      - family-names: Foucault
+        given-names: M.
+    title: L'archéologie du savoir
+    date-published: 1969-01-01
+    year: 1969
+    publisher:
+      name: Gallimard
+    type: book
+  - authors:
+      - family-names: Foucault
+        given-names: M.
+    title: Surveiller et punir. Naissance de la prison
+    date-published: 1975-01-01
+    year: 1975
+    publisher:
+      name: Gallimard
+    type: book
+  - authors:
+      - family-names: Foucault
+        given-names: M.
+    title: What is Enlightenment?
+    date-published: 1984-01-01
+    year: 1984
+    editors:
+      - family-names: Rabinow
+        given-names: P.
+    journal: The Foucault Reader
+    publisher:
+      name: Pantheon
+    start: "32"
+    end: "50"
+    type: generic
+  - authors:
+      - family-names: Frege
+        given-names: G.
+    title: Die Grundlagen der Arithmetik
+    date-published: 1884-01-01
+    year: 1884
+    publisher:
+      name: Koebner
+    type: book
+  - authors:
+      - family-names: French
+        given-names: S.
+      - family-names: Saatsi
+        given-names: J.
+    doi: 10.1086/518325
+    identifiers:
+      - type: doi
+        value: 10.1086/518325
+    title: "Realism about structure: The semantic view and nonlinguistic
+      representations"
+    date-published: 2006-01-01
+    year: 2006
+    issue: "5"
+    journal: Philosophy of Science
+    start: "548"
+    end: "559"
+    type: article
+    volume: "73"
+  - authors:
+      - family-names: Freund
+        given-names: P. G. O.
+      - family-names: Witten
+        given-names: E.
+    doi: 10.1016/0370-2693(87)91357-8
+    identifiers:
+      - type: doi
+        value: 10.1016/0370-2693(87)91357-8
+    title: Adelic string amplitudes
+    date-published: 1987-01-01
+    year: 1987
+    issue: "2"
+    journal: Physics Letters B
+    start: "191"
+    end: "194"
+    type: article
+    volume: "199"
+  - authors:
+      - family-names: Friedman
+        given-names: M.
+    title: Dynamics of Reason
+    date-published: 2001-01-01
+    year: 2001
+    publisher:
+      name: CSLI
+    type: book
+  - authors:
+      - family-names: Friedman
+        given-names: M.
+    doi: 10.1086/341048
+    identifiers:
+      - type: doi
+        value: 10.1086/341048
+    title: Kant, Kuhn, and the rationality of science
+    date-published: 2002-01-01
+    year: 2002
+    issue: "2"
+    journal: Philosophy of Science
+    start: "171"
+    end: "190"
+    type: article
+    volume: "69"
+  - authors:
+      - family-names: Frigg
+        given-names: R.
+      - family-names: Hartmann
+        given-names: S.
+    identifiers:
+      - type: url
+        value: https://plato.stanford.edu/archives/sum2018/entries/models-science/
+    title: Models in Science
+    url: https://plato.stanford.edu/archives/sum2018/entries/models-science/
+    date-published: 2018-01-01
+    year: 2018
+    editors:
+      - family-names: Zalta
+        given-names: E. N.
+    journal: The Stanford Encyclopedia of Philosophy
+    notes: Summer 2018 edition; substantive revision of June 25, 2012 (cite key
+      frigghartmann2012); section §4.2; accessed November 3, 2026.
+    type: website
+  - authors:
+      - family-names: Frigg
+        given-names: R.
+      - family-names: Hartmann
+        given-names: S.
+    identifiers:
+      - type: url
+        value: https://plato.stanford.edu/entries/models-science/
+    title: Models in Science
+    url: https://plato.stanford.edu/entries/models-science/
+    date-published: 2025-01-01
+    year: 2025
+    editors:
+      - family-names: Zalta
+        given-names: E. N.
+      - family-names: Nodelman
+        given-names: U.
+    journal: The Stanford Encyclopedia of Philosophy
+    notes: Substantive revision of April 2, 2025; accessed November 3, 2026.
+    type: website
+  - authors:
+      - family-names: Frigg
+        given-names: R.
+      - family-names: Nguyen
+        given-names: J.
+    doi: 10.1007/978-3-030-45153-0
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-030-45153-0
+    title: "Modelling Nature: An Opinionated Introduction to Scientific
+      Representation"
+    date-published: 2020-01-01
+    year: 2020
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - family-names: Frobenius
+        given-names: F. G.
+    doi: 10.1515/crll.1878.84.1
+    identifiers:
+      - type: doi
+        value: 10.1515/crll.1878.84.1
+    title: Über lineare Substitutionen und bilineare Formen
+    date-published: 1878-01-01
+    year: 1878
+    journal: Journal für die reine und angewandte Mathematik
+    start: "1"
+    end: "63"
+    type: article
+    volume: "84"
+  - authors:
+      - family-names: Fulton
+        given-names: W.
+      - family-names: Harris
+        given-names: J.
+    doi: 10.1007/978-1-4612-0979-9
+    identifiers:
+      - type: doi
+        value: 10.1007/978-1-4612-0979-9
+    title: "Representation Theory: A First Course"
+    date-published: 1991-01-01
+    year: 1991
+    notes: Graduate Texts in Mathematics 129
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - family-names: Fumagalli
+        given-names: R.
+    doi: 10.1007/s10670-015-9749-7
+    identifiers:
+      - type: doi
+        value: 10.1007/s10670-015-9749-7
+    title: Why we cannot learn from minimal models
+    date-published: 2016-01-01
+    year: 2016
+    issue: "3"
+    journal: Erkenntnis
+    start: "433"
+    end: "455"
+    type: article
+    volume: "81"
+  - authors:
+      - family-names: Gelfert
+        given-names: A.
+    doi: 10.1007/978-3-319-27954-1
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-319-27954-1
+    title: How to Do Science with Models
+    date-published: 2016-01-01
+    year: 2016
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - family-names: Gelfert
+        given-names: A.
+    doi: 10.1007/978-3-030-32722-4_1
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-030-32722-4_1
+    title: "Probing possibilities: Toy models, minimal models, and exploratory models"
+    date-published: 2019-01-01
+    year: 2019
+    journal: Model-Based Reasoning in Science and Technology
+    notes: "Series: Studies in Applied Philosophy, Epistemology and Rational Ethics."
+    publisher:
+      name: Springer
+    start: "3"
+    end: "19"
+    type: generic
+  - authors:
+      - family-names: Gibbard
+        given-names: A.
+      - family-names: Varian
+        given-names: H. R.
+    doi: 10.5840/jphil1978751111
+    identifiers:
+      - type: doi
+        value: 10.5840/jphil1978751111
+    title: Economic models
+    date-published: 1978-01-01
+    year: 1978
+    issue: "11"
+    journal: The Journal of Philosophy
+    start: "664"
+    end: "677"
+    type: article
+    volume: "75"
+  - authors:
+      - family-names: Ginzburg
+        given-names: C.
+    doi: 10.1086/448699
+    identifiers:
+      - type: doi
+        value: 10.1086/448699
+    title: "Microhistory: Two or three things that I know about it"
+    date-published: 1993-01-01
+    year: 1993
+    issue: "1"
+    journal: Critical Inquiry
+    start: "10"
+    end: "35"
+    type: article
+    volume: "20"
+  - authors:
+      - family-names: Gödel
+        given-names: K.
+    doi: 10.1007/bf01700692
+    identifiers:
+      - type: doi
+        value: 10.1007/bf01700692
+    title: Über formal unentscheidbare Sätze der Principia Mathematica und
+      verwandter Systeme I
+    date-published: 1931-01-01
+    year: 1931
+    journal: Monatsh. Math. Phys.
+    start: "173"
+    end: "198"
+    type: article
+    volume: "38"
+  - authors:
+      - name: González, J. et al.
+    title: Articles of the program (OZ, HPPS, CR, CW6, Fun)
+    notes: In preparation; no date stated and no external record found.
+    type: historical-work
+  - authors:
+      - family-names: Grüne-Yanoff
+        given-names: T.
+    doi: 10.1007/s10670-008-9138-6
+    identifiers:
+      - type: doi
+        value: 10.1007/s10670-008-9138-6
+    title: Learning from minimal economic models
+    date-published: 2009-01-01
+    year: 2009
+    issue: "1"
+    journal: Erkenntnis
+    start: "81"
+    end: "99"
+    type: article
+    volume: "70"
+  - authors:
+      - family-names: Grüninger
+        given-names: M.
+      - family-names: Fox
+        given-names: M. S.
+    title: Methodology for the design and evaluation of ontologies
+    date-published: 1995-01-01
+    year: 1995
+    journal: IJCAI Workshop on Basic Ontological Issues in Knowledge Sharing
+    type: conference-paper
+  - authors:
+      - family-names: Gubser
+        given-names: S. S.
+      - family-names: Knaute
+        given-names: J.
+      - family-names: Parikh
+        given-names: S.
+      - family-names: Samberg
+        given-names: A.
+      - family-names: Witaszczyk
+        given-names: P.
+    doi: 10.1007/s00220-016-2813-6
+    identifiers:
+      - type: doi
+        value: 10.1007/s00220-016-2813-6
+    title: p-adic AdS/CFT
+    date-published: 2017-01-01
+    year: 2017
+    issue: "3"
+    journal: Communications in Mathematical Physics
+    start: "1019"
+    end: "1059"
+    type: article
+    volume: "352"
+  - authors:
+      - family-names: Haag
+        given-names: R.
+      - family-names: Łopuszański
+        given-names: J. T.
+      - family-names: Sohnius
+        given-names: M.
+    doi: 10.1016/0550-3213(75)90279-5
+    identifiers:
+      - type: doi
+        value: 10.1016/0550-3213(75)90279-5
+    title: All possible generators of supersymmetries of the S-matrix
+    date-published: 1975-01-01
+    year: 1975
+    issue: "2"
+    journal: Nuclear Physics B
+    start: "257"
+    end: "274"
+    type: article
+    volume: "88"
+  - authors:
+      - family-names: Hacking
+        given-names: I.
+    doi: 10.1017/cbo9780511814563
+    identifiers:
+      - type: doi
+        value: 10.1017/cbo9780511814563
+    title: Representing and Intervening
+    date-published: 1983-01-01
+    year: 1983
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Haraway
+        given-names: D.
+    doi: 10.2307/3178066
+    identifiers:
+      - type: doi
+        value: 10.2307/3178066
+    title: "Situated Knowledges: The Science Question in Feminism and the Privilege
+      of Partial Perspective"
+    date-published: 1988-01-01
+    year: 1988
+    issue: "3"
+    journal: Feminist Studies
+    start: "575"
+    end: "599"
+    type: article
+    volume: "14"
+  - authors:
+      - family-names: Harding
+        given-names: S.
+    title: "Introduction: Is there a feminist method?"
+    date-published: 1987-01-01
+    year: 1987
+    editors:
+      - family-names: Harding
+        given-names: S.
+    journal: Feminism and Methodology
+    publisher:
+      name: Indiana University Press
+    start: "1"
+    end: "14"
+    type: generic
+  - authors:
+      - family-names: Harré
+        given-names: R.
+      - family-names: Madden
+        given-names: E. H.
+    title: Conceptual and natural necessity
+    date-published: 1998-01-01
+    year: 1998
+    editors:
+      - name: Archer et al.
+    journal: "Critical Realism: Essential Readings"
+    notes: Cite key embeds 1975, the original publication year given in the bibitem;
+      the Routledge reprint is dated 1998.
+    publisher:
+      name: Routledge
+    start: "104"
+    end: "119"
+    type: generic
+  - authors:
+      - family-names: Hartmann
+        given-names: S.
+    doi: 10.1163/9789004457430_006
+    identifiers:
+      - type: doi
+        value: 10.1163/9789004457430_006
+    title: "Models as a tool for theory construction: Some strategies of preliminary
+      physics"
+    date-published: 1995-01-01
+    year: 1995
+    editors:
+      - name: W. E. Herfel et al.
+    journal: Theories and Models in Scientific Processes
+    publisher:
+      name: Rodopi
+    start: "49"
+    end: "67"
+    type: generic
+  - authors:
+      - family-names: Hartnoll
+        given-names: S. A.
+      - family-names: Yang
+        given-names: M.
+    doi: 10.1007/jhep07(2025)281
+    identifiers:
+      - type: doi
+        value: 10.1007/jhep07(2025)281
+    title: The conformal primon gas at the end of time
+    date-published: 2025-01-01
+    year: 2025
+    issue: "07"
+    journal: JHEP
+    start: "281"
+    type: article
+    volume: "2025"
+  - authors:
+      - family-names: Hawking
+        given-names: S. W.
+    identifiers:
+      - type: url
+        value: https://www.damtp.cam.ac.uk/events/strings02/dirac/hawking.html
+    title: Gödel and the End of Physics
+    url: https://www.damtp.cam.ac.uk/events/strings02/dirac/hawking.html
+    date-accessed: 2026-11-29
+    date-published: 2002-01-01
+    year: 2002
+    notes: Lecture at the Dirac Centennial Celebration, DAMTP, Cambridge.
+    type: website
+  - authors:
+      - family-names: Heemskerk
+        given-names: I.
+      - family-names: Penedones
+        given-names: J.
+      - family-names: Polchinski
+        given-names: J.
+      - family-names: Sully
+        given-names: J.
+    doi: 10.1088/1126-6708/2009/10/079
+    identifiers:
+      - type: doi
+        value: 10.1088/1126-6708/2009/10/079
+    title: Holography from conformal field theory
+    date-published: 2009-01-01
+    year: 2009
+    issue: "10"
+    journal: JHEP
+    start: "079"
+    type: article
+    volume: "2009"
+  - authors:
+      - family-names: Heidelberger
+        given-names: M.
+    doi: 10.1162/posc.2007.15.1.26
+    identifiers:
+      - type: doi
+        value: 10.1162/posc.2007.15.1.26
+    title: "From neo-Kantianism to critical realism: Space and the mind-body problem
+      in Riehl and Schlick"
+    date-published: 2007-01-01
+    year: 2007
+    issue: "1"
+    journal: Perspectives on Science
+    start: "26"
+    end: "48"
+    type: article
+    volume: "15"
+  - authors:
+      - family-names: Hermite
+        given-names: C.
+    title: Sur la résolution de l'équation du cinquième degré
+    date-published: 1858-01-01
+    year: 1858
+    journal: Comptes rendus de l'Académie des sciences
+    start: "508"
+    end: "515"
+    type: article
+    volume: "46"
+  - authors:
+      - family-names: Hessen
+        given-names: J.
+      - family-names: Messer
+        given-names: A.
+      - family-names: Besteiro
+        given-names: J.
+    title: Teoría del conocimiento
+    notes: Colección Sepan cuantos…, no. 351; undated edition.
+    publisher:
+      name: Porrúa
+    type: book
+  - authors:
+      - family-names: Heydeman
+        given-names: M.
+      - family-names: Marcolli
+        given-names: M.
+      - family-names: Saberi
+        given-names: I. A.
+      - family-names: Stoica
+        given-names: B.
+    doi: 10.4310/atmp.2018.v22.n1.a4
+    identifiers:
+      - type: doi
+        value: 10.4310/atmp.2018.v22.n1.a4
+    title: "Tensor networks, p-adic fields, and algebraic curves: Arithmetic and the
+      AdS₃/CFT₂ correspondence"
+    date-published: 2018-01-01
+    year: 2018
+    issue: "1"
+    journal: Advances in Theoretical and Mathematical Physics
+    start: "93"
+    end: "176"
+    type: article
+    volume: "22"
+  - authors:
+      - family-names: Houde
+        given-names: S.
+      - family-names: Hill
+        given-names: C.
+    doi: 10.1016/b978-044481862-1.50082-0
+    identifiers:
+      - type: doi
+        value: 10.1016/b978-044481862-1.50082-0
+    title: What do prototypes prototype?
+    date-published: 1997-01-01
+    year: 1997
+    edition: 2nd
+    editors:
+      - family-names: Helander
+        given-names: M.
+      - family-names: Landauer
+        given-names: T.
+      - family-names: Prabhu
+        given-names: P.
+    journal: Handbook of Human-Computer Interaction
+    publisher:
+      name: Elsevier
+    start: "367"
+    end: "381"
+    type: generic
+  - authors:
+      - family-names: Huerta
+        given-names: J.
+      - family-names: Schreiber
+        given-names: U.
+    doi: 10.1007/s11005-018-1110-z
+    identifiers:
+      - type: doi
+        value: 10.1007/s11005-018-1110-z
+    title: M-theory from the superpoint
+    date-published: 2018-01-01
+    year: 2018
+    issue: "12"
+    journal: Lett. Math. Phys.
+    start: "2695"
+    end: "2727"
+    type: article
+    volume: "108"
+  - authors:
+      - family-names: Huggett
+        given-names: N.
+      - family-names: Wüthrich
+        given-names: C.
+    doi: 10.1093/oso/9780198758501.001.0001
+    identifiers:
+      - type: doi
+        value: 10.1093/oso/9780198758501.001.0001
+    title: "Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity"
+    date-published: 2025-01-01
+    year: 2025
+    publisher:
+      name: Oxford University Press
+    type: book
+  - authors:
+      - family-names: Hurwitz
+        given-names: A.
+    title: Über die Composition der quadratischen Formen von beliebig vielen Variabeln
+    date-published: 1898-01-01
+    year: 1898
+    journal: Nachr. Ges. Wiss. Göttingen
+    start: "309"
+    end: "316"
+    type: article
+  - authors:
+      - family-names: Jaffe
+        given-names: A.
+      - family-names: Quinn
+        given-names: F.
+    doi: 10.1090/s0273-0979-1993-00413-0
+    identifiers:
+      - type: doi
+        value: 10.1090/s0273-0979-1993-00413-0
+    title: "“Theoretical mathematics”: Toward a cultural synthesis of mathematics
+      and theoretical physics"
+    date-published: 1993-01-01
+    year: 1993
+    issue: "1"
+    journal: Bulletin of the AMS
+    start: "1"
+    end: "13"
+    type: article
+    volume: "29"
+  - authors:
+      - family-names: Jaramillo Uribe
+        given-names: J. M.
+    doi: 10.17533/udea.ef.21144
+    identifiers:
+      - type: doi
+        value: 10.17533/udea.ef.21144
+    title: Realismo estructural y estructuralismo metateórico
+    date-published: 2014-01-01
+    year: 2014
+    issue: "50"
+    journal: Estudios de Filosofía
+    start: "171"
+    end: "193"
+    type: article
+  - authors:
+      - family-names: Joyeux-Prunel
+        given-names: B.
+    doi: 10.1007/s42803-023-00079-6
+    identifiers:
+      - type: doi
+        value: 10.1007/s42803-023-00079-6
+    title: "Digital humanities in the era of digital reproducibility: Towards a
+      fairest and post-computational framework"
+    date-published: 2024-01-01
+    year: 2024
+    issue: "1"
+    journal: International Journal of Digital Humanities
+    start: "23"
+    end: "43"
+    type: article
+    volume: "6"
+  - authors:
+      - family-names: Julia
+        given-names: B.
+    doi: 10.1007/978-3-642-75405-0_3
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-642-75405-0_3
+    title: Statistical theory of numbers
+    date-published: 1990-01-01
+    year: 1990
+    journal: Number Theory and Physics
+    notes: "Series: Springer Proceedings in Physics."
+    publisher:
+      name: Springer
+    start: "276"
+    end: "293"
+    type: generic
+  - authors:
+      - family-names: Kachru
+        given-names: S.
+      - family-names: Kallosh
+        given-names: R.
+      - family-names: Linde
+        given-names: A.
+      - family-names: Trivedi
+        given-names: S. P.
+    doi: 10.1103/physrevd.68.046005
+    identifiers:
+      - type: doi
+        value: 10.1103/physrevd.68.046005
+    title: De Sitter vacua in string theory
+    date-published: 2003-01-01
+    year: 2003
+    issue: "4"
+    journal: Physical Review D
+    start: "046005"
+    type: article
+    volume: "68"
+  - authors:
+      - family-names: Kant
+        given-names: I.
+    title: Kritik der reinen Vernunft
+    date-published: 1787-01-01
+    year: 1787
+    edition: 2nd
+    notes: Published in Riga; cited by the pagination of the first (A, 1781) and
+      second (B, 1787) editions.
+    publisher:
+      name: Johann Friedrich Hartknoch
+    type: book
+  - authors:
+      - family-names: Kant
+        given-names: I.
+    title: Kritik der Urteilskraft
+    date-published: 1790-01-01
+    year: 1790
+    publisher:
+      name: Lagarde und Friederich
+    type: book
+  - authors:
+      - family-names: Kaplan
+        given-names: A.
+    title: "The Conduct of Inquiry: Methodology for Behavioral Science"
+    date-published: 1964-01-01
+    year: 1964
+    publisher:
+      name: Chandler
+    type: book
+  - authors:
+      - family-names: Kapustin
+        given-names: A.
+      - family-names: Witten
+        given-names: E.
+    doi: 10.4310/cntp.2007.v1.n1.a1
+    identifiers:
+      - type: doi
+        value: 10.4310/cntp.2007.v1.n1.a1
+    title: Electric-magnetic duality and the geometric Langlands program
+    date-published: 2007-01-01
+    year: 2007
+    issue: "1"
+    journal: Communications in Number Theory and Physics
+    start: "1"
+    end: "236"
+    type: article
+    volume: "1"
+  - authors:
+      - family-names: Koselleck
+        given-names: R.
+    title: Vergangene Zukunft
+    date-published: 1979-01-01
+    year: 1979
+    publisher:
+      name: Suhrkamp
+    type: book
+  - authors:
+      - family-names: Krantz
+        given-names: D. H.
+      - family-names: Luce
+        given-names: R. D.
+      - family-names: Suppes
+        given-names: P.
+      - family-names: Tversky
+        given-names: A.
+    title: Foundations of Measurement
+    date-published: 1971-01-01
+    year: 1971
+    publisher:
+      name: Academic Press
+    type: book
+    volume: I
+  - authors:
+      - family-names: Krippendorff
+        given-names: K.
+    title: Content Analysis
+    date-published: 2004-01-01
+    year: 2004
+    edition: 2nd
+    publisher:
+      name: Sage
+    type: book
+  - authors:
+      - family-names: Ladyman
+        given-names: J.
+    doi: 10.1016/s0039-3681(98)80129-5
+    identifiers:
+      - type: doi
+        value: 10.1016/s0039-3681(98)80129-5
+    title: What is structural realism?
+    date-published: 1998-01-01
+    year: 1998
+    issue: "3"
+    journal: Stud. Hist. Phil. Sci.
+    start: "409"
+    end: "424"
+    type: article
+    volume: "29"
+  - authors:
+      - family-names: Laporta
+        given-names: S.
+      - family-names: Remiddi
+        given-names: E.
+    doi: 10.1016/0370-2693(96)00439-x
+    identifiers:
+      - type: doi
+        value: 10.1016/0370-2693(96)00439-x
+    title: The analytical value of the electron (g−2) at order α<sup>3</sup> in QED
+    date-published: 1996-01-01
+    year: 1996
+    issue: 1-4
+    journal: Phys. Lett. B
+    start: "283"
+    end: "291"
+    type: article
+    volume: "379"
+  - authors:
+      - family-names: Lawson
+        given-names: T.
+    title: Economic science without experimentation
+    date-published: 1998-01-01
+    year: 1998
+    editors:
+      - name: Archer et al.
+    journal: "Critical Realism: Essential Readings"
+    notes: Cite key embeds 1997, the chapter's original publication year (first
+      published in Economics and Reality, Routledge, 1997); reprinted as ch. 6
+      of the 1998 collection.
+    publisher:
+      name: Routledge
+    type: generic
+  - authors:
+      - family-names: Lawson
+        given-names: T.
+    title: Reorienting Economics
+    date-published: 2003-01-01
+    year: 2003
+    publisher:
+      name: Routledge
+    type: book
+  - authors:
+      - family-names: Lawvere
+        given-names: F. W.
+    doi: 10.1073/pnas.50.5.869
+    identifiers:
+      - type: doi
+        value: 10.1073/pnas.50.5.869
+    title: Functorial semantics of algebraic theories
+    date-published: 1963-01-01
+    year: 1963
+    issue: "5"
+    journal: Proceedings of the National Academy of Sciences
+    start: "869"
+    end: "872"
+    type: article
+    volume: "50"
+  - authors:
+      - family-names: Lawvere
+        given-names: F. W.
+    doi: 10.1007/bfb0080769
+    identifiers:
+      - type: doi
+        value: 10.1007/bfb0080769
+    title: Diagonal arguments and cartesian closed categories
+    date-published: 1969-01-01
+    year: 1969
+    journal: Lecture Notes in Mathematics
+    notes: "Volume 92: Category Theory, Homology Theory and their Applications II."
+    publisher:
+      name: Springer Berlin Heidelberg
+    start: "134"
+    end: "145"
+    type: generic
+    volume: "92"
+  - authors:
+      - family-names: Lawvere
+        given-names: F. W.
+    doi: 10.1007/BF00122250
+    identifiers:
+      - type: doi
+        value: 10.1007/BF00122250
+    title: Unity and identity of opposites in calculus and physics
+    date-published: 1996-01-01
+    year: 1996
+    issue: 2-3
+    journal: Applied Categorical Structures
+    start: "167"
+    end: "174"
+    type: article
+    volume: "4"
+  - authors:
+      - family-names: Lim
+        given-names: Y.-K.
+      - family-names: Stolterman
+        given-names: E.
+      - family-names: Tenenberg
+        given-names: J.
+    doi: 10.1145/1375761.1375762
+    identifiers:
+      - type: doi
+        value: 10.1145/1375761.1375762
+    title: "The anatomy of prototypes: Prototypes as filters, prototypes as
+      manifestations of design ideas"
+    date-published: 2008-01-01
+    year: 2008
+    issue: "2"
+    journal: ACM Transactions on Computer-Human Interaction
+    start: "1"
+    end: "27"
+    type: article
+    volume: "15"
+  - authors:
+      - family-names: Lindström
+        given-names: P.
+    doi: 10.1111/j.1755-2567.1969.tb00356.x
+    identifiers:
+      - type: doi
+        value: 10.1111/j.1755-2567.1969.tb00356.x
+    title: On extensions of elementary logic
+    date-published: 1969-01-01
+    year: 1969
+    issue: "1"
+    journal: Theoria
+    start: "1"
+    end: "11"
+    type: article
+    volume: "35"
+  - authors:
+      - family-names: Luczak
+        given-names: J.
+    doi: 10.1016/j.shpsb.2016.11.002
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsb.2016.11.002
+    title: Talk about toy models
+    date-published: 2017-01-01
+    year: 2017
+    journal: Studies in History and Philosophy of Modern Physics
+    notes: Cite key year 2016 is the online-first date; the volume was published in
+      2017.
+    start: "1"
+    end: "7"
+    type: article
+    volume: "57"
+  - authors:
+      - family-names: Maldacena
+        given-names: J.
+    doi: 10.4310/atmp.1998.v2.n2.a1
+    identifiers:
+      - type: doi
+        value: 10.4310/atmp.1998.v2.n2.a1
+    title: The large N limit of superconformal field theories and supergravity
+    date-published: 1998-01-01
+    year: 1998
+    journal: Advances in Theoretical and Mathematical Physics
+    start: "231"
+    end: "252"
+    type: article
+    volume: "2"
+  - authors:
+      - family-names: Manin
+        given-names: Yu. I.
+    doi: 10.1016/b978-0-12-218100-9.50017-0
+    identifiers:
+      - type: doi
+        value: 10.1016/b978-0-12-218100-9.50017-0
+    title: Reflections on arithmetical physics
+    date-published: 1989-01-01
+    year: 1989
+    editors:
+      - family-names: Dita
+        given-names: P.
+      - family-names: Georgescu
+        given-names: V.
+    journal: Conformal Invariance and String Theory
+    publisher:
+      name: Academic Press
+    start: "293"
+    end: "303"
+    type: generic
+  - authors:
+      - family-names: Manin
+        given-names: Yu. I.
+    title: Lectures on zeta functions and motives (according to Deninger and Kurokawa)
+    date-published: 1995-01-01
+    year: 1995
+    journal: Astérisque
+    notes: Columbia University Number Theory Seminar, New York, 1992.
+    start: "121"
+    end: "163"
+    type: article
+    volume: "228"
+  - authors:
+      - family-names: Manin
+        given-names: Yu. I.
+    doi: 10.1007/978-3-642-18908-1_23
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-642-18908-1_23
+    title: Real multiplication and noncommutative geometry
+    date-published: 2004-01-01
+    year: 2004
+    journal: The Legacy of Niels Henrik Abel
+    publisher:
+      name: Springer
+    start: "685"
+    end: "727"
+    type: generic
+  - authors:
+      - family-names: Manin
+        given-names: Yu. I.
+    doi: 10.48550/arXiv.0809.1564
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.0809.1564
+      - type: url
+        value: https://arxiv.org/abs/0809.1564
+    title: Cyclotomy and analytic geometry over 𝔽₁
+    url: https://arxiv.org/abs/0809.1564
+    date-published: 2008-01-01
+    year: 2008
+    journal: arXiv
+    notes: Preprint; arXiv:0809.1564.
+    type: article
+  - authors:
+      - family-names: Marin
+        given-names: L.
+    title: Des pouvoirs de l'image
+    date-published: 1993-01-01
+    year: 1993
+    notes: Collection L'ordre philosophique.
+    publisher:
+      name: Seuil
+    type: book
+  - authors:
+      - family-names: Marolf
+        given-names: D.
+      - family-names: Maxfield
+        given-names: H.
+    doi: 10.1007/JHEP08(2020)044
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP08(2020)044
+    title: "Transcending the ensemble: Baby universes, spacetime wormholes, and the
+      order and disorder of black hole information"
+    date-published: 2020-01-01
+    year: 2020
+    issue: "8"
+    journal: JHEP
+    start: "44"
+    type: article
+    volume: "2020"
+  - authors:
+      - family-names: Maslow
+        given-names: A. H.
+    title: "The Psychology of Science: A Reconnaissance"
+    date-published: 1966-01-01
+    year: 1966
+    publisher:
+      name: Harper & Row
+    type: book
+  - authors:
+      - family-names: Mason
+        given-names: P. S.
+    doi: 10.1179/1572513814Y.0000000009
+    identifiers:
+      - type: doi
+        value: 10.1179/1572513814Y.0000000009
+    title: Does quantum theory redefine realism? The neo-Copenhagen view
+    date-published: 2015-01-01
+    year: 2015
+    issue: "2"
+    journal: Journal of Critical Realism
+    start: "137"
+    end: "163"
+    type: article
+    volume: "14"
+  - authors:
+      - family-names: Massimi
+        given-names: M.
+    doi: 10.1086/697745
+    identifiers:
+      - type: doi
+        value: 10.1086/697745
+    title: Perspectival modeling
+    date-published: 2018-01-01
+    year: 2018
+    issue: "3"
+    journal: Philosophy of Science
+    start: "335"
+    end: "359"
+    type: article
+    volume: "85"
+  - authors:
+      - family-names: Massimi
+        given-names: M.
+    doi: 10.1086/705494
+    identifiers:
+      - type: doi
+        value: 10.1086/705494
+    title: Two kinds of exploratory models
+    date-published: 2019-01-01
+    year: 2019
+    issue: "5"
+    journal: Philosophy of Science
+    start: "869"
+    end: "881"
+    type: article
+    volume: "86"
+  - authors:
+      - family-names: Matsubara
+        given-names: K.
+    doi: 10.1007/s11229-011-0041-3
+    identifiers:
+      - type: doi
+        value: 10.1007/s11229-011-0041-3
+    title: Realism, underdetermination and string theory dualities
+    date-published: 2013-01-01
+    year: 2013
+    issue: "3"
+    journal: Synthese
+    start: "471"
+    end: "489"
+    type: article
+    volume: "190"
+  - authors:
+      - family-names: Montgomery
+        given-names: H. L.
+    doi: 10.1090/pspum/024/9944
+    identifiers:
+      - type: doi
+        value: 10.1090/pspum/024/9944
+    title: The pair correlation of zeros of the zeta function
+    date-published: 1973-01-01
+    year: 1973
+    journal: Proceedings of Symposia in Pure Mathematics
+    notes: "Volume 24: Analytic Number Theory."
+    publisher:
+      name: American Mathematical Society
+    start: "181"
+    end: "193"
+    type: conference-paper
+    volume: "24"
+  - authors:
+      - family-names: Moretti
+        given-names: F.
+    title: Distant Reading
+    date-published: 2013-01-01
+    year: 2013
+    publisher:
+      name: Verso
+    type: book
+  - authors:
+      - family-names: Muntean
+        given-names: I.
+    doi: 10.1007/978-3-319-16655-1_13
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-319-16655-1_13
+    title: "Structural pluralism and S-dualities: A project in string realism"
+    date-published: 2015-01-01
+    year: 2015
+    journal: Romanian Studies in Philosophy of Science
+    notes: Boston Studies in the Philosophy and History of Science.
+    publisher:
+      name: Springer
+    start: "199"
+    end: "219"
+    type: generic
+  - authors:
+      - family-names: Nguyen
+        given-names: J.
+    doi: 10.1093/bjps/axz010
+    identifiers:
+      - type: doi
+        value: 10.1093/bjps/axz010
+    title: "It's not a game: Accurate representation with toy models"
+    date-published: 2020-01-01
+    year: 2020
+    issue: "3"
+    journal: The British Journal for the Philosophy of Science
+    notes: Cite key year 2019 is the online-first date; the volume was published in
+      2020.
+    start: "1013"
+    end: "1041"
+    type: article
+    volume: "71"
+  - authors:
+      - family-names: Frigg
+        given-names: Roman
+      - family-names: Nguyen
+        given-names: James
+    identifiers:
+      - type: url
+        value: https://plato.stanford.edu/entries/scientific-representation/
+    title: Scientific Representation
+    url: https://plato.stanford.edu/entries/scientific-representation/
+    date-published: 2026-01-01
+    year: 2026
+    editors:
+      - family-names: Zalta
+        given-names: E. N.
+      - family-names: Nodelman
+        given-names: U. N.
+    notes: Substantive revision of May 20, 2026; accessed November 3, 2026.
+    type: website
+  - authors:
+      - family-names: Odlyzko
+        given-names: A. M.
+    doi: 10.1090/s0025-5718-1987-0866115-0
+    identifiers:
+      - type: doi
+        value: 10.1090/s0025-5718-1987-0866115-0
+    title: On the distribution of spacings between zeros of the zeta function
+    date-published: 1987-01-01
+    year: 1987
+    journal: Mathematics of Computation
+    start: "273"
+    end: "308"
+    type: article
+    volume: "48"
+  - authors:
+      - family-names: Ozawa
+        given-names: M.
+    doi: 10.2178/jsl/1185803627
+    identifiers:
+      - type: doi
+        value: 10.2178/jsl/1185803627
+    title: Transfer principle in quantum set theory
+    date-published: 2007-01-01
+    year: 2007
+    issue: "2"
+    journal: Journal of Symbolic Logic
+    start: "625"
+    end: "648"
+    type: article
+    volume: "72"
+  - authors:
+      - family-names: Pastawski
+        given-names: F.
+      - family-names: Yoshida
+        given-names: B.
+      - family-names: Harlow
+        given-names: D.
+      - family-names: Preskill
+        given-names: J.
+    doi: 10.1007/JHEP06(2015)149
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP06(2015)149
+    title: "Holographic quantum error-correcting codes: Toy models for the
+      bulk/boundary correspondence"
+    date-published: 2015-01-01
+    year: 2015
+    issue: "6"
+    journal: JHEP
+    start: "149"
+    type: article
+    volume: "2015"
+  - authors:
+      - name: PhilPapers
+    identifiers:
+      - type: url
+        value: https://philpapers.org/browse/philosophy-of-physics
+    title: Philosophy of Physics (category)
+    url: https://philpapers.org/browse/philosophy-of-physics
+    date-published: 2026-01-01
+    year: 2026
+    notes: Accessed October 29, 2026.
+    type: website
+  - authors:
+      - family-names: Pickering
+        given-names: A.
+    title: Constructing Quarks
+    date-published: 1984-01-01
+    year: 1984
+    publisher:
+      name: University of Chicago Press
+    type: book
+  - authors:
+      - family-names: Pincock
+        given-names: C.
+    doi: 10.1093/acprof:oso/9780199757107.001.0001
+    identifiers:
+      - type: doi
+        value: 10.1093/acprof:oso/9780199757107.001.0001
+    title: Mathematics and Scientific Representation
+    date-published: 2012-01-01
+    year: 2012
+    publisher:
+      name: Oxford University Press
+    type: book
+  - authors:
+      - family-names: Plotnitsky
+        given-names: A.
+      - family-names: Khrennikov
+        given-names: A.
+    doi: 10.1007/s10701-015-9942-1
+    identifiers:
+      - type: doi
+        value: 10.1007/s10701-015-9942-1
+    title: "Reality without realism: On the ontological and epistemological
+      architecture of quantum mechanics"
+    date-published: 2015-01-01
+    year: 2015
+    issue: "10"
+    journal: Foundations of Physics
+    start: "1269"
+    end: "1300"
+    type: article
+    volume: "45"
+  - authors:
+      - family-names: Polchinski
+        given-names: J.
+    doi: 10.1016/j.shpsb.2015.08.011
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsb.2015.08.011
+    title: Dualities of fields and strings
+    date-published: 2017-01-01
+    year: 2017
+    journal: Studies in History and Philosophy of Modern Physics
+    notes: Cite key year 2015 is the online-first date; the volume was published in
+      2017.
+    start: "6"
+    end: "20"
+    type: article
+    volume: "59"
+  - authors:
+      - family-names: Polyakov
+        given-names: A. M.
+    doi: 10.1016/0370-2693(81)90743-7
+    identifiers:
+      - type: doi
+        value: 10.1016/0370-2693(81)90743-7
+    title: Quantum geometry of bosonic strings
+    date-published: 1981-01-01
+    year: 1981
+    issue: "3"
+    journal: Physics Letters B
+    start: "207"
+    end: "210"
+    type: article
+    volume: "103"
+  - authors:
+      - family-names: Priem
+        given-names: J.
+      - family-names: Piwowar
+        given-names: H.
+      - family-names: Orr
+        given-names: R.
+    doi: 10.48550/arXiv.2205.01833
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.2205.01833
+      - type: url
+        value: https://arxiv.org/abs/2205.01833
+    title: "OpenAlex: A fully-open index of scholarly works, authors, venues,
+      institutions, and concepts"
+    url: https://arxiv.org/abs/2205.01833
+    date-published: 2022-01-01
+    year: 2022
+    journal: arXiv
+    notes: Preprint; arXiv:2205.01833.
+    type: article
+  - authors:
+      - family-names: Rattazzi
+        given-names: R.
+      - family-names: Rychkov
+        given-names: V. S.
+      - family-names: Tonni
+        given-names: E.
+      - family-names: Vichi
+        given-names: A.
+    doi: 10.1088/1126-6708/2008/12/031
+    identifiers:
+      - type: doi
+        value: 10.1088/1126-6708/2008/12/031
+    title: Bounding scalar operator dimensions in 4D CFT
+    date-published: 2008-01-01
+    year: 2008
+    issue: "12"
+    journal: JHEP
+    start: "031"
+    type: article
+    volume: "2008"
+  - authors:
+      - family-names: Read
+        given-names: J.
+      - family-names: Møller-Nielsen
+        given-names: T.
+    doi: 10.1007/s11229-018-1817-5
+    identifiers:
+      - type: doi
+        value: 10.1007/s11229-018-1817-5
+    title: Motivating dualities
+    date-published: 2020-01-01
+    year: 2020
+    journal: Synthese
+    notes: Cite key year 2018 is the online-first date; the volume was published in
+      2020.
+    start: "263"
+    end: "291"
+    type: article
+    volume: "197"
+  - authors:
+      - name: Research Division, Legislative Counsel Bureau
+    title: Gaming in Nevada
+    date-published: 2016-01-01
+    year: 2016
+    notes: Policy and Program Report, April 2016.
+    publisher:
+      name: Nevada Legislature
+    type: report
+  - authors:
+      - family-names: Reutlinger
+        given-names: A.
+      - family-names: Hangleiter
+        given-names: D.
+      - family-names: Hartmann
+        given-names: S.
+    doi: 10.1093/bjps/axx005
+    identifiers:
+      - type: doi
+        value: 10.1093/bjps/axx005
+    title: Understanding (with) toy models
+    date-published: 2018-01-01
+    year: 2018
+    issue: "4"
+    journal: The British Journal for the Philosophy of Science
+    start: "1069"
+    end: "1099"
+    type: article
+    volume: "69"
+  - authors:
+      - family-names: Rickles
+        given-names: D.
+    doi: 10.1016/j.shpsb.2015.09.005
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsb.2015.09.005
+    title: "Dual theories: ‘Same but different’ or ‘different but same’?"
+    date-published: 2017-01-01
+    year: 2017
+    journal: Studies in History and Philosophy of Modern Physics
+    notes: Cite key year 2015 is the online-first date; the volume was published in
+      2017.
+    start: "62"
+    end: "67"
+    type: article
+    volume: "59"
+  - authors:
+      - family-names: Riemann
+        given-names: B.
+    doi: 10.1515/crll.1857.54.115
+    identifiers:
+      - type: doi
+        value: 10.1515/crll.1857.54.115
+    title: Theorie der Abel'schen Functionen
+    date-published: 1857-01-01
+    year: 1857
+    journal: Journal für die reine und angewandte Mathematik
+    start: "115"
+    end: "155"
+    type: article
+    volume: "54"
+  - authors:
+      - family-names: Rittel
+        given-names: H. W. J.
+      - family-names: Webber
+        given-names: M. M.
+    doi: 10.1007/BF01405730
+    identifiers:
+      - type: doi
+        value: 10.1007/BF01405730
+    title: Dilemmas in a general theory of planning
+    date-published: 1973-01-01
+    year: 1973
+    issue: "2"
+    journal: Policy Sciences
+    start: "155"
+    end: "169"
+    type: article
+    volume: "4"
+  - authors:
+      - family-names: Rudd
+        given-names: J.
+      - family-names: Stern
+        given-names: K.
+      - family-names: Isensee
+        given-names: S.
+    doi: 10.1145/223500.223514
+    identifiers:
+      - type: doi
+        value: 10.1145/223500.223514
+    title: Low vs. high-fidelity prototyping debate
+    date-published: 1996-01-01
+    year: 1996
+    issue: "1"
+    journal: interactions
+    start: "76"
+    end: "85"
+    type: article
+    volume: "3"
+  - authors:
+      - family-names: Russell
+        given-names: B.
+    title: The Principles of Mathematics
+    date-published: 1903-01-01
+    year: 1903
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Saad
+        given-names: P.
+      - family-names: Shenker
+        given-names: S. H.
+      - family-names: Stanford
+        given-names: D.
+    doi: 10.48550/arXiv.1903.11115
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1903.11115
+      - type: url
+        value: https://arxiv.org/abs/1903.11115
+    title: JT gravity as a matrix integral
+    url: https://arxiv.org/abs/1903.11115
+    date-published: 2019-01-01
+    year: 2019
+    journal: arXiv
+    notes: arXiv:1903.11115
+    type: article
+  - authors:
+      - family-names: Sandberg
+        given-names: J.
+      - family-names: Alvesson
+        given-names: M.
+    doi: 10.1177/1350508410372151
+    identifiers:
+      - type: doi
+        value: 10.1177/1350508410372151
+    title: "Ways of constructing research questions: Gap-spotting or
+      problematization?"
+    date-published: 2011-01-01
+    year: 2011
+    issue: "1"
+    journal: Organization
+    start: "23"
+    end: "44"
+    type: article
+    volume: "18"
+  - authors:
+      - family-names: Sierra
+        given-names: G.
+    identifiers:
+      - type: url
+        value: https://arxiv.org/abs/1012.4264
+      - type: other
+        value: urn:isbn:978-84-92774-04-3
+    title: A physics pathway to the Riemann hypothesis
+    url: https://arxiv.org/abs/1012.4264
+    date-published: 2009-01-01
+    year: 2009
+    editors:
+      - family-names: Asorey
+        given-names: M.
+      - family-names: García Esteve
+        given-names: J. V.
+      - family-names: Rañada
+        given-names: M. F.
+      - family-names: Sesma
+        given-names: J.
+    isbn: 978-84-92774-04-3
+    journal: "Mathematical Physics and Field Theory: Julio Abad, in Memoriam"
+    notes: arXiv:1012.4264; the volume year 2009 is stated by its ISBN
+      978-84-92774-04-3 (publisher, INSPIRE-HEP, Documat), while the preprint's
+      running header reads 2008 - the draft pagination of the manuscript, as the
+      other contributions of the volume show.
+    type: generic
+  - authors:
+      - family-names: Sjölin Wirling
+        given-names: Y.
+    doi: 10.1093/analys/anab013
+    identifiers:
+      - type: doi
+        value: 10.1093/analys/anab013
+    title: Is credibility a guide to possibility? A challenge for toy models in
+      science
+    date-published: 2021-01-01
+    year: 2021
+    issue: "3"
+    journal: Analysis
+    start: "470"
+    end: "478"
+    type: article
+    volume: "81"
+  - authors:
+      - family-names: Sjölin Wirling
+        given-names: Y.
+      - family-names: Grüne-Yanoff
+        given-names: T.
+    doi: 10.1111/phc3.12775
+    identifiers:
+      - type: doi
+        value: 10.1111/phc3.12775
+    title: The epistemology of modal modeling
+    date-published: 2021-01-01
+    year: 2021
+    issue: "10"
+    journal: Philosophy Compass
+    start: e12775
+    type: article
+    volume: "16"
+  - authors:
+      - family-names: Sonnino
+        given-names: G.
+      - family-names: Nardone
+        given-names: P.
+    doi: 10.3390/axioms13120862
+    identifiers:
+      - type: doi
+        value: 10.3390/axioms13120862
+    title: The golden ratio family of extremal Kerr–Newman black holes and its
+      implications for the cosmological constant
+    date-published: 2024-01-01
+    year: 2024
+    issue: "12"
+    journal: Axioms
+    start: "862"
+    type: article
+    volume: "13"
+  - authors:
+      - name: Stanford Encyclopedia of Philosophy
+    identifiers:
+      - type: url
+        value: https://plato.stanford.edu/entries/quantum-gravity/
+    title: Quantum Gravity
+    url: https://plato.stanford.edu/entries/quantum-gravity/
+    date-accessed: 2026-10-29
+    date-published: 2024-01-01
+    year: 2024
+    notes: First published 2005; last substantive revision 26 February 2024.
+    type: website
+  - authors:
+      - family-names: Steiner
+        given-names: M.
+    title: The Applicability of Mathematics as a Philosophical Problem
+    date-published: 1998-01-01
+    year: 1998
+    publisher:
+      name: Harvard University Press
+    type: book
+  - authors:
+      - family-names: Stevens
+        given-names: S. S.
+    doi: 10.1126/science.103.2684.677
+    identifiers:
+      - type: doi
+        value: 10.1126/science.103.2684.677
+    title: On the theory of scales of measurement
+    date-published: 1946-01-01
+    year: 1946
+    issue: "2684"
+    journal: Science
+    start: "677"
+    end: "680"
+    type: article
+    volume: "103"
+  - authors:
+      - family-names: Sugden
+        given-names: R.
+    doi: 10.1080/135017800362220
+    identifiers:
+      - type: doi
+        value: 10.1080/135017800362220
+    title: "Credible worlds: The status of theoretical models in economics"
+    date-published: 2000-01-01
+    year: 2000
+    issue: "1"
+    journal: Journal of Economic Methodology
+    start: "1"
+    end: "31"
+    type: article
+    volume: "7"
+  - authors:
+      - family-names: Susskind
+        given-names: L.
+    doi: 10.1063/1.531249
+    identifiers:
+      - type: doi
+        value: 10.1063/1.531249
+    title: The world as a hologram
+    date-published: 1995-01-01
+    year: 1995
+    issue: "11"
+    journal: Journal of Mathematical Physics
+    start: "6377"
+    end: "6396"
+    type: article
+    volume: "36"
+  - authors:
+      - family-names: Takeuti
+        given-names: G.
+    doi: 10.1007/978-1-4613-3228-2_19
+    identifiers:
+      - type: doi
+        value: 10.1007/978-1-4613-3228-2_19
+    title: Quantum Set Theory
+    date-published: 1981-01-01
+    year: 1981
+    editors:
+      - family-names: Beltrametti
+        given-names: E. G.
+      - family-names: van Fraassen
+        given-names: B. C.
+    journal: Current Issues in Quantum Logic
+    publisher:
+      name: Plenum
+    start: "303"
+    end: "322"
+    type: generic
+  - authors:
+      - family-names: "'t Hooft"
+        given-names: G.
+    doi: 10.48550/arXiv.gr-qc/9310026
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.gr-qc/9310026
+      - type: url
+        value: https://arxiv.org/abs/gr-qc/9310026
+    title: Dimensional reduction in quantum gravity
+    url: https://arxiv.org/abs/gr-qc/9310026
+    date-published: 1993-01-01
+    year: 1993
+    journal: arXiv
+    notes: arXiv:gr-qc/9310026
+    type: article
+  - authors:
+      - family-names: Tamayo y Tamayo
+        given-names: M.
+    title: El proceso de la investigación científica
+    date-published: 2009-01-01
+    year: 2009
+    edition: 5th
+    notes: "Fifth edition. Year not confirmed by the publisher: Limusa's catalogue
+      lists the edition without a year; citations give 2009, Google Books dates
+      the fifth edition 2014."
+    publisher:
+      name: Limusa
+    type: book
+  - authors:
+      - family-names: Tarski
+        given-names: A.
+    title: Der Wahrheitsbegriff in den formalisierten Sprachen
+    date-published: 1935-01-01
+    year: 1935
+    journal: Studia Philosophica
+    notes: No DOI exists for the original. Commonly dated 1935; some sources date
+      the volume 1936 (reprint dated 1935).
+    start: "261"
+    end: "405"
+    type: article
+    volume: "1"
+  - authors:
+      - family-names: Tarski
+        given-names: A.
+    title: A Decision Method for Elementary Algebra and Geometry
+    date-published: 1951-01-01
+    year: 1951
+    edition: 2nd
+    publisher:
+      name: University of California Press
+    type: book
+  - authors:
+      - family-names: Traweek
+        given-names: S.
+    title: Beamtimes and Lifetimes
+    date-published: 1988-01-01
+    year: 1988
+    publisher:
+      name: Harvard University Press
+    type: book
+  - authors:
+      - family-names: Tukey
+        given-names: J. W.
+    title: Exploratory Data Analysis
+    date-published: 1977-01-01
+    year: 1977
+    publisher:
+      name: Addison-Wesley
+    type: book
+  - authors:
+      - family-names: Tyson
+        given-names: P.
+    identifiers:
+      - type: url
+        value: https://www.pbs.org/wgbh/nova/elegant/scale.html
+    title: A sense of scale
+    url: https://www.pbs.org/wgbh/nova/elegant/scale.html
+    date-published: 2003-01-01
+    year: 2003
+    journal: "NOVA: The Elegant Universe"
+    publisher:
+      name: PBS
+    type: website
+  - authors:
+      - family-names: Vafa
+        given-names: C.
+    doi: 10.48550/arXiv.hep-th/0509212
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.hep-th/0509212
+      - type: url
+        value: https://arxiv.org/abs/hep-th/0509212
+    title: The string landscape and the swampland
+    url: https://arxiv.org/abs/hep-th/0509212
+    date-published: 2005-01-01
+    year: 2005
+    journal: arXiv
+    notes: arXiv:hep-th/0509212
+    type: article
+  - authors:
+      - family-names: van Fraassen
+        given-names: B. C.
+    doi: 10.1086/518323
+    identifiers:
+      - type: doi
+        value: 10.1086/518323
+    title: "Representation: The problem for structuralism"
+    date-published: 2006-01-01
+    year: 2006
+    issue: "5"
+    journal: Philosophy of Science
+    start: "536"
+    end: "547"
+    type: article
+    volume: "73"
+  - authors:
+      - family-names: Verreault-Julien
+        given-names: P.
+    doi: 10.1016/j.shpsa.2018.06.008
+    identifiers:
+      - type: doi
+        value: 10.1016/j.shpsa.2018.06.008
+    title: How could models possibly provide how-possibly explanations?
+    date-published: 2019-01-01
+    year: 2019
+    journal: Studies in History and Philosophy of Science
+    notes: Cite key year 2018; the venue published the article in 2019 (online June
+      2018).
+    start: "22"
+    end: "33"
+    type: article
+    volume: "73"
+  - authors:
+      - family-names: Verreault-Julien
+        given-names: P.
+    doi: 10.1007/s11229-023-04084-8
+    identifiers:
+      - type: doi
+        value: 10.1007/s11229-023-04084-8
+    title: Toy models, dispositions, and the power to explain
+    date-published: 2023-01-01
+    year: 2023
+    journal: Synthese
+    start: "171"
+    type: article
+    volume: "201"
+  - authors:
+      - family-names: von Neumann
+        given-names: J.
+    title: Zur Einführung der transfiniten Zahlen
+    date-published: 1923-01-01
+    year: 1923
+    issue: "4"
+    journal: Acta Scientiarum Mathematicarum (Szeged)
+    start: "199"
+    end: "208"
+    type: article
+    volume: "1"
+  - authors:
+      - family-names: Wallerstein
+        given-names: I.
+    title: "Geopolitics and Geoculture: Essays on the Changing World-System"
+    date-published: 1991-01-01
+    year: 1991
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Weil
+        given-names: A.
+    title: Sur les courbes algébriques et les variétés qui s'en déduisent
+    date-published: 1948-01-01
+    year: 1948
+    notes: Actualités scientifiques et industrielles, no. 1041; Paris, 85 p.
+    publisher:
+      name: Hermann
+    type: book
+  - authors:
+      - family-names: Weil
+        given-names: A.
+    doi: 10.1007/978-1-4757-1705-1_33
+    identifiers:
+      - type: doi
+        value: 10.1007/978-1-4757-1705-1_33
+    title: Une lettre et un extrait de lettre à Simone Weil
+    date-published: 1979-01-01
+    year: 1979
+    journal: Œuvres scientifiques / Collected Papers
+    notes: Cite key year 1940 (date of the letter); the collected-papers volume was
+      published in 1979.
+    publisher:
+      name: Springer
+    start: "244"
+    end: "255"
+    type: generic
+    volume: I
+  - authors:
+      - family-names: Weisberg
+        given-names: M.
+    doi: 10.5840/jphil20071041240
+    identifiers:
+      - type: doi
+        value: 10.5840/jphil20071041240
+    title: Three kinds of idealization
+    date-published: 2007-01-01
+    year: 2007
+    issue: "12"
+    journal: The Journal of Philosophy
+    start: "639"
+    end: "659"
+    type: article
+    volume: "104"
+  - authors:
+      - family-names: Weisberg
+        given-names: M.
+    doi: 10.1093/acprof:oso/9780199933662.001.0001
+    identifiers:
+      - type: doi
+        value: 10.1093/acprof:oso/9780199933662.001.0001
+    title: "Simulation and Similarity: Using Models to Understand the World"
+    date-published: 2013-01-01
+    year: 2013
+    publisher:
+      name: Oxford University Press
+    type: book
+  - authors:
+      - family-names: Wigner
+        given-names: E.
+    doi: 10.2307/1968551
+    identifiers:
+      - type: doi
+        value: 10.2307/1968551
+    title: On unitary representations of the inhomogeneous Lorentz group
+    date-published: 1939-01-01
+    year: 1939
+    issue: "1"
+    journal: Annals of Mathematics
+    start: "149"
+    end: "204"
+    type: article
+    volume: "40"
+  - authors:
+      - family-names: Wigner
+        given-names: E. P.
+    doi: 10.1002/cpa.3160130102
+    identifiers:
+      - type: doi
+        value: 10.1002/cpa.3160130102
+    title: The unreasonable effectiveness of mathematics in the natural sciences
+    date-published: 1960-01-01
+    year: 1960
+    issue: "1"
+    journal: Communications on Pure and Applied Mathematics
+    start: "1"
+    end: "14"
+    type: article
+    volume: "13"
+  - authors:
+      - family-names: Wilson
+        given-names: E. B.
+    doi: 10.1080/01621459.1927.10502953
+    identifiers:
+      - type: doi
+        value: 10.1080/01621459.1927.10502953
+    title: Probable inference, the law of succession, and statistical inference
+    date-published: 1927-01-01
+    year: 1927
+    issue: "158"
+    journal: Journal of the American Statistical Association
+    start: "209"
+    end: "212"
+    type: article
+    volume: "22"
+  - authors:
+      - family-names: Witten
+        given-names: E.
+    doi: 10.1016/0550-3213(95)00158-O
+    identifiers:
+      - type: doi
+        value: 10.1016/0550-3213(95)00158-O
+    title: String theory dynamics in various dimensions
+    date-published: 1995-01-01
+    year: 1995
+    journal: Nuclear Physics B
+    start: "85"
+    end: "126"
+    type: article
+    volume: "443"
+  - authors:
+      - family-names: Witten
+        given-names: E.
+    doi: 10.4310/ATMP.1998.v2.n2.a2
+    identifiers:
+      - type: doi
+        value: 10.4310/ATMP.1998.v2.n2.a2
+    title: Anti de Sitter space and holography
+    date-published: 1998-01-01
+    year: 1998
+    issue: "2"
+    journal: Advances in Theoretical and Mathematical Physics
+    start: "253"
+    end: "291"
+    type: article
+    volume: "2"
+  - authors:
+      - family-names: Worrall
+        given-names: J.
+    doi: 10.1111/j.1746-8361.1989.tb00933.x
+    identifiers:
+      - type: doi
+        value: 10.1111/j.1746-8361.1989.tb00933.x
+    title: "Structural realism: The best of both worlds?"
+    date-published: 1989-01-01
+    year: 1989
+    journal: Dialectica
+    start: "99"
+    end: "124"
+    type: article
+    volume: "43"
+  - authors:
+      - family-names: Yanofsky
+        given-names: N. S.
+    doi: 10.2178/bsl/1058448677
+    identifiers:
+      - type: doi
+        value: 10.2178/bsl/1058448677
+    title: A universal approach to self-referential paradoxes, incompleteness and
+      fixed points
+    date-published: 2003-01-01
+    year: 2003
+    issue: "3"
+    journal: Bull. Symbolic Logic
+    start: "362"
+    end: "386"
+    type: article
+    volume: "9"
+doi: 10.5281/zenodo.24850819

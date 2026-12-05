@@ -1,0 +1,4987 @@
+[
+  {
+    "id": "alamoudi2007",
+    "type": "article-journal",
+    "title": "Redrawing Foucault's Social Ontology",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Al-Amoudi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Organization",
+    "volume": "14",
+    "issue": "4",
+    "page": "543-563",
+    "DOI": "10.1177/1350508407078052"
+  },
+  {
+    "id": "alamoudi2015",
+    "type": "chapter",
+    "title": "Ontology: Philosophical discussions and implications for organization studies",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Al-Amoudi"
+      },
+      {
+        "given": "J.",
+        "family": "O'Mahoney"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "The Routledge Companion to Philosophy in Organization Studies",
+    "editor": [
+      {
+        "given": "R.",
+        "family": "Mir"
+      },
+      {
+        "given": "H.",
+        "family": "Willmott"
+      },
+      {
+        "given": "M.",
+        "family": "Greenwood"
+      }
+    ],
+    "page": "15-32",
+    "publisher": "Routledge"
+  },
+  {
+    "id": "altlandzirnbauer1997",
+    "type": "article-journal",
+    "title": "Nonstandard symmetry classes in mesoscopic normal-superconducting hybrid structures",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Altland"
+      },
+      {
+        "given": "M. R.",
+        "family": "Zirnbauer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Physical Review B",
+    "volume": "55",
+    "issue": "2",
+    "page": "1142-1161",
+    "DOI": "10.1103/PhysRevB.55.1142"
+  },
+  {
+    "id": "archer1988",
+    "type": "book",
+    "title": "Culture and Agency: The Place of Culture in Social Theory",
+    "author": [
+      {
+        "given": "M. S.",
+        "family": "Archer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press"
+  },
+  {
+    "id": "archer1998",
+    "type": "book",
+    "title": "Critical Realism: Essential Readings",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Archer"
+      },
+      {
+        "given": "R.",
+        "family": "Bhaskar"
+      },
+      {
+        "given": "A.",
+        "family": "Collier"
+      },
+      {
+        "given": "T.",
+        "family": "Lawson"
+      },
+      {
+        "given": "A.",
+        "family": "Norrie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "publisher": "Routledge"
+  },
+  {
+    "id": "sga4",
+    "type": "book",
+    "title": "Théorie des topos et cohomologie étale des schémas (SGA 4)",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Artin"
+      },
+      {
+        "given": "A.",
+        "family": "Grothendieck"
+      },
+      {
+        "given": "J.-L.",
+        "family": "Verdier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "note": "Lecture Notes in Mathematics 269, 270, 305; the three volumes appeared 1972-1973."
+  },
+  {
+    "id": "msc2020",
+    "type": "document",
+    "title": "MSC2020: Mathematics Subject Classification System",
+    "author": [
+      {
+        "literal": "Associate Editors of Mathematical Reviews and zbMATH"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "American Mathematical Society and FIZ Karlsruhe"
+  },
+  {
+    "id": "baez2002",
+    "type": "article-journal",
+    "title": "The octonions",
+    "author": [
+      {
+        "given": "J. C.",
+        "family": "Baez"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the AMS",
+    "volume": "39",
+    "issue": "2",
+    "page": "145-205",
+    "DOI": "10.1090/S0273-0979-01-00934-X"
+  },
+  {
+    "id": "bfss1997",
+    "type": "article-journal",
+    "title": "M theory as a matrix model: A conjecture",
+    "author": [
+      {
+        "given": "T.",
+        "family": "Banks"
+      },
+      {
+        "given": "W.",
+        "family": "Fischler"
+      },
+      {
+        "given": "S. H.",
+        "family": "Shenker"
+      },
+      {
+        "given": "L.",
+        "family": "Susskind"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Physical Review D",
+    "volume": "55",
+    "issue": "8",
+    "page": "5112-5128",
+    "DOI": "10.1103/PhysRevD.55.5112"
+  },
+  {
+    "id": "bao2019",
+    "type": "article-journal",
+    "title": "Beyond toy models: Distilling tensor networks in full AdS/CFT",
+    "author": [
+      {
+        "given": "N.",
+        "family": "Bao"
+      },
+      {
+        "given": "G.",
+        "family": "Penington"
+      },
+      {
+        "given": "J.",
+        "family": "Sorce"
+      },
+      {
+        "given": "A. C.",
+        "family": "Wall"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2019",
+    "issue": "11",
+    "page": "069",
+    "DOI": "10.1007/JHEP11(2019)069"
+  },
+  {
+    "id": "barrow2011",
+    "type": "chapter",
+    "title": "Gödel and Physics",
+    "author": [
+      {
+        "given": "J. D.",
+        "family": "Barrow"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Kurt Gödel and the Foundations of Mathematics: Horizons of Truth",
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Baaz"
+      },
+      {
+        "given": "C. H.",
+        "family": "Papadimitriou"
+      },
+      {
+        "given": "H. W.",
+        "family": "Putnam"
+      },
+      {
+        "given": "D. S.",
+        "family": "Scott"
+      },
+      {
+        "given": "C. L.",
+        "family": "Harper"
+      }
+    ],
+    "page": "255-276",
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/CBO9780511974236.014"
+  },
+  {
+    "id": "barthes1953",
+    "type": "book",
+    "title": "Le degré zéro de l'écriture",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Barthes"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "publisher": "Seuil"
+  },
+  {
+    "id": "battermanrice2014",
+    "type": "article-journal",
+    "title": "Minimal model explanations",
+    "author": [
+      {
+        "given": "R. W.",
+        "family": "Batterman"
+      },
+      {
+        "given": "C. C.",
+        "family": "Rice"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "81",
+    "issue": "3",
+    "page": "349-376",
+    "DOI": "10.1086/676677"
+  },
+  {
+    "id": "bedini1997",
+    "type": "book",
+    "title": "The Pope's Elephant",
+    "author": [
+      {
+        "given": "S. A.",
+        "family": "Bedini"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "publisher": "Carcanet"
+  },
+  {
+    "id": "benacerraf1965",
+    "type": "article-journal",
+    "title": "What numbers could not be",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Benacerraf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1965
+        ]
+      ]
+    },
+    "container-title": "The Philosophical Review",
+    "volume": "74",
+    "issue": "1",
+    "page": "47-73",
+    "DOI": "10.2307/2183530"
+  },
+  {
+    "id": "bender2021",
+    "type": "paper-conference",
+    "title": "On the dangers of stochastic parrots: Can language models be too big?",
+    "author": [
+      {
+        "given": "E. M.",
+        "family": "Bender"
+      },
+      {
+        "given": "T.",
+        "family": "Gebru"
+      },
+      {
+        "given": "A.",
+        "family": "McMillan-Major"
+      },
+      {
+        "given": "S.",
+        "family": "Shmitchell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of FAccT '21",
+    "page": "610-623",
+    "DOI": "10.1145/3442188.3445922"
+  },
+  {
+    "id": "benioff1976",
+    "type": "article-journal",
+    "title": "Models of Zermelo Frankel set theory as carriers for the mathematics of physics. I and II",
+    "author": [
+      {
+        "given": "P. A.",
+        "family": "Benioff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "container-title": "Journal of Mathematical Physics",
+    "volume": "17",
+    "issue": "5",
+    "page": "618-628 and 629-640",
+    "DOI": "10.1063/1.522953",
+    "note": "Two separate papers in one issue; part II has DOI 10.1063/1.522954."
+  },
+  {
+    "id": "benton1998",
+    "type": "chapter",
+    "title": "Realism and social science: Some comments on Roy Bhaskar's The Possibility of Naturalism",
+    "author": [
+      {
+        "given": "T.",
+        "family": "Benton"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Critical Realism: Essential Readings",
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Archer"
+      },
+      {
+        "given": "R.",
+        "family": "Bhaskar"
+      },
+      {
+        "given": "A.",
+        "family": "Collier"
+      },
+      {
+        "given": "T.",
+        "family": "Lawson"
+      },
+      {
+        "given": "A.",
+        "family": "Norrie"
+      }
+    ],
+    "page": "297-312",
+    "publisher": "Routledge",
+    "note": "First published in Radical Philosophy 27 (1981); reprinted in this volume."
+  },
+  {
+    "id": "bhaskar2008",
+    "type": "book",
+    "title": "A Realist Theory of Science",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Bhaskar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "publisher": "Routledge",
+    "note": "First published 1975; Routledge reissue 2008."
+  },
+  {
+    "id": "boethius1867",
+    "type": "book",
+    "title": "De institutione arithmetica libri duo",
+    "author": [
+      {
+        "family": "Boecio"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1867
+        ]
+      ]
+    },
+    "publisher": "Teubner",
+    "editor": [
+      {
+        "given": "G.",
+        "family": "Friedlein"
+      }
+    ]
+  },
+  {
+    "id": "berrykeating1999",
+    "type": "article-journal",
+    "title": "The Riemann zeros and eigenvalue asymptotics",
+    "author": [
+      {
+        "given": "M. V.",
+        "family": "Berry"
+      },
+      {
+        "given": "J. P.",
+        "family": "Keating"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "SIAM Review",
+    "volume": "41",
+    "issue": "2",
+    "page": "236-266",
+    "DOI": "10.1137/S0036144598347497"
+  },
+  {
+    "id": "boehm1988",
+    "type": "article-journal",
+    "title": "A spiral model of software development and enhancement",
+    "author": [
+      {
+        "given": "B. W.",
+        "family": "Boehm"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "container-title": "Computer",
+    "volume": "21",
+    "issue": "5",
+    "page": "61-72",
+    "DOI": "10.1109/2.59"
+  },
+  {
+    "id": "borger2009",
+    "type": "article",
+    "title": "Λ-rings and the field with one element",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Borger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.0906.3146",
+    "URL": "https://arxiv.org/abs/0906.3146",
+    "note": "arXiv:0906.3146"
+  },
+  {
+    "id": "bottmilnor1958",
+    "type": "article-journal",
+    "title": "On the parallelizability of the spheres",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Bott"
+      },
+      {
+        "given": "J.",
+        "family": "Milnor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1958
+        ]
+      ]
+    },
+    "container-title": "Bull. AMS",
+    "volume": "64",
+    "issue": "3",
+    "page": "87-89",
+    "DOI": "10.1090/S0002-9904-1958-10166-4"
+  },
+  {
+    "id": "boussosusskind2011",
+    "type": "article-journal",
+    "title": "Multiverse interpretation of quantum mechanics",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Bousso"
+      },
+      {
+        "given": "L.",
+        "family": "Susskind"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "Phys. Rev. D",
+    "volume": "85",
+    "page": "045007",
+    "DOI": "10.1103/PhysRevD.85.045007",
+    "note": "Cite key says 2011; Physical Review D published the article on 6 February 2012."
+  },
+  {
+    "id": "cantor1895",
+    "type": "article-journal",
+    "title": "Beiträge zur Begründung der transfiniten Mengenlehre",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Cantor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1895
+        ]
+      ]
+    },
+    "container-title": "Mathematische Annalen",
+    "volume": "46",
+    "issue": "4",
+    "page": "481-512",
+    "DOI": "10.1007/BF02124929"
+  },
+  {
+    "id": "srqg2006",
+    "type": "chapter",
+    "title": "Structural realism and quantum gravity",
+    "author": [
+      {
+        "given": "T. Y.",
+        "family": "Cao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "The Structural Foundations of Quantum Gravity",
+    "editor": [
+      {
+        "given": "D.",
+        "family": "Rickles"
+      },
+      {
+        "given": "S.",
+        "family": "French"
+      },
+      {
+        "given": "J.",
+        "family": "Saatsi"
+      }
+    ],
+    "page": "40-52",
+    "publisher": "Oxford University Press",
+    "DOI": "10.1093/acprof:oso/9780199269693.003.0002"
+  },
+  {
+    "id": "caramello2017",
+    "type": "book",
+    "title": "Theories, Sites, Toposes: Relating and Studying Mathematical Theories through Topos-Theoretic “Bridges”",
+    "author": [
+      {
+        "given": "O.",
+        "family": "Caramello"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "Oxford University Press",
+    "note": "Cite key says 2017; Oxford University Press published the book on 21 February 2018."
+  },
+  {
+    "id": "clay2006",
+    "type": "book",
+    "title": "The Millennium Prize Problems",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Carlson"
+      },
+      {
+        "given": "A.",
+        "family": "Jaffe"
+      },
+      {
+        "given": "A.",
+        "family": "Wiles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "publisher": "Clay Mathematics Institute and American Mathematical Society"
+  },
+  {
+    "id": "cassirer1910",
+    "type": "book",
+    "title": "Substanzbegriff und Funktionsbegriff",
+    "author": [
+      {
+        "given": "E.",
+        "family": "Cassirer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1910
+        ]
+      ]
+    },
+    "publisher": "Bruno Cassirer"
+  },
+  {
+    "id": "chartier1989",
+    "type": "article-journal",
+    "title": "Le monde comme représentation",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Chartier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "container-title": "Annales. Histoire, Sciences Sociales",
+    "volume": "44",
+    "issue": "6",
+    "page": "1505-1520",
+    "DOI": "10.3406/ahess.1989.283667"
+  },
+  {
+    "id": "colemanmandula1967",
+    "type": "article-journal",
+    "title": "All possible symmetries of the S matrix",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Coleman"
+      },
+      {
+        "given": "J.",
+        "family": "Mandula"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "container-title": "Physical Review",
+    "volume": "159",
+    "issue": "5",
+    "page": "1251-1256",
+    "DOI": "10.1103/PhysRev.159.1251"
+  },
+  {
+    "id": "collier1998",
+    "type": "chapter",
+    "title": "Stratified explanation and Marx's conception of history",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Collier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Critical Realism: Essential Readings",
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Archer"
+      },
+      {
+        "given": "R.",
+        "family": "Bhaskar"
+      },
+      {
+        "given": "A.",
+        "family": "Collier"
+      },
+      {
+        "given": "T.",
+        "family": "Lawson"
+      },
+      {
+        "given": "A.",
+        "family": "Norrie"
+      }
+    ],
+    "publisher": "Routledge"
+  },
+  {
+    "id": "connes1999",
+    "type": "article-journal",
+    "title": "Trace formula in noncommutative geometry and the zeros of the Riemann zeta function",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Connes"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Selecta Mathematica",
+    "volume": "5",
+    "issue": "1",
+    "page": "29-106",
+    "DOI": "10.1007/s000290050042"
+  },
+  {
+    "id": "connesconsani2010",
+    "type": "article-journal",
+    "title": "Schemes over 𝔽₁ and zeta functions",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Connes"
+      },
+      {
+        "given": "C.",
+        "family": "Consani"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Compositio Mathematica",
+    "volume": "146",
+    "issue": "6",
+    "page": "1383-1415",
+    "DOI": "10.1112/S0010437X09004692"
+  },
+  {
+    "id": "cds1998",
+    "type": "article-journal",
+    "title": "Noncommutative geometry and Matrix theory",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Connes"
+      },
+      {
+        "given": "M. R.",
+        "family": "Douglas"
+      },
+      {
+        "given": "A.",
+        "family": "Schwarz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "1998",
+    "issue": "02",
+    "page": "003",
+    "DOI": "10.1088/1126-6708/1998/02/003"
+  },
+  {
+    "id": "cotler2017",
+    "type": "article-journal",
+    "title": "Black holes and random matrices",
+    "author": [
+      {
+        "given": "J. S.",
+        "family": "Cotler"
+      },
+      {
+        "given": "G.",
+        "family": "Gur-Ari"
+      },
+      {
+        "given": "M.",
+        "family": "Hanada"
+      },
+      {
+        "given": "J.",
+        "family": "Polchinski"
+      },
+      {
+        "given": "P.",
+        "family": "Saad"
+      },
+      {
+        "given": "S. H.",
+        "family": "Shenker"
+      },
+      {
+        "given": "D.",
+        "family": "Stanford"
+      },
+      {
+        "given": "A.",
+        "family": "Streicher"
+      },
+      {
+        "given": "M.",
+        "family": "Tezuka"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2017",
+    "issue": "5",
+    "page": "118",
+    "DOI": "10.1007/JHEP05(2017)118"
+  },
+  {
+    "id": "crowther2014",
+    "type": "thesis",
+    "title": "Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Crowther"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "publisher": "University of Sydney",
+    "genre": "PhD thesis"
+  },
+  {
+    "id": "cubitt2015",
+    "type": "article-journal",
+    "title": "Undecidability of the spectral gap",
+    "author": [
+      {
+        "given": "T. S.",
+        "family": "Cubitt"
+      },
+      {
+        "given": "D.",
+        "family": "Pérez-García"
+      },
+      {
+        "given": "M. M.",
+        "family": "Wolf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Nature",
+    "volume": "528",
+    "issue": "7581",
+    "page": "207-211",
+    "DOI": "10.1038/nature16059"
+  },
+  {
+    "id": "dardashti2019",
+    "type": "book",
+    "title": "Why Trust a Theory?",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Dardashti"
+      },
+      {
+        "given": "R.",
+        "family": "Dawid"
+      },
+      {
+        "given": "K.",
+        "family": "Thébault"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/9781108671224"
+  },
+  {
+    "id": "dardashti2019b",
+    "type": "article-journal",
+    "title": "Hawking radiation and analogue experiments: A Bayesian analysis",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Dardashti"
+      },
+      {
+        "given": "S.",
+        "family": "Hartmann"
+      },
+      {
+        "given": "K.",
+        "family": "Thébault"
+      },
+      {
+        "given": "E.",
+        "family": "Winsberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Modern Physics",
+    "volume": "67",
+    "page": "1-11",
+    "DOI": "10.1016/j.shpsb.2019.04.004"
+  },
+  {
+    "id": "dardashti2017",
+    "type": "article-journal",
+    "title": "Confirmation via analogue simulation: What dumb holes could tell us about gravity",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Dardashti"
+      },
+      {
+        "given": "K. P. Y.",
+        "family": "Thébault"
+      },
+      {
+        "given": "E.",
+        "family": "Winsberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "The British Journal for the Philosophy of Science",
+    "volume": "68",
+    "issue": "1",
+    "page": "55-89",
+    "DOI": "10.1093/bjps/axv010"
+  },
+  {
+    "id": "dawid2013",
+    "type": "book",
+    "title": "String Theory and the Scientific Method",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Dawid"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/CBO9781139342513"
+  },
+  {
+    "id": "declerck2025",
+    "type": "article",
+    "title": "Wheeler–DeWitt wavefunctions for 5d BKL dynamics, automorphic L-functions and complex primon gases",
+    "author": [
+      {
+        "given": "M.",
+        "family": "De Clerck"
+      },
+      {
+        "given": "S. A.",
+        "family": "Hartnoll"
+      },
+      {
+        "given": "M.",
+        "family": "Yang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2507.08788",
+    "note": "arXiv:2507.08788"
+  },
+  {
+    "id": "deharo2015",
+    "type": "article-journal",
+    "title": "Dualities and emergent gravity: Gauge/gravity duality",
+    "author": [
+      {
+        "given": "S.",
+        "family": "De Haro"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Modern Physics",
+    "volume": "59",
+    "page": "109-125",
+    "DOI": "10.1016/j.shpsb.2015.08.004",
+    "note": "Cite key deharo2015 embeds 2015 (Crossref online-first date); journal publication year is 2017."
+  },
+  {
+    "id": "deharo2018",
+    "type": "chapter",
+    "title": "A schema for duality, illustrated by bosonization",
+    "author": [
+      {
+        "given": "S.",
+        "family": "De Haro"
+      },
+      {
+        "given": "J.",
+        "family": "Butterfield"
+      }
+    ],
+    "editor": [
+      {
+        "given": "J.",
+        "family": "Kouneiher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Foundations of Mathematics and Physics One Century After Hilbert",
+    "page": "305-376",
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-319-64813-2_12"
+  },
+  {
+    "id": "delignemumford1969",
+    "type": "article-journal",
+    "title": "The irreducibility of the space of curves of given genus",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Deligne"
+      },
+      {
+        "given": "D.",
+        "family": "Mumford"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "container-title": "Publications Mathématiques de l'IHÉS",
+    "volume": "36",
+    "page": "75-109",
+    "DOI": "10.1007/BF02684599"
+  },
+  {
+    "id": "deligne1974",
+    "type": "article-journal",
+    "title": "La conjecture de Weil. I.",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Deligne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1974
+        ]
+      ]
+    },
+    "container-title": "Publications Mathématiques de l'IHÉS",
+    "volume": "43",
+    "page": "273-307",
+    "DOI": "10.1007/BF02684373"
+  },
+  {
+    "id": "descartes1637d",
+    "type": "book",
+    "title": "Discours de la méthode pour bien conduire sa raison, et chercher la vérité dans les sciences",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Descartes"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1637
+        ]
+      ]
+    },
+    "publisher": "Ian Maire"
+  },
+  {
+    "id": "dhokerphong1988",
+    "type": "article-journal",
+    "title": "The geometry of string perturbation theory",
+    "author": [
+      {
+        "given": "E.",
+        "family": "D'Hoker"
+      },
+      {
+        "given": "D. H.",
+        "family": "Phong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "container-title": "Reviews of Modern Physics",
+    "volume": "60",
+    "issue": "4",
+    "page": "917-1065",
+    "DOI": "10.1103/RevModPhys.60.917"
+  },
+  {
+    "id": "jcr2011",
+    "type": "article-journal",
+    "title": "Society, subjectivity and the cosmos",
+    "author": [
+      {
+        "given": "P. G.",
+        "family": "Dickens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Journal of Critical Realism",
+    "volume": "10",
+    "issue": "1",
+    "page": "5-35",
+    "DOI": "10.1558/jcr.v10i1.5"
+  },
+  {
+    "id": "dignazio2020",
+    "type": "book",
+    "title": "Data Feminism",
+    "author": [
+      {
+        "given": "C.",
+        "family": "D'Ignazio"
+      },
+      {
+        "given": "L. F.",
+        "family": "Klein"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "MIT Press"
+  },
+  {
+    "id": "dirac1931",
+    "type": "article-journal",
+    "title": "Quantised singularities in the electromagnetic field",
+    "author": [
+      {
+        "given": "P. A. M.",
+        "family": "Dirac"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1931
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the Royal Society of London A",
+    "volume": "133",
+    "issue": "821",
+    "page": "60-72",
+    "DOI": "10.1098/rspa.1931.0130"
+  },
+  {
+    "id": "doringisham2008",
+    "type": "article-journal",
+    "title": "A topos foundation for theories of physics: I. Formal languages for physics",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Döring"
+      },
+      {
+        "given": "C. J.",
+        "family": "Isham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Journal of Mathematical Physics",
+    "volume": "49",
+    "issue": "5",
+    "page": "053515",
+    "DOI": "10.1063/1.2883740"
+  },
+  {
+    "id": "drucker2011",
+    "type": "article-journal",
+    "title": "Humanities approaches to graphical display",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Drucker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Digital Humanities Quarterly",
+    "volume": "5",
+    "issue": "1",
+    "DOI": "10.63744/r4ysrh7ae534"
+  },
+  {
+    "id": "durer1515",
+    "type": "document",
+    "title": "Rhinocerus [woodcut]",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Dürer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1515
+        ]
+      ]
+    }
+  },
+  {
+    "id": "durer1525",
+    "type": "book",
+    "title": "Underweysung der Messung mit dem Zirckel und Richtscheyt",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Dürer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1525
+        ]
+      ]
+    },
+    "publisher": "Nuremberg"
+  },
+  {
+    "id": "durer1528",
+    "type": "book",
+    "title": "Vier Bücher von menschlicher Proportion",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Dürer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1528
+        ]
+      ]
+    },
+    "publisher": "Nuremberg"
+  },
+  {
+    "id": "dyson1962",
+    "type": "article-journal",
+    "title": "The Threefold Way. Algebraic Structure of Symmetry Groups and Ensembles in Quantum Mechanics",
+    "author": [
+      {
+        "given": "F. J.",
+        "family": "Dyson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1962
+        ]
+      ]
+    },
+    "container-title": "Journal of Mathematical Physics",
+    "volume": "3",
+    "page": "1199-1215",
+    "DOI": "10.1063/1.1703863"
+  },
+  {
+    "id": "ellissilk2014",
+    "type": "article-journal",
+    "title": "Scientific method: Defend the integrity of physics",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Ellis"
+      },
+      {
+        "given": "J.",
+        "family": "Silk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Nature",
+    "volume": "516",
+    "page": "321-323",
+    "DOI": "10.1038/516321a"
+  },
+  {
+    "id": "elvang2026",
+    "type": "article",
+    "title": "String theory from maximal supersymmetry",
+    "author": [
+      {
+        "given": "H.",
+        "family": "Elvang"
+      },
+      {
+        "given": "A.",
+        "family": "Herderschee"
+      },
+      {
+        "given": "R.",
+        "family": "Morales"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2601.11705",
+    "note": "arXiv:2601.11705"
+  },
+  {
+    "id": "britannicaphysics",
+    "type": "webpage",
+    "title": "Physics",
+    "author": [
+      {
+        "literal": "Encyclopaedia Britannica"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Encyclopaedia Britannica",
+    "URL": "https://www.britannica.com/science/physics-science",
+    "note": "No publication date stated on the page; accessed November 29, 2026."
+  },
+  {
+    "id": "fleck1935",
+    "type": "book",
+    "title": "Entstehung und Entwicklung einer wissenschaftlichen Tatsache",
+    "author": [
+      {
+        "given": "L.",
+        "family": "Fleck"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1935
+        ]
+      ]
+    },
+    "publisher": "Schwabe"
+  },
+  {
+    "id": "fletcher2020",
+    "type": "chapter",
+    "title": "Critical realism: Philosophical and methodological considerations",
+    "author": [
+      {
+        "given": "A. J.",
+        "family": "Fletcher"
+      }
+    ],
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Järvinen"
+      },
+      {
+        "given": "N.",
+        "family": "Mik-Meyer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Qualitative Analysis: Eight Approaches for the Social Sciences",
+    "page": "173-194",
+    "publisher": "SAGE",
+    "DOI": "10.4135/9781529721263.n9"
+  },
+  {
+    "id": "foucault1966",
+    "type": "book",
+    "title": "Les mots et les choses",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Foucault"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "publisher": "Gallimard"
+  },
+  {
+    "id": "foucault1969",
+    "type": "book",
+    "title": "L'archéologie du savoir",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Foucault"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "publisher": "Gallimard"
+  },
+  {
+    "id": "foucault1975",
+    "type": "book",
+    "title": "Surveiller et punir. Naissance de la prison",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Foucault"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "publisher": "Gallimard"
+  },
+  {
+    "id": "foucault1984",
+    "type": "chapter",
+    "title": "What is Enlightenment?",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Foucault"
+      }
+    ],
+    "editor": [
+      {
+        "given": "P.",
+        "family": "Rabinow"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "container-title": "The Foucault Reader",
+    "page": "32-50",
+    "publisher": "Pantheon"
+  },
+  {
+    "id": "frege1884",
+    "type": "book",
+    "title": "Die Grundlagen der Arithmetik",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Frege"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1884
+        ]
+      ]
+    },
+    "publisher": "Koebner"
+  },
+  {
+    "id": "frenchsaatsi2006",
+    "type": "article-journal",
+    "title": "Realism about structure: The semantic view and nonlinguistic representations",
+    "author": [
+      {
+        "given": "S.",
+        "family": "French"
+      },
+      {
+        "given": "J.",
+        "family": "Saatsi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "73",
+    "issue": "5",
+    "page": "548-559",
+    "DOI": "10.1086/518325"
+  },
+  {
+    "id": "freundwitten1987",
+    "type": "article-journal",
+    "title": "Adelic string amplitudes",
+    "author": [
+      {
+        "given": "P. G. O.",
+        "family": "Freund"
+      },
+      {
+        "given": "E.",
+        "family": "Witten"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Physics Letters B",
+    "volume": "199",
+    "issue": "2",
+    "page": "191-194",
+    "DOI": "10.1016/0370-2693(87)91357-8"
+  },
+  {
+    "id": "friedman2001",
+    "type": "book",
+    "title": "Dynamics of Reason",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Friedman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "publisher": "CSLI"
+  },
+  {
+    "id": "friedman2002",
+    "type": "article-journal",
+    "title": "Kant, Kuhn, and the rationality of science",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Friedman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "69",
+    "issue": "2",
+    "page": "171-190",
+    "DOI": "10.1086/341048"
+  },
+  {
+    "id": "frigghartmann2012",
+    "type": "webpage",
+    "title": "Models in Science",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Frigg"
+      },
+      {
+        "given": "S.",
+        "family": "Hartmann"
+      }
+    ],
+    "editor": [
+      {
+        "given": "E. N.",
+        "family": "Zalta"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "The Stanford Encyclopedia of Philosophy",
+    "URL": "https://plato.stanford.edu/archives/sum2018/entries/models-science/",
+    "note": "Summer 2018 edition; substantive revision of June 25, 2012 (cite key frigghartmann2012); section §4.2; accessed November 3, 2026."
+  },
+  {
+    "id": "frigghartmann",
+    "type": "webpage",
+    "title": "Models in Science",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Frigg"
+      },
+      {
+        "given": "S.",
+        "family": "Hartmann"
+      }
+    ],
+    "editor": [
+      {
+        "given": "E. N.",
+        "family": "Zalta"
+      },
+      {
+        "given": "U.",
+        "family": "Nodelman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "The Stanford Encyclopedia of Philosophy",
+    "URL": "https://plato.stanford.edu/entries/models-science/",
+    "note": "Substantive revision of April 2, 2025; accessed November 3, 2026."
+  },
+  {
+    "id": "frigguyen2020",
+    "type": "book",
+    "title": "Modelling Nature: An Opinionated Introduction to Scientific Representation",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Frigg"
+      },
+      {
+        "given": "J.",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-030-45153-0"
+  },
+  {
+    "id": "frobenius1878",
+    "type": "article-journal",
+    "title": "Über lineare Substitutionen und bilineare Formen",
+    "author": [
+      {
+        "given": "F. G.",
+        "family": "Frobenius"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1878
+        ]
+      ]
+    },
+    "container-title": "Journal für die reine und angewandte Mathematik",
+    "volume": "84",
+    "page": "1-63",
+    "DOI": "10.1515/crll.1878.84.1"
+  },
+  {
+    "id": "fultonharris1991",
+    "type": "book",
+    "title": "Representation Theory: A First Course",
+    "author": [
+      {
+        "given": "W.",
+        "family": "Fulton"
+      },
+      {
+        "given": "J.",
+        "family": "Harris"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "DOI": "10.1007/978-1-4612-0979-9",
+    "note": "Graduate Texts in Mathematics 129"
+  },
+  {
+    "id": "fumagalli2016",
+    "type": "article-journal",
+    "title": "Why we cannot learn from minimal models",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Fumagalli"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Erkenntnis",
+    "volume": "81",
+    "issue": "3",
+    "page": "433-455",
+    "DOI": "10.1007/s10670-015-9749-7"
+  },
+  {
+    "id": "gelfert2016",
+    "type": "book",
+    "title": "How to Do Science with Models",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Gelfert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-319-27954-1"
+  },
+  {
+    "id": "gelfert2019",
+    "type": "chapter",
+    "title": "Probing possibilities: Toy models, minimal models, and exploratory models",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Gelfert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Model-Based Reasoning in Science and Technology",
+    "page": "3-19",
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-030-32722-4_1",
+    "note": "Series: Studies in Applied Philosophy, Epistemology and Rational Ethics."
+  },
+  {
+    "id": "gibbardvarian1978",
+    "type": "article-journal",
+    "title": "Economic models",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Gibbard"
+      },
+      {
+        "given": "H. R.",
+        "family": "Varian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "container-title": "The Journal of Philosophy",
+    "volume": "75",
+    "issue": "11",
+    "page": "664-677",
+    "DOI": "10.5840/jphil1978751111"
+  },
+  {
+    "id": "ginzburg1993",
+    "type": "article-journal",
+    "title": "Microhistory: Two or three things that I know about it",
+    "author": [
+      {
+        "given": "C.",
+        "family": "Ginzburg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "Critical Inquiry",
+    "volume": "20",
+    "issue": "1",
+    "page": "10-35",
+    "DOI": "10.1086/448699"
+  },
+  {
+    "id": "godel1931",
+    "type": "article-journal",
+    "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Gödel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1931
+        ]
+      ]
+    },
+    "container-title": "Monatsh. Math. Phys.",
+    "volume": "38",
+    "page": "173-198",
+    "DOI": "10.1007/bf01700692"
+  },
+  {
+    "id": "programa",
+    "type": "manuscript",
+    "title": "Articles of the program (OZ, HPPS, CR, CW6, Fun)",
+    "author": [
+      {
+        "literal": "González, J. et al."
+      }
+    ],
+    "note": "In preparation; no date stated and no external record found."
+  },
+  {
+    "id": "gruneyanoff2009",
+    "type": "article-journal",
+    "title": "Learning from minimal economic models",
+    "author": [
+      {
+        "given": "T.",
+        "family": "Grüne-Yanoff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Erkenntnis",
+    "volume": "70",
+    "issue": "1",
+    "page": "81-99",
+    "DOI": "10.1007/s10670-008-9138-6"
+  },
+  {
+    "id": "gruningerfox1995",
+    "type": "paper-conference",
+    "title": "Methodology for the design and evaluation of ontologies",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Grüninger"
+      },
+      {
+        "given": "M. S.",
+        "family": "Fox"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "IJCAI Workshop on Basic Ontological Issues in Knowledge Sharing"
+  },
+  {
+    "id": "gubser2017",
+    "type": "article-journal",
+    "title": "p-adic AdS/CFT",
+    "author": [
+      {
+        "given": "S. S.",
+        "family": "Gubser"
+      },
+      {
+        "given": "J.",
+        "family": "Knaute"
+      },
+      {
+        "given": "S.",
+        "family": "Parikh"
+      },
+      {
+        "given": "A.",
+        "family": "Samberg"
+      },
+      {
+        "given": "P.",
+        "family": "Witaszczyk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Communications in Mathematical Physics",
+    "volume": "352",
+    "issue": "3",
+    "page": "1019-1059",
+    "DOI": "10.1007/s00220-016-2813-6"
+  },
+  {
+    "id": "hls1975",
+    "type": "article-journal",
+    "title": "All possible generators of supersymmetries of the S-matrix",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Haag"
+      },
+      {
+        "given": "J. T.",
+        "family": "Łopuszański"
+      },
+      {
+        "given": "M.",
+        "family": "Sohnius"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "container-title": "Nuclear Physics B",
+    "volume": "88",
+    "issue": "2",
+    "page": "257-274",
+    "DOI": "10.1016/0550-3213(75)90279-5"
+  },
+  {
+    "id": "hacking1983",
+    "type": "book",
+    "title": "Representing and Intervening",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Hacking"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/cbo9780511814563"
+  },
+  {
+    "id": "haraway1988",
+    "type": "article-journal",
+    "title": "Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective",
+    "author": [
+      {
+        "given": "D.",
+        "family": "Haraway"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "container-title": "Feminist Studies",
+    "volume": "14",
+    "issue": "3",
+    "page": "575-599",
+    "DOI": "10.2307/3178066"
+  },
+  {
+    "id": "harding1987",
+    "type": "chapter",
+    "title": "Introduction: Is there a feminist method?",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Harding"
+      }
+    ],
+    "editor": [
+      {
+        "given": "S.",
+        "family": "Harding"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Feminism and Methodology",
+    "page": "1-14",
+    "publisher": "Indiana University Press"
+  },
+  {
+    "id": "harremadden1975",
+    "type": "chapter",
+    "title": "Conceptual and natural necessity",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Harré"
+      },
+      {
+        "given": "E. H.",
+        "family": "Madden"
+      }
+    ],
+    "editor": [
+      {
+        "literal": "Archer et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Critical Realism: Essential Readings",
+    "chapter-number": "4",
+    "page": "104-119",
+    "publisher": "Routledge",
+    "note": "Cite key embeds 1975, the original publication year given in the bibitem; the Routledge reprint is dated 1998."
+  },
+  {
+    "id": "hartmann1995",
+    "type": "chapter",
+    "title": "Models as a tool for theory construction: Some strategies of preliminary physics",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Hartmann"
+      }
+    ],
+    "editor": [
+      {
+        "literal": "W. E. Herfel et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Theories and Models in Scientific Processes",
+    "page": "49-67",
+    "publisher": "Rodopi",
+    "DOI": "10.1163/9789004457430_006"
+  },
+  {
+    "id": "hartnollyang2025",
+    "type": "article-journal",
+    "title": "The conformal primon gas at the end of time",
+    "author": [
+      {
+        "given": "S. A.",
+        "family": "Hartnoll"
+      },
+      {
+        "given": "M.",
+        "family": "Yang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2025",
+    "issue": "07",
+    "page": "281",
+    "DOI": "10.1007/jhep07(2025)281"
+  },
+  {
+    "id": "hawking2002",
+    "type": "webpage",
+    "title": "Gödel and the End of Physics",
+    "author": [
+      {
+        "given": "S. W.",
+        "family": "Hawking"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "URL": "https://www.damtp.cam.ac.uk/events/strings02/dirac/hawking.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Lecture at the Dirac Centennial Celebration, DAMTP, Cambridge."
+  },
+  {
+    "id": "heemskerk2009",
+    "type": "article-journal",
+    "title": "Holography from conformal field theory",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Heemskerk"
+      },
+      {
+        "given": "J.",
+        "family": "Penedones"
+      },
+      {
+        "given": "J.",
+        "family": "Polchinski"
+      },
+      {
+        "given": "J.",
+        "family": "Sully"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2009",
+    "issue": "10",
+    "page": "079",
+    "DOI": "10.1088/1126-6708/2009/10/079"
+  },
+  {
+    "id": "riehl2007",
+    "type": "article-journal",
+    "title": "From neo-Kantianism to critical realism: Space and the mind-body problem in Riehl and Schlick",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Heidelberger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Perspectives on Science",
+    "volume": "15",
+    "issue": "1",
+    "page": "26-48",
+    "DOI": "10.1162/posc.2007.15.1.26"
+  },
+  {
+    "id": "hermite1858",
+    "type": "article-journal",
+    "title": "Sur la résolution de l'équation du cinquième degré",
+    "author": [
+      {
+        "given": "C.",
+        "family": "Hermite"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1858
+        ]
+      ]
+    },
+    "container-title": "Comptes rendus de l'Académie des sciences",
+    "volume": "46",
+    "page": "508-515"
+  },
+  {
+    "id": "hessen351",
+    "type": "book",
+    "title": "Teoría del conocimiento",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Hessen"
+      },
+      {
+        "given": "A.",
+        "family": "Messer"
+      },
+      {
+        "given": "J.",
+        "family": "Besteiro"
+      }
+    ],
+    "publisher": "Porrúa",
+    "note": "Colección Sepan cuantos…, no. 351; undated edition."
+  },
+  {
+    "id": "heydeman2018",
+    "type": "article-journal",
+    "title": "Tensor networks, p-adic fields, and algebraic curves: Arithmetic and the AdS₃/CFT₂ correspondence",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Heydeman"
+      },
+      {
+        "given": "M.",
+        "family": "Marcolli"
+      },
+      {
+        "given": "I. A.",
+        "family": "Saberi"
+      },
+      {
+        "given": "B.",
+        "family": "Stoica"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Advances in Theoretical and Mathematical Physics",
+    "volume": "22",
+    "issue": "1",
+    "page": "93-176",
+    "DOI": "10.4310/atmp.2018.v22.n1.a4"
+  },
+  {
+    "id": "houdehill1997",
+    "type": "chapter",
+    "title": "What do prototypes prototype?",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Houde"
+      },
+      {
+        "given": "C.",
+        "family": "Hill"
+      }
+    ],
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Helander"
+      },
+      {
+        "given": "T.",
+        "family": "Landauer"
+      },
+      {
+        "given": "P.",
+        "family": "Prabhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Handbook of Human-Computer Interaction",
+    "edition": "2nd",
+    "page": "367-381",
+    "publisher": "Elsevier",
+    "DOI": "10.1016/b978-044481862-1.50082-0"
+  },
+  {
+    "id": "huertaschreiber2018",
+    "type": "article-journal",
+    "title": "M-theory from the superpoint",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Huerta"
+      },
+      {
+        "given": "U.",
+        "family": "Schreiber"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Lett. Math. Phys.",
+    "volume": "108",
+    "issue": "12",
+    "page": "2695-2727",
+    "DOI": "10.1007/s11005-018-1110-z"
+  },
+  {
+    "id": "huggettwuthrich",
+    "type": "book",
+    "title": "Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity",
+    "author": [
+      {
+        "given": "N.",
+        "family": "Huggett"
+      },
+      {
+        "given": "C.",
+        "family": "Wüthrich"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "Oxford University Press",
+    "DOI": "10.1093/oso/9780198758501.001.0001"
+  },
+  {
+    "id": "hurwitz1898",
+    "type": "article-journal",
+    "title": "Über die Composition der quadratischen Formen von beliebig vielen Variabeln",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Hurwitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1898
+        ]
+      ]
+    },
+    "container-title": "Nachr. Ges. Wiss. Göttingen",
+    "page": "309-316"
+  },
+  {
+    "id": "jaffequinn1993",
+    "type": "article-journal",
+    "title": "“Theoretical mathematics”: Toward a cultural synthesis of mathematics and theoretical physics",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Jaffe"
+      },
+      {
+        "given": "F.",
+        "family": "Quinn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the AMS",
+    "volume": "29",
+    "issue": "1",
+    "page": "1-13",
+    "DOI": "10.1090/s0273-0979-1993-00413-0"
+  },
+  {
+    "id": "jaramillo2014",
+    "type": "article-journal",
+    "title": "Realismo estructural y estructuralismo metateórico",
+    "author": [
+      {
+        "given": "J. M.",
+        "family": "Jaramillo Uribe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Estudios de Filosofía",
+    "issue": "50",
+    "page": "171-193",
+    "DOI": "10.17533/udea.ef.21144"
+  },
+  {
+    "id": "joyeuxprunel2024",
+    "type": "article-journal",
+    "title": "Digital humanities in the era of digital reproducibility: Towards a fairest and post-computational framework",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Joyeux-Prunel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "International Journal of Digital Humanities",
+    "volume": "6",
+    "issue": "1",
+    "page": "23-43",
+    "DOI": "10.1007/s42803-023-00079-6"
+  },
+  {
+    "id": "julia1990",
+    "type": "chapter",
+    "title": "Statistical theory of numbers",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Julia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "container-title": "Number Theory and Physics",
+    "page": "276-293",
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-642-75405-0_3",
+    "note": "Series: Springer Proceedings in Physics."
+  },
+  {
+    "id": "kklt2003",
+    "type": "article-journal",
+    "title": "De Sitter vacua in string theory",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Kachru"
+      },
+      {
+        "given": "R.",
+        "family": "Kallosh"
+      },
+      {
+        "given": "A.",
+        "family": "Linde"
+      },
+      {
+        "given": "S. P.",
+        "family": "Trivedi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Physical Review D",
+    "volume": "68",
+    "issue": "4",
+    "page": "046005",
+    "DOI": "10.1103/physrevd.68.046005"
+  },
+  {
+    "id": "kant1787",
+    "type": "book",
+    "title": "Kritik der reinen Vernunft",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Kant"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1787
+        ]
+      ]
+    },
+    "edition": "2nd",
+    "publisher": "Johann Friedrich Hartknoch",
+    "note": "Published in Riga; cited by the pagination of the first (A, 1781) and second (B, 1787) editions."
+  },
+  {
+    "id": "kant1790",
+    "type": "book",
+    "title": "Kritik der Urteilskraft",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Kant"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1790
+        ]
+      ]
+    },
+    "publisher": "Lagarde und Friederich"
+  },
+  {
+    "id": "kaplan1964",
+    "type": "book",
+    "title": "The Conduct of Inquiry: Methodology for Behavioral Science",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Kaplan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1964
+        ]
+      ]
+    },
+    "publisher": "Chandler"
+  },
+  {
+    "id": "kapustinwitten2007",
+    "type": "article-journal",
+    "title": "Electric-magnetic duality and the geometric Langlands program",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Kapustin"
+      },
+      {
+        "given": "E.",
+        "family": "Witten"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Communications in Number Theory and Physics",
+    "volume": "1",
+    "issue": "1",
+    "page": "1-236",
+    "DOI": "10.4310/cntp.2007.v1.n1.a1"
+  },
+  {
+    "id": "koselleck1979",
+    "type": "book",
+    "title": "Vergangene Zukunft",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Koselleck"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "publisher": "Suhrkamp"
+  },
+  {
+    "id": "krantz1971",
+    "type": "book",
+    "title": "Foundations of Measurement",
+    "author": [
+      {
+        "given": "D. H.",
+        "family": "Krantz"
+      },
+      {
+        "given": "R. D.",
+        "family": "Luce"
+      },
+      {
+        "given": "P.",
+        "family": "Suppes"
+      },
+      {
+        "given": "A.",
+        "family": "Tversky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "I",
+    "publisher": "Academic Press"
+  },
+  {
+    "id": "krippendorff2004",
+    "type": "book",
+    "title": "Content Analysis",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Krippendorff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "edition": "2nd",
+    "publisher": "Sage"
+  },
+  {
+    "id": "ladyman1998",
+    "type": "article-journal",
+    "title": "What is structural realism?",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Ladyman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Stud. Hist. Phil. Sci.",
+    "volume": "29",
+    "issue": "3",
+    "page": "409-424",
+    "DOI": "10.1016/s0039-3681(98)80129-5"
+  },
+  {
+    "id": "laporta1996",
+    "type": "article-journal",
+    "title": "The analytical value of the electron (g−2) at order α³ in QED",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Laporta"
+      },
+      {
+        "given": "E.",
+        "family": "Remiddi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Phys. Lett. B",
+    "volume": "379",
+    "issue": "1-4",
+    "page": "283-291",
+    "DOI": "10.1016/0370-2693(96)00439-x"
+  },
+  {
+    "id": "lawson1997",
+    "type": "chapter",
+    "title": "Economic science without experimentation",
+    "author": [
+      {
+        "given": "T.",
+        "family": "Lawson"
+      }
+    ],
+    "editor": [
+      {
+        "literal": "Archer et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Critical Realism: Essential Readings",
+    "chapter-number": "6",
+    "publisher": "Routledge",
+    "note": "Cite key embeds 1997, the chapter's original publication year (first published in Economics and Reality, Routledge, 1997); reprinted as ch. 6 of the 1998 collection."
+  },
+  {
+    "id": "lawson2003",
+    "type": "book",
+    "title": "Reorienting Economics",
+    "author": [
+      {
+        "given": "T.",
+        "family": "Lawson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "publisher": "Routledge"
+  },
+  {
+    "id": "lawvere1963",
+    "type": "article-journal",
+    "title": "Functorial semantics of algebraic theories",
+    "author": [
+      {
+        "given": "F. W.",
+        "family": "Lawvere"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1963
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "volume": "50",
+    "issue": "5",
+    "page": "869-872",
+    "DOI": "10.1073/pnas.50.5.869"
+  },
+  {
+    "id": "lawvere1969",
+    "type": "chapter",
+    "title": "Diagonal arguments and cartesian closed categories",
+    "author": [
+      {
+        "given": "F. W.",
+        "family": "Lawvere"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "container-title": "Lecture Notes in Mathematics",
+    "volume": "92",
+    "page": "134-145",
+    "publisher": "Springer Berlin Heidelberg",
+    "DOI": "10.1007/bfb0080769",
+    "note": "Volume 92: Category Theory, Homology Theory and their Applications II."
+  },
+  {
+    "id": "lawvere1996",
+    "type": "article-journal",
+    "title": "Unity and identity of opposites in calculus and physics",
+    "author": [
+      {
+        "given": "F. W.",
+        "family": "Lawvere"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Applied Categorical Structures",
+    "volume": "4",
+    "issue": "2-3",
+    "page": "167-174",
+    "DOI": "10.1007/BF00122250"
+  },
+  {
+    "id": "limstoltermantenenberg2008",
+    "type": "article-journal",
+    "title": "The anatomy of prototypes: Prototypes as filters, prototypes as manifestations of design ideas",
+    "author": [
+      {
+        "given": "Y.-K.",
+        "family": "Lim"
+      },
+      {
+        "given": "E.",
+        "family": "Stolterman"
+      },
+      {
+        "given": "J.",
+        "family": "Tenenberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Computer-Human Interaction",
+    "volume": "15",
+    "issue": "2",
+    "page": "1-27",
+    "DOI": "10.1145/1375761.1375762"
+  },
+  {
+    "id": "lindstrom1969",
+    "type": "article-journal",
+    "title": "On extensions of elementary logic",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Lindström"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "container-title": "Theoria",
+    "volume": "35",
+    "issue": "1",
+    "page": "1-11",
+    "DOI": "10.1111/j.1755-2567.1969.tb00356.x"
+  },
+  {
+    "id": "luczak2016",
+    "type": "article-journal",
+    "title": "Talk about toy models",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Luczak"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Modern Physics",
+    "volume": "57",
+    "page": "1-7",
+    "DOI": "10.1016/j.shpsb.2016.11.002",
+    "note": "Cite key year 2016 is the online-first date; the volume was published in 2017."
+  },
+  {
+    "id": "maldacena1998",
+    "type": "article-journal",
+    "title": "The large N limit of superconformal field theories and supergravity",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Maldacena"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Advances in Theoretical and Mathematical Physics",
+    "volume": "2",
+    "page": "231-252",
+    "DOI": "10.4310/atmp.1998.v2.n2.a1"
+  },
+  {
+    "id": "manin1989",
+    "type": "chapter",
+    "title": "Reflections on arithmetical physics",
+    "author": [
+      {
+        "given": "Yu. I.",
+        "family": "Manin"
+      }
+    ],
+    "editor": [
+      {
+        "given": "P.",
+        "family": "Dita"
+      },
+      {
+        "given": "V.",
+        "family": "Georgescu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "container-title": "Conformal Invariance and String Theory",
+    "publisher": "Academic Press",
+    "page": "293-303",
+    "DOI": "10.1016/b978-0-12-218100-9.50017-0"
+  },
+  {
+    "id": "manin1995",
+    "type": "article-journal",
+    "title": "Lectures on zeta functions and motives (according to Deninger and Kurokawa)",
+    "author": [
+      {
+        "given": "Yu. I.",
+        "family": "Manin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Astérisque",
+    "volume": "228",
+    "page": "121-163",
+    "note": "Columbia University Number Theory Seminar, New York, 1992."
+  },
+  {
+    "id": "manin2004",
+    "type": "chapter",
+    "title": "Real multiplication and noncommutative geometry",
+    "author": [
+      {
+        "given": "Yu. I.",
+        "family": "Manin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "The Legacy of Niels Henrik Abel",
+    "publisher": "Springer",
+    "page": "685-727",
+    "DOI": "10.1007/978-3-642-18908-1_23"
+  },
+  {
+    "id": "manin2008",
+    "type": "article",
+    "title": "Cyclotomy and analytic geometry over 𝔽₁",
+    "author": [
+      {
+        "given": "Yu. I.",
+        "family": "Manin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.0809.1564",
+    "URL": "https://arxiv.org/abs/0809.1564",
+    "note": "Preprint; arXiv:0809.1564."
+  },
+  {
+    "id": "marin",
+    "type": "book",
+    "title": "Des pouvoirs de l'image",
+    "author": [
+      {
+        "given": "L.",
+        "family": "Marin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "publisher": "Seuil",
+    "note": "Collection L'ordre philosophique."
+  },
+  {
+    "id": "marolfmaxfield2020",
+    "type": "article-journal",
+    "title": "Transcending the ensemble: Baby universes, spacetime wormholes, and the order and disorder of black hole information",
+    "author": [
+      {
+        "given": "D.",
+        "family": "Marolf"
+      },
+      {
+        "given": "H.",
+        "family": "Maxfield"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2020",
+    "issue": "8",
+    "page": "44",
+    "DOI": "10.1007/JHEP08(2020)044"
+  },
+  {
+    "id": "maslow1966",
+    "type": "book",
+    "title": "The Psychology of Science: A Reconnaissance",
+    "author": [
+      {
+        "given": "A. H.",
+        "family": "Maslow"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "publisher": "Harper & Row"
+  },
+  {
+    "id": "neocopenhagen2015",
+    "type": "article-journal",
+    "title": "Does quantum theory redefine realism? The neo-Copenhagen view",
+    "author": [
+      {
+        "given": "P. S.",
+        "family": "Mason"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Journal of Critical Realism",
+    "volume": "14",
+    "issue": "2",
+    "page": "137-163",
+    "DOI": "10.1179/1572513814Y.0000000009"
+  },
+  {
+    "id": "massimi2018",
+    "type": "article-journal",
+    "title": "Perspectival modeling",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Massimi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "85",
+    "issue": "3",
+    "page": "335-359",
+    "DOI": "10.1086/697745"
+  },
+  {
+    "id": "massimi2019",
+    "type": "article-journal",
+    "title": "Two kinds of exploratory models",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Massimi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "86",
+    "issue": "5",
+    "page": "869-881",
+    "DOI": "10.1086/705494"
+  },
+  {
+    "id": "matsubara2013",
+    "type": "article-journal",
+    "title": "Realism, underdetermination and string theory dualities",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Matsubara"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Synthese",
+    "volume": "190",
+    "issue": "3",
+    "page": "471-489",
+    "DOI": "10.1007/s11229-011-0041-3"
+  },
+  {
+    "id": "montgomery1973",
+    "type": "paper-conference",
+    "title": "The pair correlation of zeros of the zeta function",
+    "author": [
+      {
+        "given": "H. L.",
+        "family": "Montgomery"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "container-title": "Proceedings of Symposia in Pure Mathematics",
+    "volume": "24",
+    "page": "181-193",
+    "publisher": "American Mathematical Society",
+    "DOI": "10.1090/pspum/024/9944",
+    "note": "Volume 24: Analytic Number Theory."
+  },
+  {
+    "id": "moretti2013",
+    "type": "book",
+    "title": "Distant Reading",
+    "author": [
+      {
+        "given": "F.",
+        "family": "Moretti"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "Verso"
+  },
+  {
+    "id": "sdual2015",
+    "type": "chapter",
+    "title": "Structural pluralism and S-dualities: A project in string realism",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Muntean"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Romanian Studies in Philosophy of Science",
+    "publisher": "Springer",
+    "page": "199-219",
+    "DOI": "10.1007/978-3-319-16655-1_13",
+    "note": "Boston Studies in the Philosophy and History of Science."
+  },
+  {
+    "id": "nguyen2019",
+    "type": "article-journal",
+    "title": "It's not a game: Accurate representation with toy models",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "The British Journal for the Philosophy of Science",
+    "volume": "71",
+    "issue": "3",
+    "page": "1013-1041",
+    "DOI": "10.1093/bjps/axz010",
+    "note": "Cite key year 2019 is the online-first date; the volume was published in 2020."
+  },
+  {
+    "id": "nguyen_sep",
+    "type": "webpage",
+    "title": "Scientific Representation",
+    "author": [
+      {
+        "given": "Roman",
+        "family": "Frigg"
+      },
+      {
+        "given": "James",
+        "family": "Nguyen"
+      }
+    ],
+    "editor": [
+      {
+        "given": "E. N.",
+        "family": "Zalta"
+      },
+      {
+        "given": "U. N.",
+        "family": "Nodelman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://plato.stanford.edu/entries/scientific-representation/",
+    "note": "Substantive revision of May 20, 2026; accessed November 3, 2026."
+  },
+  {
+    "id": "odlyzko1987",
+    "type": "article-journal",
+    "title": "On the distribution of spacings between zeros of the zeta function",
+    "author": [
+      {
+        "given": "A. M.",
+        "family": "Odlyzko"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Computation",
+    "volume": "48",
+    "page": "273-308",
+    "DOI": "10.1090/s0025-5718-1987-0866115-0"
+  },
+  {
+    "id": "ozawa2007",
+    "type": "article-journal",
+    "title": "Transfer principle in quantum set theory",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Ozawa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Journal of Symbolic Logic",
+    "volume": "72",
+    "issue": "2",
+    "page": "625-648",
+    "DOI": "10.2178/jsl/1185803627"
+  },
+  {
+    "id": "pastawski2015",
+    "type": "article-journal",
+    "title": "Holographic quantum error-correcting codes: Toy models for the bulk/boundary correspondence",
+    "author": [
+      {
+        "given": "F.",
+        "family": "Pastawski"
+      },
+      {
+        "given": "B.",
+        "family": "Yoshida"
+      },
+      {
+        "given": "D.",
+        "family": "Harlow"
+      },
+      {
+        "given": "J.",
+        "family": "Preskill"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2015",
+    "issue": "6",
+    "page": "149",
+    "DOI": "10.1007/JHEP06(2015)149"
+  },
+  {
+    "id": "philpapers",
+    "type": "webpage",
+    "title": "Philosophy of Physics (category)",
+    "author": [
+      {
+        "literal": "PhilPapers"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://philpapers.org/browse/philosophy-of-physics",
+    "note": "Accessed October 29, 2026."
+  },
+  {
+    "id": "pickering1984",
+    "type": "book",
+    "title": "Constructing Quarks",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Pickering"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "publisher": "University of Chicago Press"
+  },
+  {
+    "id": "pincock2012",
+    "type": "book",
+    "title": "Mathematics and Scientific Representation",
+    "author": [
+      {
+        "given": "C.",
+        "family": "Pincock"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "publisher": "Oxford University Press",
+    "DOI": "10.1093/acprof:oso/9780199757107.001.0001"
+  },
+  {
+    "id": "plotnitsky2015",
+    "type": "article-journal",
+    "title": "Reality without realism: On the ontological and epistemological architecture of quantum mechanics",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Plotnitsky"
+      },
+      {
+        "given": "A.",
+        "family": "Khrennikov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Foundations of Physics",
+    "volume": "45",
+    "issue": "10",
+    "page": "1269-1300",
+    "DOI": "10.1007/s10701-015-9942-1"
+  },
+  {
+    "id": "polchinski2015",
+    "type": "article-journal",
+    "title": "Dualities of fields and strings",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Polchinski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Modern Physics",
+    "volume": "59",
+    "page": "6-20",
+    "DOI": "10.1016/j.shpsb.2015.08.011",
+    "note": "Cite key year 2015 is the online-first date; the volume was published in 2017."
+  },
+  {
+    "id": "polyakov1981",
+    "type": "article-journal",
+    "title": "Quantum geometry of bosonic strings",
+    "author": [
+      {
+        "given": "A. M.",
+        "family": "Polyakov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "container-title": "Physics Letters B",
+    "volume": "103",
+    "issue": "3",
+    "page": "207-210",
+    "DOI": "10.1016/0370-2693(81)90743-7"
+  },
+  {
+    "id": "openalex",
+    "type": "article",
+    "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Priem"
+      },
+      {
+        "given": "H.",
+        "family": "Piwowar"
+      },
+      {
+        "given": "R.",
+        "family": "Orr"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.2205.01833",
+    "URL": "https://arxiv.org/abs/2205.01833",
+    "note": "Preprint; arXiv:2205.01833."
+  },
+  {
+    "id": "rattazzi2008",
+    "type": "article-journal",
+    "title": "Bounding scalar operator dimensions in 4D CFT",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Rattazzi"
+      },
+      {
+        "given": "V. S.",
+        "family": "Rychkov"
+      },
+      {
+        "given": "E.",
+        "family": "Tonni"
+      },
+      {
+        "given": "A.",
+        "family": "Vichi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "JHEP",
+    "volume": "2008",
+    "issue": "12",
+    "page": "031",
+    "DOI": "10.1088/1126-6708/2008/12/031"
+  },
+  {
+    "id": "readmollernielsen2018",
+    "type": "article-journal",
+    "title": "Motivating dualities",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Read"
+      },
+      {
+        "given": "T.",
+        "family": "Møller-Nielsen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Synthese",
+    "volume": "197",
+    "page": "263-291",
+    "DOI": "10.1007/s11229-018-1817-5",
+    "note": "Cite key year 2018 is the online-first date; the volume was published in 2020."
+  },
+  {
+    "id": "nevada2016",
+    "type": "report",
+    "title": "Gaming in Nevada",
+    "author": [
+      {
+        "literal": "Research Division, Legislative Counsel Bureau"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "Nevada Legislature",
+    "note": "Policy and Program Report, April 2016."
+  },
+  {
+    "id": "reutlinger2018",
+    "type": "article-journal",
+    "title": "Understanding (with) toy models",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Reutlinger"
+      },
+      {
+        "given": "D.",
+        "family": "Hangleiter"
+      },
+      {
+        "given": "S.",
+        "family": "Hartmann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "The British Journal for the Philosophy of Science",
+    "volume": "69",
+    "issue": "4",
+    "page": "1069-1099",
+    "DOI": "10.1093/bjps/axx005"
+  },
+  {
+    "id": "rickles2015",
+    "type": "article-journal",
+    "title": "Dual theories: ‘Same but different’ or ‘different but same’?",
+    "author": [
+      {
+        "given": "D.",
+        "family": "Rickles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Modern Physics",
+    "volume": "59",
+    "page": "62-67",
+    "DOI": "10.1016/j.shpsb.2015.09.005",
+    "note": "Cite key year 2015 is the online-first date; the volume was published in 2017."
+  },
+  {
+    "id": "riemann1857",
+    "type": "article-journal",
+    "title": "Theorie der Abel'schen Functionen",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Riemann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1857
+        ]
+      ]
+    },
+    "container-title": "Journal für die reine und angewandte Mathematik",
+    "volume": "54",
+    "page": "115-155",
+    "DOI": "10.1515/crll.1857.54.115"
+  },
+  {
+    "id": "rittelwebber1973",
+    "type": "article-journal",
+    "title": "Dilemmas in a general theory of planning",
+    "author": [
+      {
+        "given": "H. W. J.",
+        "family": "Rittel"
+      },
+      {
+        "given": "M. M.",
+        "family": "Webber"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "container-title": "Policy Sciences",
+    "volume": "4",
+    "issue": "2",
+    "page": "155-169",
+    "DOI": "10.1007/BF01405730"
+  },
+  {
+    "id": "ruddsternisensee1996",
+    "type": "article-journal",
+    "title": "Low vs. high-fidelity prototyping debate",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Rudd"
+      },
+      {
+        "given": "K.",
+        "family": "Stern"
+      },
+      {
+        "given": "S.",
+        "family": "Isensee"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "interactions",
+    "volume": "3",
+    "issue": "1",
+    "page": "76-85",
+    "DOI": "10.1145/223500.223514"
+  },
+  {
+    "id": "russell1903",
+    "type": "book",
+    "title": "The Principles of Mathematics",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Russell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1903
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press"
+  },
+  {
+    "id": "saad2019",
+    "type": "article",
+    "title": "JT gravity as a matrix integral",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Saad"
+      },
+      {
+        "given": "S. H.",
+        "family": "Shenker"
+      },
+      {
+        "given": "D.",
+        "family": "Stanford"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.1903.11115",
+    "URL": "https://arxiv.org/abs/1903.11115",
+    "note": "arXiv:1903.11115"
+  },
+  {
+    "id": "sandberg2011",
+    "type": "article-journal",
+    "title": "Ways of constructing research questions: Gap-spotting or problematization?",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Sandberg"
+      },
+      {
+        "given": "M.",
+        "family": "Alvesson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Organization",
+    "volume": "18",
+    "issue": "1",
+    "page": "23-44",
+    "DOI": "10.1177/1350508410372151"
+  },
+  {
+    "id": "sierra2009",
+    "type": "chapter",
+    "title": "A physics pathway to the Riemann hypothesis",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Sierra"
+      }
+    ],
+    "editor": [
+      {
+        "given": "M.",
+        "family": "Asorey"
+      },
+      {
+        "given": "J. V.",
+        "family": "García Esteve"
+      },
+      {
+        "given": "M. F.",
+        "family": "Rañada"
+      },
+      {
+        "given": "J.",
+        "family": "Sesma"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Mathematical Physics and Field Theory: Julio Abad, in Memoriam",
+    "URL": "https://arxiv.org/abs/1012.4264",
+    "note": "arXiv:1012.4264; the volume year 2009 is stated by its ISBN 978-84-92774-04-3 (publisher, INSPIRE-HEP, Documat), while the preprint's running header reads 2008 - the draft pagination of the manuscript, as the other contributions of the volume show.",
+    "ISBN": "978-84-92774-04-3"
+  },
+  {
+    "id": "sjolinwirling2021",
+    "type": "article-journal",
+    "title": "Is credibility a guide to possibility? A challenge for toy models in science",
+    "author": [
+      {
+        "given": "Y.",
+        "family": "Sjölin Wirling"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Analysis",
+    "volume": "81",
+    "issue": "3",
+    "page": "470-478",
+    "DOI": "10.1093/analys/anab013"
+  },
+  {
+    "id": "sjolinwirlinggruneyanoff2021",
+    "type": "article-journal",
+    "title": "The epistemology of modal modeling",
+    "author": [
+      {
+        "given": "Y.",
+        "family": "Sjölin Wirling"
+      },
+      {
+        "given": "T.",
+        "family": "Grüne-Yanoff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Philosophy Compass",
+    "volume": "16",
+    "issue": "10",
+    "page": "e12775",
+    "DOI": "10.1111/phc3.12775"
+  },
+  {
+    "id": "sonnino2024",
+    "type": "article-journal",
+    "title": "The golden ratio family of extremal Kerr–Newman black holes and its implications for the cosmological constant",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Sonnino"
+      },
+      {
+        "given": "P.",
+        "family": "Nardone"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Axioms",
+    "volume": "13",
+    "issue": "12",
+    "page": "862",
+    "DOI": "10.3390/axioms13120862"
+  },
+  {
+    "id": "sepqg",
+    "type": "webpage",
+    "title": "Quantum Gravity",
+    "author": [
+      {
+        "literal": "Stanford Encyclopedia of Philosophy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://plato.stanford.edu/entries/quantum-gravity/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    },
+    "note": "First published 2005; last substantive revision 26 February 2024."
+  },
+  {
+    "id": "steiner1998",
+    "type": "book",
+    "title": "The Applicability of Mathematics as a Philosophical Problem",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Steiner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "publisher": "Harvard University Press"
+  },
+  {
+    "id": "stevens1946",
+    "type": "article-journal",
+    "title": "On the theory of scales of measurement",
+    "author": [
+      {
+        "given": "S. S.",
+        "family": "Stevens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1946
+        ]
+      ]
+    },
+    "container-title": "Science",
+    "volume": "103",
+    "issue": "2684",
+    "page": "677-680",
+    "DOI": "10.1126/science.103.2684.677"
+  },
+  {
+    "id": "sugden2000",
+    "type": "article-journal",
+    "title": "Credible worlds: The status of theoretical models in economics",
+    "author": [
+      {
+        "given": "R.",
+        "family": "Sugden"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Journal of Economic Methodology",
+    "volume": "7",
+    "issue": "1",
+    "page": "1-31",
+    "DOI": "10.1080/135017800362220"
+  },
+  {
+    "id": "susskind1995",
+    "type": "article-journal",
+    "title": "The world as a hologram",
+    "author": [
+      {
+        "given": "L.",
+        "family": "Susskind"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Journal of Mathematical Physics",
+    "volume": "36",
+    "issue": "11",
+    "page": "6377-6396",
+    "DOI": "10.1063/1.531249"
+  },
+  {
+    "id": "takeuti1981",
+    "type": "chapter",
+    "title": "Quantum Set Theory",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Takeuti"
+      }
+    ],
+    "editor": [
+      {
+        "given": "E. G.",
+        "family": "Beltrametti"
+      },
+      {
+        "given": "B. C.",
+        "family": "van Fraassen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "container-title": "Current Issues in Quantum Logic",
+    "page": "303-322",
+    "publisher": "Plenum",
+    "DOI": "10.1007/978-1-4613-3228-2_19"
+  },
+  {
+    "id": "thooft1993",
+    "type": "article",
+    "title": "Dimensional reduction in quantum gravity",
+    "author": [
+      {
+        "given": "G.",
+        "family": "'t Hooft"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.gr-qc/9310026",
+    "URL": "https://arxiv.org/abs/gr-qc/9310026",
+    "note": "arXiv:gr-qc/9310026"
+  },
+  {
+    "id": "tamayo2009",
+    "type": "book",
+    "title": "El proceso de la investigación científica",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Tamayo y Tamayo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "edition": "5th",
+    "publisher": "Limusa",
+    "note": "Fifth edition. Year not confirmed by the publisher: Limusa's catalogue lists the edition without a year; citations give 2009, Google Books dates the fifth edition 2014."
+  },
+  {
+    "id": "tarski1935",
+    "type": "article-journal",
+    "title": "Der Wahrheitsbegriff in den formalisierten Sprachen",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Tarski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1935
+        ]
+      ]
+    },
+    "container-title": "Studia Philosophica",
+    "volume": "1",
+    "page": "261-405",
+    "note": "No DOI exists for the original. Commonly dated 1935; some sources date the volume 1936 (reprint dated 1935)."
+  },
+  {
+    "id": "tarski1951",
+    "type": "book",
+    "title": "A Decision Method for Elementary Algebra and Geometry",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Tarski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1951
+        ]
+      ]
+    },
+    "edition": "2nd",
+    "publisher": "University of California Press"
+  },
+  {
+    "id": "traweek1988",
+    "type": "book",
+    "title": "Beamtimes and Lifetimes",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Traweek"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "publisher": "Harvard University Press"
+  },
+  {
+    "id": "tukey1977",
+    "type": "book",
+    "title": "Exploratory Data Analysis",
+    "author": [
+      {
+        "given": "J. W.",
+        "family": "Tukey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "publisher": "Addison-Wesley"
+  },
+  {
+    "id": "tyson2003",
+    "type": "webpage",
+    "title": "A sense of scale",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Tyson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "NOVA: The Elegant Universe",
+    "publisher": "PBS",
+    "URL": "https://www.pbs.org/wgbh/nova/elegant/scale.html"
+  },
+  {
+    "id": "vafa2005",
+    "type": "article",
+    "title": "The string landscape and the swampland",
+    "author": [
+      {
+        "given": "C.",
+        "family": "Vafa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.hep-th/0509212",
+    "URL": "https://arxiv.org/abs/hep-th/0509212",
+    "note": "arXiv:hep-th/0509212"
+  },
+  {
+    "id": "vanfraassen2006",
+    "type": "article-journal",
+    "title": "Representation: The problem for structuralism",
+    "author": [
+      {
+        "given": "B. C.",
+        "family": "van Fraassen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Philosophy of Science",
+    "volume": "73",
+    "issue": "5",
+    "page": "536-547",
+    "DOI": "10.1086/518323"
+  },
+  {
+    "id": "verreaultjulien2018",
+    "type": "article-journal",
+    "title": "How could models possibly provide how-possibly explanations?",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Verreault-Julien"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Studies in History and Philosophy of Science",
+    "volume": "73",
+    "page": "22-33",
+    "DOI": "10.1016/j.shpsa.2018.06.008",
+    "note": "Cite key year 2018; the venue published the article in 2019 (online June 2018)."
+  },
+  {
+    "id": "verreaultjulien2023",
+    "type": "article-journal",
+    "title": "Toy models, dispositions, and the power to explain",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Verreault-Julien"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Synthese",
+    "volume": "201",
+    "page": "171",
+    "DOI": "10.1007/s11229-023-04084-8"
+  },
+  {
+    "id": "vonneumann1923",
+    "type": "article-journal",
+    "title": "Zur Einführung der transfiniten Zahlen",
+    "author": [
+      {
+        "given": "J.",
+        "family": "von Neumann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1923
+        ]
+      ]
+    },
+    "container-title": "Acta Scientiarum Mathematicarum (Szeged)",
+    "volume": "1",
+    "issue": "4",
+    "page": "199-208"
+  },
+  {
+    "id": "wallerstein1991",
+    "type": "book",
+    "title": "Geopolitics and Geoculture: Essays on the Changing World-System",
+    "author": [
+      {
+        "given": "I.",
+        "family": "Wallerstein"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press"
+  },
+  {
+    "id": "weil1948",
+    "type": "book",
+    "title": "Sur les courbes algébriques et les variétés qui s'en déduisent",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Weil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1948
+        ]
+      ]
+    },
+    "publisher": "Hermann",
+    "note": "Actualités scientifiques et industrielles, no. 1041; Paris, 85 p."
+  },
+  {
+    "id": "weil1940carta",
+    "type": "chapter",
+    "title": "Une lettre et un extrait de lettre à Simone Weil",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Weil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "container-title": "Œuvres scientifiques / Collected Papers",
+    "volume": "I",
+    "page": "244-255",
+    "publisher": "Springer",
+    "DOI": "10.1007/978-1-4757-1705-1_33",
+    "note": "Cite key year 1940 (date of the letter); the collected-papers volume was published in 1979."
+  },
+  {
+    "id": "weisberg2007",
+    "type": "article-journal",
+    "title": "Three kinds of idealization",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Weisberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "The Journal of Philosophy",
+    "volume": "104",
+    "issue": "12",
+    "page": "639-659",
+    "DOI": "10.5840/jphil20071041240"
+  },
+  {
+    "id": "weisberg2013",
+    "type": "book",
+    "title": "Simulation and Similarity: Using Models to Understand the World",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Weisberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "Oxford University Press",
+    "DOI": "10.1093/acprof:oso/9780199933662.001.0001"
+  },
+  {
+    "id": "wigner1939",
+    "type": "article-journal",
+    "title": "On unitary representations of the inhomogeneous Lorentz group",
+    "author": [
+      {
+        "given": "E.",
+        "family": "Wigner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1939
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematics",
+    "volume": "40",
+    "issue": "1",
+    "page": "149-204",
+    "DOI": "10.2307/1968551"
+  },
+  {
+    "id": "wigner1960",
+    "type": "article-journal",
+    "title": "The unreasonable effectiveness of mathematics in the natural sciences",
+    "author": [
+      {
+        "given": "E. P.",
+        "family": "Wigner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    },
+    "container-title": "Communications on Pure and Applied Mathematics",
+    "volume": "13",
+    "issue": "1",
+    "page": "1-14",
+    "DOI": "10.1002/cpa.3160130102"
+  },
+  {
+    "id": "wilson1927",
+    "type": "article-journal",
+    "title": "Probable inference, the law of succession, and statistical inference",
+    "author": [
+      {
+        "given": "E. B.",
+        "family": "Wilson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1927
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "22",
+    "issue": "158",
+    "page": "209-212",
+    "DOI": "10.1080/01621459.1927.10502953"
+  },
+  {
+    "id": "witten1995",
+    "type": "article-journal",
+    "title": "String theory dynamics in various dimensions",
+    "author": [
+      {
+        "given": "E.",
+        "family": "Witten"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Nuclear Physics B",
+    "volume": "443",
+    "page": "85-126",
+    "DOI": "10.1016/0550-3213(95)00158-O"
+  },
+  {
+    "id": "witten1998",
+    "type": "article-journal",
+    "title": "Anti de Sitter space and holography",
+    "author": [
+      {
+        "given": "E.",
+        "family": "Witten"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Advances in Theoretical and Mathematical Physics",
+    "volume": "2",
+    "issue": "2",
+    "page": "253-291",
+    "DOI": "10.4310/ATMP.1998.v2.n2.a2"
+  },
+  {
+    "id": "worrall1989",
+    "type": "article-journal",
+    "title": "Structural realism: The best of both worlds?",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Worrall"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "container-title": "Dialectica",
+    "volume": "43",
+    "page": "99-124",
+    "DOI": "10.1111/j.1746-8361.1989.tb00933.x"
+  },
+  {
+    "id": "yanofsky2003",
+    "type": "article-journal",
+    "title": "A universal approach to self-referential paradoxes, incompleteness and fixed points",
+    "author": [
+      {
+        "given": "N. S.",
+        "family": "Yanofsky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Bull. Symbolic Logic",
+    "volume": "9",
+    "issue": "3",
+    "page": "362-386",
+    "DOI": "10.2178/bsl/1058448677"
+  }
+]
