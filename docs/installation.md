@@ -15,8 +15,8 @@
 ## Setup
 
 ```bash
-git clone https://github.com/omega-pcf/06-law-instrument.git
-cd 06-law-instrument
+git clone https://github.com/omega-pcf/07-rep-wh.git
+cd 07-rep-wh
 pnpm install
 ```
 

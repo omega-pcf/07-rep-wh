@@ -1,12 +1,11 @@
 {
-  "name": "@omega-pcf/06-law-instrument",
-  "version": "0.2.1",
-  "description": "The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity",
+  "name": "@omega-pcf/07-rep-wh",
+  "version": "0.1.0",
+  "description": "How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism",
   "metadata": {
-    "citationKey": "Gonzalez2026LawInstrument",
-    "abstract": "Could the resolution of the problems of quantum gravity be hindered by the man-with-a-hammer syndrome? That is, could it be the representational limitations of the mathematical tools the discipline uses that make its problems hard to solve? In this article we review the relevant literature qualitatively and quantitatively, and we outline a research program supported by preliminary evidence. The procedure and the data are published so that the analysis can be reproduced.",
-    "doi": "10.5281/zenodo.24850819",
-    "keywordsPrinted": "quantum gravity; string theory; representation; critical realism; epistemic fallacy; law of the instrument; Kant; digital humanities"
+    "citationKey": "Gonzalez2026WormholeRep",
+    "abstract": "This article presents a research program of ten works that treats the problem of vacuum selection, in its various forms within the AdS/CFT correspondence---among them, the lack of an individual boundary theory in low dimensions---as a problem of representation rather than of selection. The program grew out of an investigation into the relationship between cosmology, cosmogony, and art. That investigation brought to light resources that quantum gravity shares with art and design: the toy model as a prototype, holographic encoding as a representation of the third dimension on the plane, and the use of geometries such as the hyperbolic and the conformal to transform a representation without losing its information. However, an analysis of the literature, published separately, shows that quantum gravity seldom discusses its tools of representation, or their possibilities and limitations. We call that absence a metaphysical, epistemological, and representational bias. The program responds with a critical realist methodology combined with tools from design thinking and the digital humanities, as well as the Lean proof assistant, in order to formulate a method and a methodology with which a series of prototypes was developed to attack the problem articulated above. If the toy model is to the theoretical physicist what the laboratory is to the empirical physicist, would it not be worth modeling the processes by which prototypes are built inside that laboratory?",
+    "keywordsPrinted": "AdS/CFT; vacuum selection; wormhole; representation; prototypes; toy models; exploration and exploitation; critical realism; scientific illustration; $\\Fun$"
   },
   "type": "module",
   "scripts": {
@@ -15,8 +14,7 @@
     "generate:figures": "uv run python scripts/figures/main.py",
     "generate:figures:list": "uv run python scripts/figures/main.py --list",
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
-    "verify:py": "uv run pytest tests/ -q -m 'not slow'",
-    "verify": "pnpm run type-check && pnpm run test:build && pnpm run verify:py",
+    "verify": "pnpm run type-check && pnpm run test:build",
     "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/release-config.test.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
     "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
@@ -30,7 +28,6 @@
     "preprint-notes": "pnpm exec tsx scripts/tasks/preprint-notes.ts",
     "preprint-notes:check": "pnpm exec tsx scripts/tasks/preprint-notes.ts --check",
     "validate": "pnpm run selfcitations:check && pnpm exec tsx scripts/tasks/parity.ts && pnpm run counts:check && pnpm run inventory:check && pnpm run manifest:check && pnpm run csl:check && pnpm run verify",
-    "test": "uv run pytest tests/ -q",
     "build": "pnpm exec tsx scripts/build.ts",
     "build:cleanup": "pnpm exec tsx scripts/tasks/cleanup.ts",
     "build:full": "pnpm run generate:figures && pnpm run build",
@@ -70,17 +67,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/omega-pcf/06-law-instrument.git"
+    "url": "https://github.com/omega-pcf/07-rep-wh.git"
   },
   "keywords": [
-    "Quantum gravity",
-    "String theory",
+    "AdS/CFT",
+    "Vacuum selection",
+    "Wormhole",
     "Representation",
+    "Prototypes",
+    "Toy models",
+    "Exploration and exploitation",
     "Critical realism",
-    "Epistemic fallacy",
-    "Law of the instrument",
-    "Kant",
-    "Digital humanities"
+    "Scientific illustration",
+    "Field with one element"
   ],
   "license": "CC-BY-4.0"
 }

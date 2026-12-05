@@ -1,7 +1,6 @@
-# The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity
+# How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism
 
 <!-- selfcite:begin id="badge" -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850819.svg)](https://doi.org/10.5281/zenodo.24850819)
 <!-- selfcite:end id="badge" -->
 
 ## Authors
@@ -15,23 +14,22 @@
 
 ## Abstract
 
-Could the resolution of the problems of quantum gravity be hindered by the man-with-a-hammer syndrome? That is, could it be the representational limitations of the mathematical tools the discipline uses that make its problems hard to solve? In this article we review the relevant literature qualitatively and quantitatively, and we outline a research program supported by preliminary evidence. The procedure and the data are published so that the analysis can be reproduced.
+This article presents a research program of ten works that treats the problem of vacuum selection, in its various forms within the AdS/CFT correspondence---among them, the lack of an individual boundary theory in low dimensions---as a problem of representation rather than of selection. The program grew out of an investigation into the relationship between cosmology, cosmogony, and art. That investigation brought to light resources that quantum gravity shares with art and design: the toy model as a prototype, holographic encoding as a representation of the third dimension on the plane, and the use of geometries such as the hyperbolic and the conformal to transform a representation without losing its information. However, an analysis of the literature, published separately, shows that quantum gravity seldom discusses its tools of representation, or their possibilities and limitations. We call that absence a metaphysical, epistemological, and representational bias. The program responds with a critical realist methodology combined with tools from design thinking and the digital humanities, as well as the Lean proof assistant, in order to formulate a method and a methodology with which a series of prototypes was developed to attack the problem articulated above. If the toy model is to the theoretical physicist what the laboratory is to the empirical physicist, would it not be worth modeling the processes by which prototypes are built inside that laboratory?
 
-**Keywords:** quantum gravity, string theory, representation, critical realism, epistemic fallacy, law of the instrument, Kant, digital humanities.
+**Keywords:** AdS/CFT, vacuum selection, wormhole, representation, prototypes, toy models, exploration and exploitation, critical realism, scientific illustration, field with one element.
 
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity*. Preprint. DOI: [10.5281/zenodo.24850819](https://doi.org/10.5281/zenodo.24850819).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism*. Preprint. Repository: [omega-pcf/07-rep-wh](https://github.com/omega-pcf/07-rep-wh).
 
 ```bibtex
-@article{Gonzalez2026LawInstrument,
+@article{Gonzalez2026WormholeRep,
   author  = {González García, J. A. and González García, V. M. and Dressler Pérez, I. M. and García Ordóñez, L. M.},
-  title   = {The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity},
+  title   = {How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism},
   journal = {Preprint},
   year    = {2026},
-  doi     = {10.5281/zenodo.24850819},
-  url     = {https://doi.org/10.5281/zenodo.24850819}
+  url     = {https://github.com/omega-pcf/07-rep-wh}
 }
 ```
 <!-- selfcite:end id="citation" -->
@@ -44,19 +42,19 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ### Author round
 
-- The round as delivered is not kept in the repository: its content was promoted to the build path, authored into the citation records or reimplemented by the tests, and the rest removed with it. Its provenance — the received zip's sha256 and the two commits that received and placed it — is recorded in [`RND-001`](docs/reports/20261203_RND-001_rounds_removal.md).
+- The round as delivered is not kept in the repository: its content was promoted to the build path and authored into the citation records. Its provenance — the delivered file's sha256 (`96e3828042f0645fd844cbd113b66b133579ae5feae013dbf86127fded488dff`) and the two commits that received and placed it — is recorded in [`SCF-001`](docs/reports/20261205_SCF-001_scaffold_and_gate_status.md).
 
 ### Build and metadata pipeline
 
 - **`scripts/`**: the TypeScript tasks of the family build — citation, compile, checksums, self-citations, counts, manifest. Their chains are tabulated in [`docs/architecture.md`](docs/architecture.md).
-- **`scripts/figures/`**: the figure entry point. No generator is registered yet: the manuscript carries no external figure, and the analysis figures that came with the round were removed with it (`RND-001`).
+- **`scripts/figures/`**: the figure entry point. No generator is registered: the three figures of the manuscript are illustrative assets, not data products, so the repository generates none of them.
 - **`docs/`**: the family documentation — index at [`docs/README.md`](docs/README.md).
 
 ## Verification Execution
 
 ```bash
 pnpm run validate     # selfcitations:check + parity + counts:check + inventory:check + manifest:check + verify
-pnpm run verify       # = type-check
+pnpm run verify       # = type-check + test:build
 ```
 
 ## Build and Compilation
