@@ -1,1 +1,0 @@
-a0fcdb29b45588a411caae4ff2aa2c0bc1e5c4282013c9c7a19c2ea9e597d6b6  build/document-v0.2.1.pdf
