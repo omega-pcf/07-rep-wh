@@ -3554,6 +3554,31 @@
     "note": "Nobel Lecture, 8 December 2020."
   },
   {
+    "id": "penroselexfridman2020",
+    "type": "broadcast",
+    "title": "Roger Penrose: Physics of Consciousness and the Infinite Universe",
+    "author": [
+      {
+        "given": "Roger",
+        "family": "Penrose"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          31
+        ]
+      ]
+    },
+    "container-title": "Lex Fridman Podcast",
+    "number": "85",
+    "medium": "Podcast",
+    "URL": "https://lexfridman.com/roger-penrose/",
+    "note": "Episode 85; the quoted passage runs 01:16:34–01:17:43."
+  },
+  {
     "id": "ludlow2015",
     "type": "article-journal",
     "title": "Optical atomic clocks",
