@@ -72,6 +72,6 @@ Run at the end of the scaffold on a clean tree:
    was replaced by the round's own vector plate, and the two figures
    carried from `05-kk-golden-throat` by this round's renders — see
    [`RND-001`](20261205_RND-001_complete_provenance_and_figure_assets.md).
-3. **Class conversion** — `article` → amsart with biblatex and
-   `\printbibliography`, which also retires the local `\keywords` macro
-   (the `MRG-001` wave of this repository; nothing applied yet).
+3. **Class conversion** — **closed 2026-12-06:** `article` → amsart with
+   biblatex and `\printbibliography`, the local `\keywords` macro retired
+   with it — see [`MRG-001`](20261206_MRG-001_class_and_bibliography_conversion.md).
