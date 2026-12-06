@@ -537,7 +537,9 @@
     },
     "publisher": "MIT Press",
     "publisher-place": "Cambridge, Mass.",
-    "citation-key": "burdick2012"
+    "citation-key": "burdick2012",
+    "DOI": "10.7551/mitpress/9248.001.0001",
+    "URL": "https://doi.org/10.7551/mitpress/9248.001.0001"
   },
   {
     "id": "krautli2016",
@@ -650,7 +652,9 @@
       ]
     },
     "publisher": "Routledge",
-    "citation-key": "archer1998"
+    "citation-key": "archer1998",
+    "DOI": "10.4324/9781315008592",
+    "URL": "https://doi.org/10.4324/9781315008592"
   },
   {
     "id": "designcouncil2007",
@@ -1445,8 +1449,9 @@
       ]
     },
     "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/1605.07639",
-    "note": "arXiv:1605.07639. Published version: Advances in Theoretical and Mathematical Physics 22 (2018) 93-176."
+    "URL": "https://doi.org/10.48550/arXiv.1605.07639",
+    "note": "arXiv:1605.07639. Published version: Advances in Theoretical and Mathematical Physics 22 (2018) 93-176.",
+    "DOI": "10.48550/arXiv.1605.07639"
   },
   {
     "id": "houde1997",
@@ -1651,7 +1656,9 @@
       ]
     },
     "publisher": "Springer",
-    "publisher-place": "New York"
+    "publisher-place": "New York",
+    "DOI": "10.1007/978-1-4612-9839-7",
+    "URL": "https://doi.org/10.1007/978-1-4612-9839-7"
   },
   {
     "id": "manin2004",
@@ -1704,8 +1711,9 @@
       ]
     },
     "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/0809.1564",
-    "note": "Preprint; arXiv:0809.1564. Family record's DOI 10.48550/arXiv.0809.1564 dropped: HTTP 404 in Crossref."
+    "URL": "https://doi.org/10.48550/arXiv.0809.1564",
+    "note": "Preprint; arXiv:0809.1564.",
+    "DOI": "10.48550/arXiv.0809.1564"
   },
   {
     "id": "manin2013",
@@ -2153,7 +2161,9 @@
     },
     "publisher": "Teubner",
     "publisher-place": "Leipzig",
-    "note": "Original work written c. 30-15 BC; record describes the 1912 Teubner edition cited."
+    "note": "Original work written c. 30-15 BC; record describes the 1912 Teubner edition cited.",
+    "DOI": "10.1515/9783111327549",
+    "URL": "https://doi.org/10.1515/9783111327549"
   },
   {
     "id": "vasari1568",
@@ -2378,7 +2388,9 @@
     },
     "publisher": "Oxford University Press",
     "note": "Cite key says 2017; Oxford University Press published the book on 21 February 2018.",
-    "citation-key": "caramello2017"
+    "citation-key": "caramello2017",
+    "DOI": "10.1093/oso/9780198758914.001.0001",
+    "URL": "https://doi.org/10.1093/oso/9780198758914.001.0001"
   },
   {
     "id": "doringisham2008",
@@ -3699,7 +3711,9 @@
     "publisher": "Clarendon Press",
     "publisher-place": "Oxford",
     "note": "Cited by Bekker numbers.",
-    "citation-key": "aristotelesfisica"
+    "citation-key": "aristotelesfisica",
+    "DOI": "10.1093/actrade/9780198720683.book.1",
+    "URL": "https://doi.org/10.1093/actrade/9780198720683.book.1"
   },
   {
     "id": "yavetz1998",
@@ -3784,7 +3798,9 @@
       ]
     },
     "publisher": "Smith and Walford",
-    "publisher-place": "London"
+    "publisher-place": "London",
+    "DOI": "10.5479/sil.302475.39088000644674",
+    "URL": "https://doi.org/10.5479/sil.302475.39088000644674"
   },
   {
     "id": "ferreiros2007",
@@ -3890,7 +3906,9 @@
       ]
     },
     "publisher": "University of Sydney",
-    "genre": "PhD thesis"
+    "genre": "PhD thesis",
+    "DOI": "10.48550/arXiv.1410.0345",
+    "URL": "https://doi.org/10.48550/arXiv.1410.0345"
   },
   {
     "id": "huggettwuthrich",
