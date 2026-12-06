@@ -1,24 +1,32 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage{iftex}
-\ifPDFTeX
-  \usepackage[utf8]{inputenc}
-  \usepackage[T1]{fontenc}
-  \IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
-\else
-  \usepackage{fontspec}
-\fi
+\pdfoutput=1
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+% U+2212 (minus sign) reaches the bibliography through biber when a title
+% carries a Unicode superscript minus; pdflatex has no default mapping for it.
+\DeclareUnicodeCharacter{2212}{-}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
 \usepackage[english]{babel}
 \usepackage{amsmath,amssymb}
+\usepackage{mathtools}
 \usepackage{longtable,booktabs,array}
 \usepackage{enumitem}
 \usepackage{float}
 \usepackage{afterpage}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
-\usepackage[hidelinks]{hyperref}
-\graphicspath{{images/}}
+\usepackage{graphicx}
+\usepackage{xcolor}\definecolor{linkred}{rgb}{0.78,0.08,0.12}
 \usepackage[margin=3cm]{geometry}
+\usepackage[htt]{hyphenat}
 \setlength{\emergencystretch}{3em}
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true,doi=true,url=true,isbn=false]{biblatex}
+\addbibresource{src/bibliography.bib}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}}}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
+\graphicspath{{images/}}
 
 \newcommand{\pendiente}[1]{\textbf{[To be completed: #1]}}
 \newcommand{\Fun}{\mathbb{F}_1}
@@ -28,18 +36,27 @@
 % Running `latexmk` by hand (not `pnpm run build`) fails on the missing
 % definition on purpose.
 \input{build/builddate}
-% The keyword line is a macro so that the printed body stays byte-identical
-% while scripts/tests/keywords-parity.test.ts reads it from one place.
-\newcommand{\keywords}[1]{\noindent\textbf{Keywords:} #1}
 
-\title{How Can a Wormhole Be Really Represented?\\
-\large Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism}
-\author{Jorge Armando González García$^{1}$, Luz María García Ordóñez$^{1}$,\\
-Víctor Manuel González García$^{1}$ and Itzel Marion Dressler Pérez$^{2}$\\[1.5ex]
-{\small $^{1}$TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,}\\
-{\small Naucalpan de Juárez, State of Mexico, Mexico}\\
-{\small $^{2}$Independent researcher}\\
-{\small Correspondence: \texttt{jorge@ttamayo.com}}}
+\title[How Can a Wormhole Be Really Represented?]{How Can a Wormhole Be Really Represented?\\
+Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism}
+% amsart prints the \address/\email blocks from \enddoc@text, i.e. at the end
+% of the document; the byline follows the manuscript's own order (González
+% García, García Ordóñez, González García, Dressler Pérez), the institutional
+% address is declared with each author that carries it, and the correspondence
+% address is the only one the manuscript itself declares.
+\author[J. A. González García et al.]{Jorge Armando González García}
+\address{TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,
+Naucalpan de Juárez, State of Mexico, Mexico}
+\email{jorge@ttamayo.com}
+\author[]{Luz María García Ordóñez}
+\address{TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,
+Naucalpan de Juárez, State of Mexico, Mexico}
+\author[]{Víctor Manuel González García}
+\address{TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,
+Naucalpan de Juárez, State of Mexico, Mexico}
+\author[]{Itzel Marion Dressler Pérez}
+\address{Independent researcher}
+\renewcommand{\datename}{\textbf{Received:}}
 % The page-1 date line carries the release version between the selfcite
 % markers: `pnpm run selfcitations` writes the clean `vX.Y.Z` of package.json
 % between them, `pnpm run build` swaps in `vX.Y.Z-dev@<sha>` for the render and
@@ -50,13 +67,14 @@ Víctor Manuel González García$^{1}$ and Itzel Marion Dressler Pérez$^{2}$\\[
 % selfcite:end id="version"
 
 \begin{document}
-\maketitle
 
 \begin{abstract}
 \noindent This article presents a research program of ten works that treats the problem of vacuum selection, in its various forms within the AdS/CFT correspondence---among them, the lack of an individual boundary theory in low dimensions---as a problem of representation rather than of selection. The program grew out of an investigation into the relationship between cosmology, cosmogony, and art. That investigation brought to light resources that quantum gravity shares with art and design: the toy model as a prototype, holographic encoding as a representation of the third dimension on the plane, and the use of geometries such as the hyperbolic and the conformal to transform a representation without losing its information. However, an analysis of the literature, published separately, shows that quantum gravity seldom discusses its tools of representation, or their possibilities and limitations. We call that absence a metaphysical, epistemological, and representational bias. The program responds with a critical realist methodology combined with tools from design thinking and the digital humanities, as well as the Lean proof assistant, in order to formulate a method and a methodology with which a series of prototypes was developed to attack the problem articulated above. If the toy model is to the theoretical physicist what the laboratory is to the empirical physicist, would it not be worth modeling the processes by which prototypes are built inside that laboratory?
 \end{abstract}
 
 \keywords{AdS/CFT; vacuum selection; wormhole; representation; prototypes; toy models; exploration and exploitation; critical realism; scientific illustration; $\Fun$}.
+
+\maketitle
 
 \tableofcontents
 
