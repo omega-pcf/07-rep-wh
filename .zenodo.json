@@ -62,7 +62,7 @@
     "Benioff, P. A. (1976). Models of Zermelo Frankel set theory as carriers for the mathematics of physics. I and II. Journal of Mathematical Physics. 17(5), 618–628 and 629. https://doi.org/10.1063/1.522953",
     "Bertin, J. (1967). Sémiologie graphique. Les diagrammes, les réseaux, les cartes. Gauthier-Villars and Mouton.",
     "Bettini, M. (1642). Apiaria universae philosophiae mathematicae, in quibus paradoxa et nova pleraque machinamenta ad usus eximios traducta. Giovanni Battista Ferroni.",
-    "Bhaskar, R. (2008). A Realist Theory of Science. Routledge.",
+    "Bhaskar, R. (2008). A Realist Theory of Science. Routledge. https://doi.org/10.4324/9780203090732",
     "Boethius (1867). De institutione arithmetica. Teubner.",
     "Boltz, W. G. (2019). The Chinese sexagenary cycle and the origin of the Chinese writing system. Culture and Cognition: Essays in Honor of Peter Damerow. https://doi.org/10.34663/9783945561355-05",
     "Borger, J. (2009). Λ-rings and the field with one element. arXiv. https://doi.org/10.48550/arXiv.0906.3146 https://arxiv.org/abs/0906.3146",
@@ -300,6 +300,11 @@
     },
     {
       "identifier": "10.4324/9780203743867",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.4324/9780203090732",
       "relation": "cites",
       "resource_type": "publication-book"
     },

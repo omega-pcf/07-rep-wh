@@ -570,10 +570,22 @@ references:
   - authors:
       - family-names: Bhaskar
         given-names: R.
+    doi: 10.4324/9780203090732
+    identifiers:
+      - type: doi
+        value: 10.4324/9780203090732
+      - type: url
+        value: https://doi.org/10.4324/9780203090732
     title: A Realist Theory of Science
+    url: https://doi.org/10.4324/9780203090732
     date-published: 2008-01-01
     year: 2008
-    notes: First published 1975; Routledge reissue 2008.
+    notes: "First published 1975; Routledge reissue 2008. The DOI resolves to the
+      Routledge e-book of this same 2008 first edition (Taylor & Francis landing
+      page: “Edition 1st Edition, First Published 2008, eBook Published 27
+      January 2013”); Crossref issued 2013-01-28 is that e-book's publication
+      date, not a later edition. No DOI exists for the 2008 print edition
+      (Crossref ISBN filter 9780415454940 → 0 results)."
     publisher:
       name: Routledge
     type: book
@@ -618,7 +630,12 @@ references:
     editors:
       - family-names: Friedlein
         given-names: G.
-    notes: Book I, chapter 1.
+    notes: "Book I, chapter 1. No DOI exists for the 1867 Friedlein/Teubner
+      original: the only Crossref record for the work, 10.3792/chmm/1424377201,
+      is the Cornell University Library Historical Math Monographs digitized
+      facsimile on Project Euclid (deposit created 2020-11-01), and DataCite
+      holds only other witnesses (10.11588/diglit.28456, 10.11588/diglit.19722,
+      10.7891/e-manuscripta-193194, 10.7916/d8-zv47-tj16)."
     publisher:
       name: Teubner
     type: book
