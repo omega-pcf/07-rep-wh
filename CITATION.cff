@@ -5,7 +5,7 @@ title: "How Can a Wormhole Be Really Represented?: Presentation of a research
   critical realism"
 type: software
 version: 0.1.0
-date-released: 2026-12-05
+date-released: 2026-12-06
 authors:
   - family-names: González García
     given-names: Jorge Armando
@@ -366,7 +366,14 @@ references:
         given-names: T.
       - family-names: Schnapp
         given-names: J.
+    doi: 10.7551/mitpress/9248.001.0001
+    identifiers:
+      - type: doi
+        value: 10.7551/mitpress/9248.001.0001
+      - type: url
+        value: https://doi.org/10.7551/mitpress/9248.001.0001
     title: Digital_Humanities
+    url: https://doi.org/10.7551/mitpress/9248.001.0001
     date-published: 2012-01-01
     year: 2012
     publisher:
@@ -432,7 +439,14 @@ references:
         given-names: T.
       - family-names: Norrie
         given-names: A.
+    doi: 10.4324/9781315008592
+    identifiers:
+      - type: doi
+        value: 10.4324/9781315008592
+      - type: url
+        value: https://doi.org/10.4324/9781315008592
     title: "Critical Realism: Essential Readings"
+    url: https://doi.org/10.4324/9781315008592
     date-published: 1998-01-01
     year: 1998
     publisher:
@@ -890,12 +904,15 @@ references:
         given-names: I.
       - family-names: Stoica
         given-names: B.
+    doi: 10.48550/arXiv.1605.07639
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1605.07639
       - type: url
-        value: https://arxiv.org/abs/1605.07639
+        value: https://doi.org/10.48550/arXiv.1605.07639
     title: "Tensor networks, p-adic fields, and algebraic curves: arithmetic and the
       AdS₃/CFT₂ correspondence"
-    url: https://arxiv.org/abs/1605.07639
+    url: https://doi.org/10.48550/arXiv.1605.07639
     date-published: 2016-01-01
     year: 2016
     journal: arXiv
@@ -1026,7 +1043,14 @@ references:
   - authors:
       - family-names: Mac Lane
         given-names: S.
+    doi: 10.1007/978-1-4612-9839-7
+    identifiers:
+      - type: doi
+        value: 10.1007/978-1-4612-9839-7
+      - type: url
+        value: https://doi.org/10.1007/978-1-4612-9839-7
     title: Categories for the Working Mathematician
+    url: https://doi.org/10.1007/978-1-4612-9839-7
     date-published: 1971-01-01
     year: 1971
     publisher:
@@ -1056,16 +1080,18 @@ references:
   - authors:
       - family-names: Manin
         given-names: Yu. I.
+    doi: 10.48550/arXiv.0809.1564
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.0809.1564
       - type: url
-        value: https://arxiv.org/abs/0809.1564
+        value: https://doi.org/10.48550/arXiv.0809.1564
     title: Cyclotomy and analytic geometry over 𝔽₁
-    url: https://arxiv.org/abs/0809.1564
+    url: https://doi.org/10.48550/arXiv.0809.1564
     date-published: 2008-01-01
     year: 2008
     journal: arXiv
-    notes: "Preprint; arXiv:0809.1564. Family record's DOI 10.48550/arXiv.0809.1564
-      dropped: HTTP 404 in Crossref."
+    notes: Preprint; arXiv:0809.1564.
     type: article
   - authors:
       - family-names: Manin
@@ -1317,7 +1343,14 @@ references:
     type: generic
   - authors:
       - name: Vitruvius
+    doi: 10.1515/9783111327549
+    identifiers:
+      - type: doi
+        value: 10.1515/9783111327549
+      - type: url
+        value: https://doi.org/10.1515/9783111327549
     title: De architectura libri decem
+    url: https://doi.org/10.1515/9783111327549
     date-published: 1912-01-01
     year: 1912
     editors:
@@ -1439,8 +1472,15 @@ references:
   - authors:
       - family-names: Caramello
         given-names: O.
+    doi: 10.1093/oso/9780198758914.001.0001
+    identifiers:
+      - type: doi
+        value: 10.1093/oso/9780198758914.001.0001
+      - type: url
+        value: https://doi.org/10.1093/oso/9780198758914.001.0001
     title: "Theories, Sites, Toposes: Relating and Studying Mathematical Theories
       through Topos-Theoretic “Bridges”"
+    url: https://doi.org/10.1093/oso/9780198758914.001.0001
     date-published: 2018-01-01
     year: 2018
     notes: Cite key says 2017; Oxford University Press published the book on 21
@@ -2269,7 +2309,14 @@ references:
     type: book
   - authors:
       - family-names: Aristotle
+    doi: 10.1093/actrade/9780198720683.book.1
+    identifiers:
+      - type: doi
+        value: 10.1093/actrade/9780198720683.book.1
+      - type: url
+        value: https://doi.org/10.1093/actrade/9780198720683.book.1
     title: Physics. Books III and IV
+    url: https://doi.org/10.1093/actrade/9780198720683.book.1
     date-published: 1983-01-01
     year: 1983
     notes: Cited by Bekker numbers.
@@ -2323,8 +2370,15 @@ references:
   - authors:
       - family-names: Newton
         given-names: I.
+    doi: 10.5479/sil.302475.39088000644674
+    identifiers:
+      - type: doi
+        value: 10.5479/sil.302475.39088000644674
+      - type: url
+        value: https://doi.org/10.5479/sil.302475.39088000644674
     title: "Opticks: or, a Treatise of the Reflexions, Refractions, Inflexions and
       Colours of Light"
+    url: https://doi.org/10.5479/sil.302475.39088000644674
     date-published: 1704-01-01
     year: 1704
     publisher:
@@ -2386,7 +2440,14 @@ references:
   - authors:
       - family-names: Crowther
         given-names: K.
+    doi: 10.48550/arXiv.1410.0345
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1410.0345
+      - type: url
+        value: https://doi.org/10.48550/arXiv.1410.0345
     title: "Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity"
+    url: https://doi.org/10.48550/arXiv.1410.0345
     date-published: 2014-01-01
     year: 2014
     thesis-type: PhD thesis

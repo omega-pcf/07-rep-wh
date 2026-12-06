@@ -2,7 +2,7 @@
   "title": "How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism",
   "description": "This article presents a research program of ten works that treats the problem of vacuum selection, in its various forms within the AdS/CFT correspondence---among them, the lack of an individual boundary theory in low dimensions---as a problem of representation rather than of selection. The program grew out of an investigation into the relationship between cosmology, cosmogony, and art. That investigation brought to light resources that quantum gravity shares with art and design: the toy model as a prototype, holographic encoding as a representation of the third dimension on the plane, and the use of geometries such as the hyperbolic and the conformal to transform a representation without losing its information. However, an analysis of the literature, published separately, shows that quantum gravity seldom discusses its tools of representation, or their possibilities and limitations. We call that absence a metaphysical, epistemological, and representational bias. The program responds with a critical realist methodology combined with tools from design thinking and the digital humanities, as well as the Lean proof assistant, in order to formulate a method and a methodology with which a series of prototypes was developed to attack the problem articulated above. If the toy model is to the theoretical physicist what the laboratory is to the empirical physicist, would it not be worth modeling the processes by which prototypes are built inside that laboratory?",
   "version": "0.1.0",
-  "publication_date": "2026-12-05",
+  "publication_date": "2026-12-06",
   "creators": [
     {
       "name": "González García, Jorge Armando",
@@ -52,8 +52,8 @@
     "Anninos, D. (2009). Hopfing and puffing warped anti-de Sitter space. Journal of High Energy Physics. 2009(09), 075. https://doi.org/10.1088/1126-6708/2009/09/075",
     "Antiquus (2026). Anamorfosis. Antiquus. Viejos inventos. https://antiquus.es/nuevo/anamorfosis-espejo-magico/",
     "Archer, M. S. (1988). Culture and Agency: The Place of Culture in Social Theory. Cambridge University Press.",
-    "Archer, M.; Bhaskar, R.; Collier, A.; Lawson, T.; Norrie, A. (1998). Critical Realism: Essential Readings. Routledge.",
-    "Aristotle (1983). Physics. Books III and IV. Clarendon Press.",
+    "Archer, M.; Bhaskar, R.; Collier, A.; Lawson, T.; Norrie, A. (1998). Critical Realism: Essential Readings. Routledge. https://doi.org/10.4324/9781315008592",
+    "Aristotle (1983). Physics. Books III and IV. Clarendon Press. https://doi.org/10.1093/actrade/9780198720683.book.1",
     "Ashok, S. K.; Douglas, M. R. (2004). Counting flux vacua. Journal of High Energy Physics. 2004(01), 060. https://doi.org/10.1088/1126-6708/2004/01/060",
     "Baake, M.; Grimm, U. (2019). Scaling of diffraction intensities near the origin: some rigorous results. Journal of Statistical Mechanics: Theory and Experiment. 2019(5), 054003. https://doi.org/10.1088/1742-5468/ab02f2",
     "Baltrušaitis, J. (1955). Anamorphoses ou perspectives curieuses. Olivier Perrin.",
@@ -72,9 +72,9 @@
     "Brenner, W.; Uebernickel, F.; Abrell, T. (2016). Design thinking as mindset, process, and toolbox. Design Thinking for Innovation: Research and Practice., 3–21. https://doi.org/10.1007/978-3-319-26100-3_1",
     "Brown, T. (2008). Design thinking. Harvard Business Review. 86(6), 84–92.",
     "Buchanan, R. (1992). Wicked problems in design thinking. Design Issues. 8(2), 5–21. https://doi.org/10.2307/1511637",
-    "Burdick, A.; Drucker, J.; Lunenfeld, P.; Presner, T.; Schnapp, J. (2012). Digital_Humanities. MIT Press.",
+    "Burdick, A.; Drucker, J.; Lunenfeld, P.; Presner, T.; Schnapp, J. (2012). Digital_Humanities. MIT Press. https://doi.org/10.7551/mitpress/9248.001.0001",
     "Bushnell, T.; Steber, S.; Matta, A.; Cutkosky, M.; Leifer, L. (2013). Using a ‘dark horse’ prototype to manage innovative teams. 3rd International Conference on Integration of Design, Engineering and Management for Innovation (IDEMI 2013).",
-    "Caramello, O. (2018). Theories, Sites, Toposes: Relating and Studying Mathematical Theories through Topos-Theoretic “Bridges”. Oxford University Press.",
+    "Caramello, O. (2018). Theories, Sites, Toposes: Relating and Studying Mathematical Theories through Topos-Theoretic “Bridges”. Oxford University Press. https://doi.org/10.1093/oso/9780198758914.001.0001",
     "Carroll, L. (1865). Alice's Adventures in Wonderland. Macmillan.",
     "Carroll, L. (1871). Through the Looking-Glass, and What Alice Found There. Macmillan.",
     "Chakravartty, Anjan (2017). Scientific Realism. The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/scientific-realism/",
@@ -85,7 +85,7 @@
     "Coxeter, H. S. M. (1979). The non-Euclidean symmetry of Escher’s picture ‘Circle Limit III’. Leonardo. 12(1), 19–25. https://doi.org/10.2307/1574078",
     "Crary, Jonathan (1990). Techniques of the Observer: On Vision and Modernity in the Nineteenth Century. MIT Press.",
     "Cross, Nigel (1982). Designerly ways of knowing. Design Studies. 3(4), 221–227. https://doi.org/10.1016/0142-694X(82)90040-0",
-    "Crowther, K. (2014). Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity.",
+    "Crowther, K. (2014). Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity. https://doi.org/10.48550/arXiv.1410.0345",
     "Currano, Rebecca; Steinert, Martin; Leifer, Larry (2012). Design loupes: a bifocal study to improve the management of engineering design innovation by co-evaluation of the design process and information sharing activity. Design Thinking Research: Studying Co-Creation in Practice., 89–105. https://doi.org/10.1007/978-3-642-21643-5_6",
     "D'Hoker, E.; Phong, D. H. (1988). The geometry of string perturbation theory. Reviews of Modern Physics. 60(4), 917–1065. https://doi.org/10.1103/RevModPhys.60.917",
     "Danermark, Berth; Ekström, Mats; Jakobsen, L.; Karlsson, Jan Ch. (2002). Explaining Society: Critical Realism in the Social Sciences. Routledge.",
@@ -136,7 +136,7 @@
     "Harré, R.; Madden, E. H. (1998). Conceptual and natural necessity. Critical Realism: Essential Readings., 104–119.",
     "Haüy, R.-J. (1784). Essai d'une théorie sur la structure des crystaux, appliquée à plusieurs genres de substances crystallisées. Gogué et Née de la Rochelle.",
     "Hawking, Stephen W. (1977). Zeta function regularization of path integrals in curved spacetime. Communications in Mathematical Physics. 55(2), 133–148. https://doi.org/10.1007/BF01626516",
-    "Heydeman, M.; Marcolli, M.; Saberi, I.; Stoica, B. (2016). Tensor networks, p-adic fields, and algebraic curves: arithmetic and the AdS₃/CFT₂ correspondence. arXiv. https://arxiv.org/abs/1605.07639",
+    "Heydeman, M.; Marcolli, M.; Saberi, I.; Stoica, B. (2016). Tensor networks, p-adic fields, and algebraic curves: arithmetic and the AdS₃/CFT₂ correspondence. arXiv. https://doi.org/10.48550/arXiv.1605.07639",
     "Hirst, P. (1993). Foucault and architecture. AA Files. 26, 52–60.",
     "Holly, Jan E. (2001). Pictures of ultrametric spaces, the p-adic numbers, and valued fields. The American Mathematical Monthly. 108(8), 721–728. https://doi.org/10.1080/00029890.2001.11919803",
     "Houde, S.; Hill, C. (1997). What do prototypes prototype?. Handbook of Human-Computer Interaction., 367–381. https://doi.org/10.1016/B978-044481862-1.50082-0",
@@ -157,14 +157,14 @@
     "Liu, L.; Dehmamy, N.; Chown, J.; Giles, C. L.; Wang, D. (2021). Understanding the onset of hot streaks across artistic, cultural, and scientific careers. Nature Communications. 12, 5392. https://doi.org/10.1038/s41467-021-25477-8",
     "Luczak, J. (2017). Talk about toy models. Studies in History and Philosophy of Modern Physics. 57, 1–7. https://doi.org/10.1016/j.shpsb.2016.11.002",
     "Ludlow, Andrew D.; Boyd, Martin M.; Ye, Jun; Peik, E.; Schmidt, P. O. (2015). Optical atomic clocks. Reviews of Modern Physics. 87(2), 637–701. https://doi.org/10.1103/RevModPhys.87.637",
-    "Mac Lane, S. (1971). Categories for the Working Mathematician. Springer.",
+    "Mac Lane, S. (1971). Categories for the Working Mathematician. Springer. https://doi.org/10.1007/978-1-4612-9839-7",
     "MacKie, Euan W. (2012). A new look at the astronomy and geometry of Stonehenge. Culture and Cosmos. 16(1-2), 89–107. https://doi.org/10.46472/cc.01216.0215",
     "Magli, Giulio; Belmonte, Juan Antonio (2023). Archaeoastronomy and the alleged ‘Stonehenge calendar’. Antiquity. 97(393), 745–751. https://doi.org/10.15184/aqy.2023.33",
     "Maldacena, J. (1998). The large N limit of superconformal field theories and supergravity. Advances in Theoretical and Mathematical Physics. 2(2), 231–252. https://doi.org/10.4310/atmp.1998.v2.n2.a1",
     "Manin, Yu. I. (1989). Reflections on arithmetical physics. Conformal Invariance and String Theory., 293–303. https://doi.org/10.1016/B978-0-12-218100-9.50017-0",
     "Manin, Yu. I. (1995). Lectures on zeta functions and motives (according to Deninger and Kurokawa). Astérisque. 228, 121–163.",
     "Manin, Yu. I. (2004). Real multiplication and noncommutative geometry (ein Alterstraum). The Legacy of Niels Henrik Abel., 685–727. https://doi.org/10.1007/978-3-642-18908-1_23",
-    "Manin, Yu. I. (2008). Cyclotomy and analytic geometry over 𝔽₁. arXiv. https://arxiv.org/abs/0809.1564",
+    "Manin, Yu. I. (2008). Cyclotomy and analytic geometry over 𝔽₁. arXiv. https://doi.org/10.48550/arXiv.0809.1564",
     "Manin, Yu. I. (2013). Numbers as functions. p-Adic Numbers, Ultrametric Analysis and Applications. 5(4), 313–325. https://doi.org/10.1134/S2070046613040055",
     "March, J. G. (1991). Exploration and exploitation in organizational learning. Organization Science. 2(1), 71–87. https://doi.org/10.1287/orsc.2.1.71",
     "Marolf, D.; Maxfield, H. (2020). Transcending the ensemble: baby universes, spacetime wormholes, and the order and disorder of black hole information. Journal of High Energy Physics. 2020(08), 044. https://doi.org/10.1007/JHEP08(2020)044",
@@ -180,7 +180,7 @@
     "Murray, F. J.; von Neumann, J. (1936). On rings of operators. Annals of Mathematics. 37(1), 116–229. https://doi.org/10.2307/1968693",
     "Najar, R. (2022). Problematizer design: a Foucaultian approach. Design Issues. 38(1), 29–38. https://doi.org/10.1162/desi_a_00668",
     "Newton, I. (1672). A letter of Mr. Isaac Newton … containing his new theory about light and colors. Philosophical Transactions of the Royal Society. 6(80), 3075–3087. https://doi.org/10.1098/rstl.1671.0072",
-    "Newton, I. (1704). Opticks: or, a Treatise of the Reflexions, Refractions, Inflexions and Colours of Light. Smith and Walford.",
+    "Newton, I. (1704). Opticks: or, a Treatise of the Reflexions, Refractions, Inflexions and Colours of Light. Smith and Walford. https://doi.org/10.5479/sil.302475.39088000644674",
     "Nguyen, J. (2020). It's not a game: accurate representation with toy models. The British Journal for the Philosophy of Science. 71(3), 1013–1041. https://doi.org/10.1093/bjps/axz010",
     "Niceron, J.-F. (1638). La perspective curieuse.",
     "O'Connor, J. J.; Robertson, E. F. (2000). Jean Robert Argand. MacTutor History of Mathematics Archive. https://mathshistory.st-andrews.ac.uk/Biographies/Argand/",
@@ -213,7 +213,7 @@
     "Veneziano, G. (1968). Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories. Il Nuovo Cimento A. 57, 190–197. https://doi.org/10.1007/BF02824451",
     "Vial, S. (2017). The project or the specificity of design thinking. Creativity, Design Thinking and Interdisciplinarity., 135–148. https://doi.org/10.1007/978-981-10-7524-7_9",
     "Viereck, G. S. (1929). What life means to Einstein: an interview by George Sylvester Viereck. The Saturday Evening Post., 17, 117.",
-    "Vitruvius (1912). De architectura libri decem. Teubner.",
+    "Vitruvius (1912). De architectura libri decem. Teubner. https://doi.org/10.1515/9783111327549",
     "Viviani, V. (1907). Racconto istorico della vita del Sig.r Galileo Galilei. Le Opere di Galileo Galilei (Edizione Nazionale, vol. XIX).",
     "Weil, A. (1948). Sur les courbes algébriques et les variétés qui s'en déduisent. Hermann.",
     "Wensveen, S.; Matthews, B. (2014). Prototypes and prototyping in design research. The Routledge Companion to Design Research., 262–276. https://doi.org/10.4324/9781315758466-25",
@@ -278,9 +278,19 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.7551/mitpress/9248.001.0001",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
       "identifier": "10.18420/infdh2018-15",
       "relation": "cites",
       "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.4324/9781315008592",
+      "relation": "cites",
+      "resource_type": "publication-book"
     },
     {
       "identifier": "10.1080/02564710608530401",
@@ -353,6 +363,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.48550/arXiv.1605.07639",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "10.1016/B978-044481862-1.50082-0",
       "relation": "cites",
       "resource_type": "publication"
@@ -383,9 +398,19 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.1007/978-1-4612-9839-7",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
       "identifier": "10.1007/978-3-642-18908-1_23",
       "relation": "cites",
       "resource_type": "publication"
+    },
+    {
+      "identifier": "10.48550/arXiv.0809.1564",
+      "relation": "cites",
+      "resource_type": "publication-article"
     },
     {
       "identifier": "10.1134/S2070046613040055",
@@ -423,6 +448,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.1515/9783111327549",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
       "identifier": "10.4324/9781315758466-25",
       "relation": "cites",
       "resource_type": "publication"
@@ -431,6 +461,11 @@
       "identifier": "10.1063/1.522953",
       "relation": "cites",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/oso/9780198758914.001.0001",
+      "relation": "cites",
+      "resource_type": "publication-book"
     },
     {
       "identifier": "10.1063/1.2883740",
@@ -593,6 +628,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.1093/actrade/9780198720683.book.1",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
       "identifier": "10.1007/s004070050017",
       "relation": "cites",
       "resource_type": "publication-article"
@@ -603,6 +643,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.5479/sil.302475.39088000644674",
+      "relation": "cites",
+      "resource_type": "publication-book"
+    },
+    {
       "identifier": "10.1007/978-3-7643-8350-3",
       "relation": "cites",
       "resource_type": "publication-book"
@@ -611,6 +656,11 @@
       "identifier": "10.1177/007327537601400301",
       "relation": "cites",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.1410.0345",
+      "relation": "cites",
+      "resource_type": "publication-thesis"
     },
     {
       "identifier": "10.1093/oso/9780198758501.001.0001",
