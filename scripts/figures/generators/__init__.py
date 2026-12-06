@@ -1,7 +1,12 @@
 """
 Figure generator module.
+
+Each generator is responsible for creating one or more specific figures.
+The structure is flexible: a generator can create multiple figures,
+or multiple generators can collaborate on a complex figure.
 """
 
+import sys
 from pathlib import Path
 from typing import Callable, Dict, Optional
 
@@ -48,3 +53,14 @@ def generate_all(output_dir: Path, verbose: bool = False) -> None:
 def list_figures() -> list[str]:
     """Return list of all registered generators."""
     return sorted(_generators.keys())
+
+
+# Import the generators (they register themselves via @register).  These
+# imports must happen AFTER the registry above is defined: each module does
+# `from generators import register` while this package is still loading.
+_parent_dir = Path(__file__).resolve().parent.parent
+if str(_parent_dir) not in sys.path:
+    sys.path.insert(0, str(_parent_dir))
+
+import generators.background  # noqa: F401,E402  -> images/fig_background.pdf
+import generators.levels_clock  # noqa: F401,E402  -> images/fig_levels_clock.pdf
