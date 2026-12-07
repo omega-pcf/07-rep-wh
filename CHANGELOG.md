@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.1](https://github.com/omega-pcf/07-rep-wh/compare/v0.3.0...v0.3.1) (2026-12-07)
+
+### Bug Fixes
+
+* **manifest:** validate the exclusion registry and name the whole family ([8d42b45](https://github.com/omega-pcf/07-rep-wh/commit/8d42b450e7c799bb635965dba6234d64359bb0a6))
+
 ## [0.3.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.2.0...v0.3.0) (2026-12-07)
 
 ### Features
