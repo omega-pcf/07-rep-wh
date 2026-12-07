@@ -227,9 +227,8 @@ function renderLedger(): string {
         'Regenerate everything with `pnpm run counts`; `validate` runs `pnpm run counts:check` after `parity`.',
     '',
     '`pnpm run build` re-syncs every region before the render (`syncCounts()` in ' +
-      '`scripts/build.ts`), because the numbers the manuscript prints come from them. That makes the suite ' +
-      'counters a per-build cost: three `pytest --collect-only` runs (collection only — seconds, never a ' +
-      'test run). The alternative, measuring at release time, would let a PDF print a stale count, which is ' +
+      '`scripts/build.ts`), because the numbers the manuscript prints come from them. ' +
+      'The alternative, measuring at release time, would let a PDF print a stale count, which is ' +
       'exactly the defect this mechanism exists to prevent.',
     '',
   ].join('\n');
