@@ -22,11 +22,11 @@ This article presents a research program of ten works that treats the problem of
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism*. Preprint. DOI: [10.5281/zenodo.24948556](https://doi.org/10.5281/zenodo.24948556).
+González García, J. A., García Ordóñez, L. M., González García, V. M., & Dressler Pérez, I. M. (2026). *How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism*. Preprint. DOI: [10.5281/zenodo.24948556](https://doi.org/10.5281/zenodo.24948556).
 
 ```bibtex
 @article{Gonzalez2026WormholeRep,
-  author  = {González García, J. A. and González García, V. M. and Dressler Pérez, I. M. and García Ordóñez, L. M.},
+  author  = {González García, J. A. and García Ordóñez, L. M. and González García, V. M. and Dressler Pérez, I. M.},
   title   = {How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism},
   journal = {Preprint},
   year    = {2026},
