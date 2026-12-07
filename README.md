@@ -1,6 +1,7 @@
 # How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism
 
 <!-- selfcite:begin id="badge" -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24948556.svg)](https://doi.org/10.5281/zenodo.24948556)
 <!-- selfcite:end id="badge" -->
 
 ## Authors
@@ -21,7 +22,7 @@ This article presents a research program of ten works that treats the problem of
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism*. Preprint. Repository: [omega-pcf/07-rep-wh](https://github.com/omega-pcf/07-rep-wh).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism*. Preprint. DOI: [10.5281/zenodo.24948556](https://doi.org/10.5281/zenodo.24948556).
 
 ```bibtex
 @article{Gonzalez2026WormholeRep,
@@ -29,7 +30,8 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
   title   = {How Can a Wormhole Be Really Represented?: Presentation of a research program on toy models in quantum gravity from a perspective leaning toward critical realism},
   journal = {Preprint},
   year    = {2026},
-  url     = {https://github.com/omega-pcf/07-rep-wh}
+  doi     = {10.5281/zenodo.24948556},
+  url     = {https://doi.org/10.5281/zenodo.24948556}
 }
 ```
 <!-- selfcite:end id="citation" -->
