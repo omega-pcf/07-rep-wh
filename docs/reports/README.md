@@ -106,3 +106,4 @@ evidence and the method.>
 | `DEC-001` | Decisions that belong to the principal author: the citation provenance of one quotation and two DOI conflicts | all three rows resolved 2026-12-06 | 2026-12-06 | [20261206_DEC-001_open_decisions.md](20261206_DEC-001_open_decisions.md) |
 | `MRG-001` | Conversion of the delivered `article` manuscript to the family's `amsart` and biblatex shape | applied | 2026-12-06 | [20261206_MRG-001_class_and_bibliography_conversion.md](20261206_MRG-001_class_and_bibliography_conversion.md) |
 | `PEND-001` | Wave status of this repository: closed, open, blocked | live list | 2026-12-06 | [20261206_PEND-001_wave_status.md](20261206_PEND-001_wave_status.md) |
+| `HAND-001` | Handoff: the real changes in the repository and the decisions still open for the principal author | current | 2026-12-06 | [20261206_HAND-001_handoff.md](20261206_HAND-001_handoff.md) |
