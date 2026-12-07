@@ -79,8 +79,8 @@ Every generated file has exactly one editable origin: edit the origin, run
 `pnpm run build`, and a hand edit of a derived file is overwritten by the
 next build. This table states where each chain **starts** and what it
 **writes**; the detail behind rows 1–4 lives in
-[`citations.md`](citations.md) §1–§2, behind row 7 in the family
-[`figures.md`](https://github.com/omega-pcf/05-kkgt/blob/main/docs/figures.md),
+[`citations.md`](citations.md) §1–§2, behind row 7 in this repository's
+[`figures.md`](figures.md),
 behind row 8 in [`usage.md`](usage.md) §Counts, behind row 9 in
 [`usage.md`](usage.md) §Shared files, and
 the release side of rows 5–6 in [`usage.md`](usage.md) §Versioning — it

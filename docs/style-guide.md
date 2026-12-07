@@ -51,7 +51,7 @@ deduce from the rest.
 |---|---|
 | Witnesses (`\witness`, `\testref`): grammar, writing rules, alphabet, quantified inline criterion / own line, and the census of the cited tests | [`docs/witness-contract.md`](witness-contract.md) §6 (grammar §6.5, alphabet §6.9, criterion §6.10) |
 | Rationale for the witnesses: why they exist and what they do not assert | [`docs/witness-contract.md`](witness-contract.md) |
-| Deterministic, byte-stable figure pipeline (`pnpm run generate:figures`) | [`docs/figures.md`](https://github.com/omega-pcf/05-kkgt/blob/main/docs/figures.md) |
+| Deterministic, byte-stable figure pipeline (`pnpm run generate:figures`) | [`docs/figures.md`](figures.md) |
 | Citation pipeline (`citation.csl.json` → `src/bibliography.bib`, `CITATION.cff`, `.zenodo.json`) | [`docs/citations.md`](citations.md) §1–§7 |
 | Build, release, and commit convention commands | [`docs/usage.md`](usage.md) |
 | Requirements and installation | [`docs/installation.md`](installation.md) |

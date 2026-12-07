@@ -25,9 +25,8 @@ the last source change together (`scripts/tests/build-date.test.ts`).
 
 ## Counts
 
-The numbers the documentation states about the repository — the pytest suite
-total and its not-slow total, the census size, the `\testref{...}` anchors,
-the Lean source statistics and the figure inventory — are **measured, never
+The numbers the documentation states about the repository — the census size,
+the `\testref{...}` anchors and the figure inventory — are **measured, never
 typed** (follow-up of `docs/reports/20261120_CVR-001_build_standardization_coverage_review.md` §5):
 
 ```bash
@@ -53,13 +52,11 @@ track for six numbers): it refuses to redefine, so a name collision fails the
 compile.
 
 `pnpm run build` calls `syncCounts()` next to `syncSelfCitations()`, before
-the render, so the PDF can never print a stale count. That makes the suite
-counters a per-build cost — three `pytest --collect-only` runs, collection
-only, seconds, never a test run — which is recorded in `docs/counts.md`.
-`docs/counts.md` is regenerated in full and lists every counter with the
+the render, so the PDF can never print a stale count. `docs/counts.md` is
+regenerated in full and lists every counter with the
 command that measures it and the regions that quote it.
 
-Dated reports (`docs/reports/`) and specs (`docs/specs/`) are snapshots of a
+Dated reports (`docs/reports/`) are snapshots of a
 moment: they are corrected by hand with the reason recorded, never rewritten by
 the task. Running times quoted in the documentation are machine-dependent
 estimates and stay outside the mechanism.
@@ -85,7 +82,7 @@ file is a **family** file: changing it in one repository only fails the gate.
 A deliberate change is ported to every repository, `pnpm run manifest`
 refreshes the manifest in each one, and the refreshed manifest is committed
 together with the change; a file that legitimately stops being shared moves to
-the manifest's `excluded` table with its reason, again in all five
+the manifest's `excluded` table with its reason, again in all seven
 repositories, so the manifest itself stays byte-identical family-wide.
 
 The `excluded` table is part of the contract, not a footnote: `package.json`

@@ -97,8 +97,8 @@ moves bytes. What moved, per file:
   byte-identical to the pipeline's modulo the Identity-H NULs — the
   pipeline changes nothing about the drawing; the delta is the producer's
   text metrics, exactly the environment difference the family records as
-  expected (`figure-pipeline.md` §"Why the regenerated PDFs are not
-  byte-identical").
+  expected; this document's byte-diff ledger records which files differ
+  and why.
 
 The goal here is stable output, not byte-identity with the round: two
 consecutive runs byte-equal, an isolated run byte-equal, a hostile epoch
