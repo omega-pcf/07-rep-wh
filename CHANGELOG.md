@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.2.0...v0.3.0) (2026-12-07)
+
+### Features
+
+* **frontmatter:** print the Zenodo concept DOI on page 1 ([1506eda](https://github.com/omega-pcf/07-rep-wh/commit/1506eda90914f993a3ac89fcc67ec57f2bd37129))
+
+### Bug Fixes
+
+* **counts:** drop the suite sentence from the counts generator ([df61f44](https://github.com/omega-pcf/07-rep-wh/commit/df61f447e8fd5388c259d625be90d0025227739b))
+* **identity:** put the authors in the order the manuscript declares ([bdfa216](https://github.com/omega-pcf/07-rep-wh/commit/bdfa216c6aa7feba54f80c63f90ccf9a8e8fde98))
+* **identity:** record the concept DOI of the deposit ([d270f6d](https://github.com/omega-pcf/07-rep-wh/commit/d270f6ded03a4f64229ed9c8502b101f9708313e))
+
 ## 0.2.0 (2026-12-07)
 
 ### Features
