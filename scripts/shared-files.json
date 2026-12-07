@@ -41,7 +41,8 @@
     "scripts/types/global.d.ts": "4db2b226aabceeaeb8044153383732af681c086fca3199b2246b9babde324c39",
     "scripts/utils/builddate.ts": "b59d03ac5d19dd303401e610a736ad3486555d273e8b1a6de700a8f7f78a834d",
     "scripts/utils/git.ts": "a86d168e81e727331951c172a86a5780214783080480f4e8cd2a28f14131141d",
-    "tsconfig.json": "21b2a786ade3958722eabb034f22d28fff35f249dc9e5cd47e16ba3b63ad5c5c"
+    "tsconfig.json": "21b2a786ade3958722eabb034f22d28fff35f249dc9e5cd47e16ba3b63ad5c5c",
+    "scripts/tasks/witness-inventory.ts": "540a4018adb860fa3efb815921fc464c869f3ae0ca665a38329543b406eda6fd"
   },
   "excluded": {
     "package.json": "per-repository identity root (name, version, description, scripts, metadata) — asserted by scripts/tasks/parity.ts instead",
