@@ -464,10 +464,12 @@ followed by the kernel check under a pinned toolchain T. What returns *pass*
 is π : φ, i.e. φ is derivable in the rules of T: a finite derivation
 certificate of a formal sentence, relative to the axioms the module declares
 and indexed by T. What no execution decides is the relation between φ and S.
-That relation is an interpretation declared by the paper — the formal
-statement is printed beside the mark, and the identification S_f ↦ S is a
-reading of both texts. `P` therefore denotes a certificate of φ together with
-a declared reading; the second conjunct is not machine-checked.
+The paper claims that relation exact — the formal statement is the statement
+of the paper formalised, not an analogue of it — and the identification
+S_f ↦ S stands as the manuscript's claim, printed beside the mark. `P`
+therefore denotes a certificate of φ carried under that claim; the certificate
+is the kernel's, the claim is the paper's, and the inspection that joins them
+— a reading of both texts — is not machine-checked.
 
 **How the pair comes to be.** A statement of the manuscript is first written
 in prose, as the hypothesis the argument is to test; its formal statement is
@@ -475,10 +477,11 @@ a second encoding of the same sentence. Writing it and running the derivation
 tests the hypotheses the prose made without stating them: an obligation the
 elaboration cannot close names an assumption the prose left implicit, and the
 two encodings are revised together until they agree clause by clause. The
-correspondence between them is then a reading of both — not a machine-checked
-fact — and for a statement whose content is finite the reading is short
-enough to be checked by hand against the sentence printed beside the
-artefact, which is why the fidelity of the encoding is highest there.
+correspondence between them is then claimed exact by the paper — this
+statement, formalised — while what remains un-machined is the inspection of
+that identity, short enough for a statement of finite content to be checked
+by hand against the sentence printed beside the artefact, which is why the
+fidelity of the encoding is highest there.
 Neither encoding is authoritative by default: the object of the paper is the
 mathematical statement, the artefact is evidence about it, and a
 disagreement between them may be a defect of either. The diagnostic value of
@@ -489,8 +492,9 @@ or to the derivation itself.
 - **`P`** — a declaration of the named Lean module, elaborated and checked by
   that module's kernel under the pinned toolchain: a finite derivation
   certificate of a formal sentence S_f. The correspondence S_f ↦ S between
-  that sentence and the statement of the paper is an interpretation declared
-  by the paper, and is not asserted by the mark.
+  that sentence and the statement of the paper is claimed exact by the paper;
+  the mark asserts the certificate, and the claim belongs to the sentence
+  printed beside it.
 - **`N`** — an executable numerical test with a stated tolerance and
   condition, run under a declared environment. What the test returns is a
   verdict on the value it computes; it is not a derivation of the statement
@@ -505,9 +509,9 @@ or to the derivation itself.
   states the position — a witness of a claim the paper already makes.
 
 The word *proved* is predicated of the sentence; a mark is predicated of the
-pair. Naming a class *proved* would move the certificate across the reading
-that the paper declares and the machine does not check, and would leave `P`
-and `P*` indistinguishable.
+pair. Naming a class *proved* would move the certificate across the
+inspection that the paper declares and the machine does not check, and would
+leave `P` and `P*` indistinguishable.
 
 ### 6.3 Placement is prose, never semantics
 
@@ -1053,6 +1057,31 @@ only as a fallback.** Concretely:
 the measurable targets: 13/15/16 px sizes, right edge on the margin,
 `\medskip` both sides, indent 11.95 after the block, 0 overfull, letter
 colour on ids.
+
+**S10. The own-line multi-id form — `\witnessblock[ids]{X}{note}`.** A block
+whose ids carry a scope note is still *one* object: the mark and the note sit
+inside a single `\parbox{\dimexpr\linewidth-1em\relax}` set `\raggedleft`,
+with the ids in `\ttfamily` and the note glossed inside the same box (`\par
+\smallskip`, `\normalfont\small`); the block opens with `\par\medskip
+\noindent\hfill` and closes with `\par\medskip`, as S2–S4 prescribe for
+`\witness`. There is **no indented body paragraph after the box**: the note
+states what the ids cover ("(i), (ii) from Mathlib", "on the counting law of
+the corpus"), so it belongs to the mark, never to the prose that follows. An
+empty `#3` renders the plain own-line block exactly.
+
+**Why it exists.** The migration first wrote these sites as a bare
+`{\raggedright …}` paragraph and set the note as the next own-line text. That
+split one mark into two own-lines with different left edges — the box flush
+right, the gloss at the `\parindent` — and the note read as the opening of a
+new paragraph. Folding the note into the box is what makes the pair one object
+again.
+
+**Signature and census.** `\witnessblock[ids]{X}{note}`, with the same tag
+argument as `\witness` (§6.5): the ids are optional and read as an arbitrary
+string, `X` is the class, `note` is the gloss. The witness census
+(`scripts/tasks/witness-inventory.ts`, §0) counts `\witnessblock` as a mark —
+the same tally as `\witness`, because it is the same mark with the note folded
+in — and gives it its own row in the decoration table.
 
 #### Sources
 
