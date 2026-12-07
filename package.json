@@ -5,7 +5,34 @@
   "metadata": {
     "citationKey": "Gonzalez2026WormholeRep",
     "abstract": "This article presents a research program of ten works that treats the problem of vacuum selection, in its various forms within the AdS/CFT correspondence---among them, the lack of an individual boundary theory in low dimensions---as a problem of representation rather than of selection. The program grew out of an investigation into the relationship between cosmology, cosmogony, and art. That investigation brought to light resources that quantum gravity shares with art and design: the toy model as a prototype, holographic encoding as a representation of the third dimension on the plane, and the use of geometries such as the hyperbolic and the conformal to transform a representation without losing its information. However, an analysis of the literature, published separately, shows that quantum gravity seldom discusses its tools of representation, or their possibilities and limitations. We call that absence a metaphysical, epistemological, and representational bias. The program responds with a critical realist methodology combined with tools from design thinking and the digital humanities, as well as the Lean proof assistant, in order to formulate a method and a methodology with which a series of prototypes was developed to attack the problem articulated above. If the toy model is to the theoretical physicist what the laboratory is to the empirical physicist, would it not be worth modeling the processes by which prototypes are built inside that laboratory?",
-    "keywordsPrinted": "AdS/CFT; vacuum selection; wormhole; representation; prototypes; toy models; exploration and exploitation; critical realism; scientific illustration; $\\Fun$"
+    "keywordsPrinted": "AdS/CFT; vacuum selection; wormhole; representation; prototypes; toy models; exploration and exploitation; critical realism; scientific illustration; $\\Fun$",
+    "language": "eng",
+    "resourceType": "preprint",
+    "accessRight": "open",
+    "authors": [
+      {
+        "family-names": "González García",
+        "given-names": "Jorge Armando",
+        "orcid": "https://orcid.org/0009-0000-2845-5486",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "González García",
+        "given-names": "Víctor Manuel",
+        "orcid": "https://orcid.org/0009-0009-0935-2954",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "Dressler Pérez",
+        "given-names": "Itzel Marion",
+        "affiliation": "Independent Researcher"
+      },
+      {
+        "family-names": "García Ordóñez",
+        "given-names": "Luz María",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      }
+    ]
   },
   "type": "module",
   "scripts": {
@@ -15,7 +42,8 @@
     "generate:figures:list": "uv run python scripts/figures/main.py --list",
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
     "verify": "pnpm run type-check && pnpm run test:build",
-    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/release-config.test.ts",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts",
+    "metadata": "pnpm exec tsx scripts/metadata.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
     "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
     "counts": "pnpm exec tsx scripts/tasks/counts.ts",
