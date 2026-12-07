@@ -70,6 +70,16 @@ parity, the one gate that would catch a drift between `package.json` and
 
 ## Open
 
+- **Figure generation costs ≈ 9 minutes.** Measured 2026-12-07 in a scratch
+  copy with the repository's own venv: `background` **8:32** (488 s user,
+  97 % cpu — CPU-bound, one core), `levels_clock` **1.5 s**, so
+  `pnpm run generate:figures` ≈ 9 min and `build:full` / `release:dry-run`
+  ≈ 10 min. The output is byte-identical to the committed figures even from
+  a foreign directory (`3d868f75…`, `60e40164…`), so this is cost, not
+  breakage, and it sits in the author's `figura1_background_v207.py` body,
+  which the pipeline may not touch. Two ways out, both in the routing layer
+  only: a freshness check that skips regeneration when the committed shas
+  already match the sources, or documenting the cost in `docs/figures.md`.
 - **`\subjclass[2020]{…}` is absent** from `main.tex` while `01`, `02`,
   `03`, `04` and `06` carry one (`05-kk-golden-throat` lacks it too), and
   neither `MRG-001` nor `SCF-001` records a decision to omit it. The
