@@ -22,6 +22,9 @@ snapshots.
 | Class and bibliography conversion (cites now come out of the CSL JSON) | `MRG-001`, `refactor(class)`, `refactor(bibliography)` |
 | The two DOI conflicts | `DEC-001` rows 2–3, `fix(citation): settle the two DOI conflicts with the register` |
 | Figure generators wired and deterministic | `feat(figures)`, `docs/figures.md` |
+| Artifact reproducibility: the PDF now renders from the clean tree and rebuilds byte-identical (`git status` empty after a second build, token `v0.1.0-dev@548d9d2`, no `-dirty`) | `chore(build): re-render from the clean tree`, independent format review |
+| Page 26 no longer breaks the bottom margin: `Float too large` = 0 (was 29.18 pt), caption inside the text block | `fix(float)` |
+| README's figure claim now matches the registry and `docs/figures.md` | `docs(readme)` |
 
 ## Blocked — waits on a quiet sibling
 
@@ -46,8 +49,33 @@ After each edit: `pnpm run csl:check`, `pnpm run validate`, then the
 artifacts follow in their own `chore(build)` commit once that repository's
 tree is quiet. Nothing is pushed in any of the three.
 
+**SPEC-006 phase 0 (the one-way metadata model) and the pre-wave pins.**
+The independent format review found that `07-rep-wh` is now the only one of
+the seven repositories without SPEC-006: no `metadata` block in
+`package.json` (so no `metadata.authors` beside the four in `CITATION.cff`),
+no `scripts/metadata.ts`, no `scripts/schemas/package-metadata.schema.json`,
+no `scripts/tests/identity-parity.test.ts` and no `PackageMetadata` in
+`scripts/types.ts` — it landed in `01`–`06` after this repository cloned
+`06@c1cc39a`. Six files the family manifest pins byte-identically are also
+still at their pre-wave bytes here (`docs/build-pipeline.md`,
+`scripts/build.ts`, `scripts/generate_types.ts`,
+`scripts/schemas/README.md`, `scripts/tasks/citation.ts`,
+`scripts/types.ts`, plus the two `shared-files.json` notes for
+`CITATION.cff` and `.zenodo.json`). Both belong to the in-flight wave and
+must be taken from it when it reaches this repository; `manifest:check` is
+green against the pre-wave pins only because the manifest itself is
+pre-wave. The concrete cost of waiting: `validate` runs without identity
+parity, the one gate that would catch a drift between `package.json` and
+`CITATION.cff`.
+
 ## Open
 
+- **`\subjclass[2020]{…}` is absent** from `main.tex` while `01`, `02`,
+  `03`, `04` and `06` carry one (`05-kk-golden-throat` lacks it too), and
+  neither `MRG-001` nor `SCF-001` records a decision to omit it. The
+  independent format review flagged it as needing either the principal
+  author's MSC 2020 codes or an explicitly recorded omission — a content
+  decision, not a formatting one.
 - **The regenerated `fig_background.pdf` differs from the delivered plate**
   (a few of the author's text-collision boxes resolve differently under the
   pinned environment's font metrics; the ledger is in `docs/figures.md`).
