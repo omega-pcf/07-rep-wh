@@ -47,7 +47,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 ### Build and metadata pipeline
 
 - **`scripts/`**: the TypeScript tasks of the family build — citation, compile, checksums, self-citations, counts, manifest. Their chains are tabulated in [`docs/architecture.md`](docs/architecture.md).
-- **`scripts/figures/`**: the figure entry point. No generator is registered: the three figures of the manuscript are illustrative assets, not data products, so the repository generates none of them.
+- **`scripts/figures/`**: the figure entry point. Two generators are registered, `background` and `levels_clock`, which reproduce `images/fig_background.pdf` and `images/fig_levels_clock.pdf` from the round's own drivers; the third plate, `anamorfosis_cabezas_vector.pdf`, ships without a script and stays a committed asset. See [`docs/figures.md`](docs/figures.md).
 - **`docs/`**: the family documentation — index at [`docs/README.md`](docs/README.md).
 
 ## Verification Execution
