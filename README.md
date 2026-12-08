@@ -55,7 +55,7 @@ González García, J. A., García Ordóñez, L. M., González García, V. M., & 
 ## Verification Execution
 
 ```bash
-pnpm run validate     # selfcitations:check + parity + counts:check + inventory:check + manifest:check + verify
+pnpm run validate     # = selfcitations:check + parity + counts:check + inventory:check + manifest:check + csl:check + verify
 pnpm run verify       # = type-check + test:build
 ```
 
@@ -66,6 +66,7 @@ pnpm install           # once
 pnpm run type-check    # tsc --noEmit
 pnpm run build         # citation sync + Docker latexmk + checksums
 pnpm run build:full    # generate:figures first, then build
+pnpm metadata      # metadata only: re-render CITATION.cff + .zenodo.json, no LaTeX
 ```
 
 > [!IMPORTANT]
