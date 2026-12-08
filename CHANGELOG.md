@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.2](https://github.com/omega-pcf/07-rep-wh/compare/v0.3.1...v0.3.2) (2026-12-08)
+
+### Bug Fixes
+
+* **title:** break the subtitle at phrase boundaries ([0241a76](https://github.com/omega-pcf/07-rep-wh/commit/0241a76ab3bb41d90f9adbbd0ded1f28adcabc0e))
+
 ## [0.3.1](https://github.com/omega-pcf/07-rep-wh/compare/v0.3.0...v0.3.1) (2026-12-07)
 
 ### Bug Fixes
