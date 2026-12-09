@@ -10,6 +10,7 @@
     "language": "eng",
     "resourceType": "preprint",
     "accessRight": "open",
+    "contactEmail": "victor@ttamayo.com",
     "authors": [
       {
         "family-names": "González García",
@@ -45,6 +46,7 @@
     "verify": "pnpm run type-check && pnpm run test:build",
     "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts",
     "metadata": "pnpm exec tsx scripts/metadata.ts",
+    "deposit": "pnpm exec tsx scripts/deposit/index.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
     "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
     "counts": "pnpm exec tsx scripts/tasks/counts.ts",
