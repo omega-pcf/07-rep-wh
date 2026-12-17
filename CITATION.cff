@@ -3099,4 +3099,74 @@ references:
     start: "89"
     end: "105"
     type: generic
+  - authors:
+      - family-names: González
+        given-names: J.
+      - family-names: García
+        given-names: L.
+      - family-names: González
+        given-names: V.
+      - family-names: Dressler
+        given-names: I.
+    title: The Lifetime of a Superposition as the Clock of a Level
+    notes: In preparation.
+    type: historical-work
+  - authors:
+      - family-names: González
+        given-names: J.
+      - family-names: García
+        given-names: L.
+      - family-names: González
+        given-names: V.
+      - family-names: Dressler
+        given-names: I.
+    title: "The Holographic Celestial Palace: Between Palatial Twistor Theory,
+      Celestial Holography and the 𝔽₁ Programme"
+    notes: In preparation.
+    type: historical-work
+  - authors:
+      - family-names: Penrose
+        given-names: Roger
+    doi: 10.1007/BF02105068
+    identifiers:
+      - type: doi
+        value: 10.1007/BF02105068
+    title: On Gravity's role in Quantum State Reduction
+    date-published: 1996-01-01
+    year: 1996
+    journal: General Relativity and Gravitation
+    start: "581"
+    end: "600"
+    type: article
+    volume: "28"
+  - authors:
+      - family-names: Penrose
+        given-names: Roger
+    doi: 10.1098/rsta.2014.0237
+    identifiers:
+      - type: doi
+        value: 10.1098/rsta.2014.0237
+    title: Palatial twistor theory and the twistor googly problem
+    date-published: 2015-01-01
+    year: 2015
+    journal: Philosophical Transactions of the Royal Society A
+    start: "20140237"
+    type: article
+    volume: "373"
+  - authors:
+      - family-names: Taylor
+        given-names: Tomasz R.
+      - family-names: Zhu
+        given-names: Bin
+    doi: 10.1103/PhysRevLett.132.221602
+    identifiers:
+      - type: doi
+        value: 10.1103/PhysRevLett.132.221602
+    title: w₁₊∞ algebra with a cosmological constant and the celestial sphere
+    date-published: 2024-01-01
+    year: 2024
+    journal: Physical Review Letters
+    start: "221602"
+    type: article
+    volume: "132"
 doi: 10.5281/zenodo.24948556

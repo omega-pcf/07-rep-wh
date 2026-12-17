@@ -122,6 +122,8 @@
     "González García, Jorge Armando; González García, Víctor Manuel; García Ordóñez, Luz María; Dressler Pérez, Itzel Marion (2026). The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁ for the de Sitter observer problem. Zenodo. https://doi.org/10.5281/zenodo.21343602",
     "González, J. (2026). Res et Verba. El grado cero de la representación figurativa y la clasificación bajo equivalencia.",
     "González, J.; García, L.; González, V.; Dressler, I. (). Ledger.",
+    "González, J.; García, L.; González, V.; Dressler, I. (). The Holographic Celestial Palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme.",
+    "González, J.; García, L.; González, V.; Dressler, I. (). The Lifetime of a Superposition as the Clock of a Level.",
     "González, J.; García, L.; González, V.; Dressler, I. (2026). Genealogy and Graph Ontology.",
     "González, J.; García, L.; González, V.; Dressler, I. (2026). Graph Ontology: Technical Specification.",
     "González, J.; García, L.; González, V.; Dressler, I. (2026). Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the character χ₅, and the zeta function. Zenodo. https://doi.org/10.5281/zenodo.24815812",
@@ -187,6 +189,8 @@
     "O'Connor, J. J.; Robertson, E. F. (2000). Jean Robert Argand. MacTutor History of Mathematics Archive. https://mathshistory.st-andrews.ac.uk/Biographies/Argand/",
     "Pastawski, F.; Yoshida, B.; Harlow, D.; Preskill, J. (2015). Holographic quantum error-correcting codes: toy models for the bulk/boundary correspondence. Journal of High Energy Physics. 2015(06), 149. https://doi.org/10.1007/JHEP06(2015)149",
     "Penrose, R. (2020). Black holes, cosmology and space-time singularities. The Nobel Foundation., 58–94. https://www.nobelprize.org/uploads/2024/02/penrose-lecture.pdf",
+    "Penrose, Roger (1996). On Gravity's role in Quantum State Reduction. General Relativity and Gravitation. 28, 581–600. https://doi.org/10.1007/BF02105068",
+    "Penrose, Roger (2015). Palatial twistor theory and the twistor googly problem. Philosophical Transactions of the Royal Society A. 373, 20140237. https://doi.org/10.1098/rsta.2014.0237",
     "Penrose, Roger (2020). Roger Penrose: Physics of Consciousness and the Infinite Universe. Lex Fridman Podcast. https://lexfridman.com/roger-penrose/",
     "Poland, D.; Rychkov, S.; Vichi, A. (2019). The conformal bootstrap: theory, numerical techniques, and applications. Reviews of Modern Physics. 91(1), 015002. https://doi.org/10.1103/RevModPhys.91.015002",
     "Polyakov, A. M. (1981). Quantum geometry of bosonic strings. Physics Letters B. 103(3), 207–210. https://doi.org/10.1016/0370-2693(81)90743-7",
@@ -208,6 +212,7 @@
     "Susskind, L. (2003). The anthropic landscape of string theory. arXiv. https://doi.org/10.48550/arXiv.hep-th/0302219",
     "Swingle, B. (2012). Entanglement renormalization and holography. Physical Review D. 86(6), 065007. https://doi.org/10.1103/PhysRevD.86.065007",
     "Takeuti, G. (1981). Quantum set theory. Current Issues in Quantum Logic., 303–322. https://doi.org/10.1007/978-1-4613-3228-2_19",
+    "Taylor, Tomasz R.; Zhu, Bin (2024). w₁₊∞ algebra with a cosmological constant and the celestial sphere. Physical Review Letters. 132, 221602. https://doi.org/10.1103/PhysRevLett.132.221602",
     "Thompson Klein, J. (2017). Creativity, design, and transdisciplinarity. Creativity, Design Thinking and Interdisciplinarity., 53–68. https://doi.org/10.1007/978-981-10-7524-7_4",
     "Tufte, E. R. (1983). The Visual Display of Quantitative Information. Graphics Press.",
     "Tukey, J. W. (1977). Exploratory Data Analysis. Addison-Wesley.",
@@ -783,6 +788,21 @@
       "identifier": "10.1007/978-3-642-21643-5_6",
       "relation": "cites",
       "resource_type": "publication"
+    },
+    {
+      "identifier": "10.1007/BF02105068",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1098/rsta.2014.0237",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.132.221602",
+      "relation": "cites",
+      "resource_type": "publication-article"
     }
   ]
 }
