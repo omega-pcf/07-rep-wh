@@ -4934,5 +4934,128 @@
     "publisher-place": "Berlin, Heidelberg",
     "page": "89-105",
     "DOI": "10.1007/978-3-642-21643-5_6"
+  },
+  {
+    "id": "artLT",
+    "type": "manuscript",
+    "title": "The Lifetime of a Superposition as the Clock of a Level",
+    "author": [
+      {
+        "given": "J.",
+        "family": "González"
+      },
+      {
+        "given": "L.",
+        "family": "García"
+      },
+      {
+        "given": "V.",
+        "family": "González"
+      },
+      {
+        "given": "I.",
+        "family": "Dressler"
+      }
+    ],
+    "note": "In preparation.",
+    "citation-key": "artLT"
+  },
+  {
+    "id": "artHCP",
+    "type": "manuscript",
+    "title": "The Holographic Celestial Palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme",
+    "author": [
+      {
+        "given": "J.",
+        "family": "González"
+      },
+      {
+        "given": "L.",
+        "family": "García"
+      },
+      {
+        "given": "V.",
+        "family": "González"
+      },
+      {
+        "given": "I.",
+        "family": "Dressler"
+      }
+    ],
+    "note": "In preparation.",
+    "citation-key": "artHCP"
+  },
+  {
+    "id": "penrose1996",
+    "type": "article-journal",
+    "title": "On Gravity's role in Quantum State Reduction",
+    "author": [
+      {
+        "given": "Roger",
+        "family": "Penrose"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "General Relativity and Gravitation",
+    "volume": "28",
+    "page": "581-600",
+    "DOI": "10.1007/BF02105068",
+    "citation-key": "penrose1996"
+  },
+  {
+    "id": "penrose2015",
+    "type": "article-journal",
+    "title": "Palatial twistor theory and the twistor googly problem",
+    "author": [
+      {
+        "given": "Roger",
+        "family": "Penrose"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Philosophical Transactions of the Royal Society A",
+    "volume": "373",
+    "page": "20140237",
+    "DOI": "10.1098/rsta.2014.0237",
+    "citation-key": "penrose2015"
+  },
+  {
+    "id": "taylorzhu2024",
+    "type": "article-journal",
+    "title": "w₁₊∞ algebra with a cosmological constant and the celestial sphere",
+    "author": [
+      {
+        "given": "Tomasz R.",
+        "family": "Taylor"
+      },
+      {
+        "given": "Bin",
+        "family": "Zhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Physical Review Letters",
+    "volume": "132",
+    "page": "221602",
+    "DOI": "10.1103/PhysRevLett.132.221602",
+    "citation-key": "taylorzhu2024"
   }
 ]
