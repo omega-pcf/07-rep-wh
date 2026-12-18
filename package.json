@@ -47,7 +47,7 @@
     "generate:figures:list": "uv run python scripts/figures/main.py --list",
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
     "verify": "pnpm run type-check && pnpm run test:build",
-    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
     "metadata": "pnpm exec tsx scripts/metadata.ts",
     "deposit": "pnpm exec tsx scripts/deposit/index.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
