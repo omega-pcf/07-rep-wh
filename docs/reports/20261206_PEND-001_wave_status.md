@@ -5,11 +5,17 @@
 | **id** | `PEND-001` |
 | **title** | Wave status of this repository: closed, open, blocked |
 | **status** | live list |
-| **date** | 2026-12-06 |
-| **version** | 1.0 |
+| **date** | 2026-12-17 |
+| **version** | 1.1 |
 
 Living list — updated in place as waves close; dated reports elsewhere are
 snapshots.
+
+State of 2026-12-17, reconstructed from the tree: clean, `validate` 0
+(45/45 — `identity-parity` and `bibliography-fidelity` included), tag
+`v0.4.0` (2026-12-09) does **not** contain the principal author's round —
+`f0b5e93` and its twelve follow-ups sit after it — and three commits are
+unpushed (`897fbef`, `ab46e7a`, `60857bd`).
 
 ## Closed
 
@@ -25,48 +31,41 @@ snapshots.
 | Artifact reproducibility: the PDF now renders from the clean tree and rebuilds byte-identical (`git status` empty after a second build, token `v0.1.0-dev@548d9d2`, no `-dirty`) | `chore(build): re-render from the clean tree`, independent format review |
 | Page 26 no longer breaks the bottom margin: `Float too large` = 0 (was 29.18 pt), caption inside the text block | `fix(float)` |
 | README's figure claim now matches the registry and `docs/figures.md` | `docs(readme)` |
+| **Sibling propagation of the DOI settlement** (both `06-law-instrument` records; the Bhaskar note in `05-kkgt`) — *was Blocked* | `4069a63` (06), `e73126b` (05) |
+| **SPEC-006 phase 0 and the pre-wave pins**: `metadata` block in `package.json`, `scripts/metadata.ts`, its schema, `identity-parity` back in `validate` — *was Blocked* | `9599e98` |
+| **The principal author's second provenance** (`Downloads/261217-rep-wp`, tex sha `e87b5dba…`) ported into the manuscript: twelve works in abstract and text, works 10 and 11 as new paragraphs with *Ledger* at 12, the two figure/text reorders (anamorphosis, Holly), the rewritten Limitations — five records added, 180 → 185 | `f0b5e93` |
+| Abstract of `CITATION.cff` / `.zenodo.json` synced to the manuscript's twelve works | `660793c` |
+| DEC-002 propagated from `08` | `d4f24e4` |
+| **The `∞` of the PRL title is no longer dropped by the `.bib` emitter**: free-text payload carried verbatim, the F4/F5 emitter, protective brace groups on literal-list fields; the render reads `w₁₊∞ algebra …` and a regression test (`bibliography-fidelity`) now pins it | `2231c67`, `7857bdb`, `cdeb246` / `96433ec`, `21a4e37` / `bc93d43` |
+| Page-1 `Received:` printed only while `metadata.receivedDate` is non-blank | `897fbef`, `ab46e7a`, `60857bd` |
 
-## Blocked — waits on a quiet sibling
+## Blocked — none as of 2026-12-17
 
-**Sibling propagation of the DOI settlement.** The authority pass also
-settled what the sibling records should carry, and the fix's scope includes
-them; execution waits because both sibling trees are dirty with an
-in-flight family pipeline wave (14 modified paths in `06-law-instrument`,
-19 in `05-kk-golden-throat`, both touching `scripts/build.ts`,
-`scripts/generate_types.ts`, `scripts/shared-files.json`,
-`scripts/types.ts`, `scripts/tasks/citation.ts` and a new
-`scripts/metadata.ts`), so an edit there would mix with another session's
-uncommitted work. Ready to apply, one record edit per repository, when
-those trees are quiet:
+**Sibling propagation of the DOI settlement — closed.** Both trees were
+quiet when the wave ran: `06-law-instrument` `4069a63` settled both of its
+records and `05-kkgt` `e73126b` extended the Bhaskar note; both commits
+are pushed. What was applied:
 
 | Repository | Record | Edit |
 |---|---|---|
 | `06-law-instrument` | `bhaskar2008` | add `"DOI": "10.4324/9780203090732"` and `"URL": "https://doi.org/10.4324/9780203090732"` with the explanatory note this repository's record now carries (register `issued 2013-01-28` = e-book publication date of the same 2008 first edition; T&F landing page “First Published 2008, eBook Published 27 January 2013”; no print-edition DOI, ISBN 9780415454940 absent from Crossref) |
 | `06-law-instrument` | `boethius1867` | keep no DOI; append the no-DOI evidence note (Cornell/Project Euclid facsimile `10.3792/chmm/1424377201`, deposit created 2020-11-01, parent volume `10.3792/chmm/1424377199`; DataCite witnesses `10.11588/diglit.28456`, `10.11588/diglit.19722`, `10.7891/e-manuscripta-193194`, `10.7916/d8-zv47-tj16`) |
-| `05-kk-golden-throat` | `Bha75` | keep no DOI — its record names the 1975 Leeds Books edition, which no DOI denotes; extend the note so it points at the e-book DOI of the 2008 edition with the same reasoning |
+| `05-kkgt` | `Bha75` | keep no DOI — its record names the 1975 Leeds Books edition, which no DOI denotes; extend the note so it points at the e-book DOI of the 2008 edition with the same reasoning |
 
-After each edit: `pnpm run csl:check`, `pnpm run validate`, then the
-artifacts follow in their own `chore(build)` commit once that repository's
-tree is quiet. Nothing is pushed in any of the three.
+Both edits are committed in their own repositories and pushed: `06`'s
+`4069a63` (both of its records) and `05-kkgt`'s `e73126b` (the Bhaskar
+note).
 
-**SPEC-006 phase 0 (the one-way metadata model) and the pre-wave pins.**
-The independent format review found that `07-rep-wh` is now the only one of
-the seven repositories without SPEC-006: no `metadata` block in
-`package.json` (so no `metadata.authors` beside the four in `CITATION.cff`),
-no `scripts/metadata.ts`, no `scripts/schemas/package-metadata.schema.json`,
-no `scripts/tests/identity-parity.test.ts` and no `PackageMetadata` in
-`scripts/types.ts` — it landed in `01`–`06` after this repository cloned
-`06@c1cc39a`. Six files the family manifest pins byte-identically are also
-still at their pre-wave bytes here (`docs/build-pipeline.md`,
-`scripts/build.ts`, `scripts/generate_types.ts`,
+**SPEC-006 phase 0 (the one-way metadata model) and the pre-wave pins —
+closed.** `9599e98` (pushed) brought in the `metadata` block of
+`package.json`, `scripts/metadata.ts`, its schema,
+`scripts/tests/identity-parity.test.ts` and `PackageMetadata` in
+`scripts/types.ts`, and moved the family's pinned files
+(`docs/build-pipeline.md`, `scripts/build.ts`, `scripts/generate_types.ts`,
 `scripts/schemas/README.md`, `scripts/tasks/citation.ts`,
-`scripts/types.ts`, plus the two `shared-files.json` notes for
-`CITATION.cff` and `.zenodo.json`). Both belong to the in-flight wave and
-must be taken from it when it reaches this repository; `manifest:check` is
-green against the pre-wave pins only because the manifest itself is
-pre-wave. The concrete cost of waiting: `validate` runs without identity
-parity, the one gate that would catch a drift between `package.json` and
-`CITATION.cff`.
+`scripts/types.ts`, `scripts/shared-files.json`) off their pre-wave bytes.
+`validate` runs `identity-parity` again — 45/45 green as of 2026-12-17,
+with `bibliography-fidelity` in the same suite.
 
 ## Open
 
@@ -81,7 +80,7 @@ parity, the one gate that would catch a drift between `package.json` and
   only: a freshness check that skips regeneration when the committed shas
   already match the sources, or documenting the cost in `docs/figures.md`.
 - **`\subjclass[2020]{…}` is absent** from `main.tex` while `01`, `02`,
-  `03`, `04` and `06` carry one (`05-kk-golden-throat` lacks it too), and
+  `03`, `04` and `06` carry one (`05-kkgt` lacks it too), and
   neither `MRG-001` nor `SCF-001` records a decision to omit it. The
   independent format review flagged it as needing either the principal
   author's MSC 2020 codes or an explicitly recorded omission — a content
