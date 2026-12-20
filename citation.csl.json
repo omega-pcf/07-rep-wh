@@ -28,7 +28,7 @@
         ]
       ]
     },
-    "note": "In preparation.",
+    "note": "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "art2"
   },
   {
@@ -60,7 +60,7 @@
         ]
       ]
     },
-    "note": "In preparation; original in Spanish: Genealogía y ontología de grafo.",
+    "note": "In preparation; original in Spanish: Genealogía y ontología de grafo. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "art3"
   },
   {
@@ -92,7 +92,7 @@
         ]
       ]
     },
-    "note": "In preparation; original in Spanish: Ontología de grafo: especificación técnica.",
+    "note": "In preparation; original in Spanish: Ontología de grafo: especificación técnica. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "art3b"
   },
   {
@@ -114,7 +114,7 @@
     },
     "genre": "Undergraduate (licenciatura) thesis in Visual Arts",
     "publisher": "ENPEG “La Esmeralda”",
-    "note": "English gloss as cited: The zero degree of figurative representation and classification up to equivalence.",
+    "note": "English gloss as cited: The zero degree of figurative representation and classification up to equivalence. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "art4"
   },
   {
@@ -148,7 +148,7 @@
     },
     "container-title": "Zenodo",
     "publisher": "Preprint, Zenodo",
-    "note": "Preprint",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.5281/zenodo.21681394",
     "citation-key": "art5"
   },
@@ -183,7 +183,7 @@
     },
     "container-title": "Zenodo",
     "publisher": "Preprint, Zenodo",
-    "note": "Preprint",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.5281/zenodo.17619486",
     "citation-key": "art6"
   },
@@ -218,7 +218,7 @@
     },
     "container-title": "Zenodo",
     "publisher": "Preprint, Zenodo",
-    "note": "Preprint",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.5281/zenodo.24815812",
     "citation-key": "art7"
   },
@@ -255,7 +255,7 @@
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.21343602",
     "URL": "https://doi.org/10.5281/zenodo.21343602",
-    "note": "Preprint"
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "art9",
@@ -288,7 +288,7 @@
     },
     "container-title": "Zenodo",
     "publisher": "Preprint, Zenodo",
-    "note": "Preprint",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.5281/zenodo.24772101",
     "citation-key": "art9"
   },
@@ -314,7 +314,7 @@
         "family": "Dressler"
       }
     ],
-    "note": "In preparation.",
+    "note": "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "art10"
   },
   {
@@ -347,7 +347,8 @@
     "issue": "04",
     "page": "163",
     "DOI": "10.1007/JHEP04(2015)163",
-    "citation-key": "adh2015"
+    "citation-key": "adh2015",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "happy2015",
@@ -382,7 +383,8 @@
     "volume": "2015",
     "issue": "06",
     "page": "149",
-    "DOI": "10.1007/JHEP06(2015)149"
+    "DOI": "10.1007/JHEP06(2015)149",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "ryu2006",
@@ -409,7 +411,8 @@
     "volume": "96",
     "page": "181602",
     "DOI": "10.1103/PhysRevLett.96.181602",
-    "URL": "https://doi.org/10.1103/PhysRevLett.96.181602"
+    "URL": "https://doi.org/10.1103/PhysRevLett.96.181602",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "swingle2012",
@@ -432,7 +435,8 @@
     "volume": "86",
     "issue": "6",
     "page": "065007",
-    "DOI": "10.1103/PhysRevD.86.065007"
+    "DOI": "10.1103/PhysRevD.86.065007",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "agile2001",
@@ -452,7 +456,7 @@
       ]
     },
     "URL": "https://agilemanifesto.org",
-    "note": "Signed by Kent Beck and 16 others.",
+    "note": "Signed by Kent Beck and 16 others. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "agile2001"
   },
   {
@@ -477,7 +481,8 @@
     "issue": "4",
     "page": "543-563",
     "DOI": "10.1177/1350508407078052",
-    "citation-key": "alamoudi2007"
+    "citation-key": "alamoudi2007",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "brown2008",
@@ -500,7 +505,8 @@
     "volume": "86",
     "issue": "6",
     "page": "84-92",
-    "citation-key": "brown2008"
+    "citation-key": "brown2008",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "burdick2012",
@@ -539,7 +545,8 @@
     "publisher-place": "Cambridge, Mass.",
     "citation-key": "burdick2012",
     "DOI": "10.7551/mitpress/9248.001.0001",
-    "URL": "https://doi.org/10.7551/mitpress/9248.001.0001"
+    "URL": "https://doi.org/10.7551/mitpress/9248.001.0001",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "krautli2016",
@@ -564,7 +571,8 @@
     },
     "container-title": "DH Early Career Conference 2016",
     "publisher": "King's College London",
-    "URL": "https://researchonline.rca.ac.uk/1787/"
+    "URL": "https://researchonline.rca.ac.uk/1787/",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "rajan2018",
@@ -595,7 +603,8 @@
     "container-title": "INF-DH-2018",
     "publisher": "Gesellschaft für Informatik",
     "publisher-place": "Bonn",
-    "DOI": "10.18420/infdh2018-15"
+    "DOI": "10.18420/infdh2018-15",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "designcouncil2019",
@@ -616,7 +625,7 @@
     "publisher": "Design Council",
     "publisher-place": "London",
     "URL": "https://www.designcouncil.org.uk/our-resources/framework-for-innovation",
-    "note": "CC BY 4.0 licence."
+    "note": "CC BY 4.0 licence. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "archer1998",
@@ -654,7 +663,8 @@
     "publisher": "Routledge",
     "citation-key": "archer1998",
     "DOI": "10.4324/9781315008592",
-    "URL": "https://doi.org/10.4324/9781315008592"
+    "URL": "https://doi.org/10.4324/9781315008592",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "designcouncil2007",
@@ -673,7 +683,8 @@
       ]
     },
     "publisher": "Design Council",
-    "publisher-place": "London"
+    "publisher-place": "London",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "foucault1975",
@@ -692,7 +703,8 @@
         ]
       ]
     },
-    "publisher": "Gallimard"
+    "publisher": "Gallimard",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "foucault1966",
@@ -712,7 +724,7 @@
       ]
     },
     "publisher": "Gallimard",
-    "note": "English translation: The Order of Things: An Archaeology of the Human Sciences, Tavistock, London (1970)."
+    "note": "English translation: The Order of Things: An Archaeology of the Human Sciences, Tavistock, London (1970). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "foucault1969",
@@ -732,7 +744,7 @@
       ]
     },
     "publisher": "Gallimard",
-    "note": "English translation by A. M. Sheridan Smith: The Archaeology of Knowledge, Tavistock, London (1972); cited by the pages of the translation."
+    "note": "English translation by A. M. Sheridan Smith: The Archaeology of Knowledge, Tavistock, London (1972); cited by the pages of the translation. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "foucault1973",
@@ -753,7 +765,7 @@
     },
     "publisher": "Fata Morgana",
     "publisher-place": "Montpellier",
-    "note": "English translation by J. Harkness: This Is Not a Pipe, University of California Press, Berkeley (1983)."
+    "note": "English translation by J. Harkness: This Is Not a Pipe, University of California Press, Berkeley (1983). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gresle2006",
@@ -776,7 +788,8 @@
     "volume": "22",
     "issue": "3-4",
     "page": "211-228",
-    "DOI": "10.1080/02564710608530401"
+    "DOI": "10.1080/02564710608530401",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "hirst1993",
@@ -797,7 +810,8 @@
     },
     "container-title": "AA Files",
     "volume": "26",
-    "page": "52-60"
+    "page": "52-60",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "fontanagiusti2013",
@@ -818,7 +832,8 @@
     },
     "publisher": "Routledge",
     "publisher-place": "London and New York",
-    "DOI": "10.4324/9780203743867"
+    "DOI": "10.4324/9780203743867",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "scrum2020",
@@ -842,7 +857,7 @@
       ]
     },
     "URL": "https://scrumguides.org",
-    "note": "The Scrum Guide, November 2020 revision."
+    "note": "The Scrum Guide, November 2020 revision. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "baltrusaitis1955",
@@ -863,7 +878,8 @@
     },
     "publisher": "Olivier Perrin",
     "publisher-place": "Paris",
-    "citation-key": "baltrusaitis1955"
+    "citation-key": "baltrusaitis1955",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "bhaskar2008",
@@ -883,7 +899,7 @@
       ]
     },
     "publisher": "Routledge",
-    "note": "First published 1975; Routledge reissue 2008. The DOI resolves to the Routledge e-book of this same 2008 first edition (Taylor & Francis landing page: “Edition 1st Edition, First Published 2008, eBook Published 27 January 2013”); Crossref issued 2013-01-28 is that e-book's publication date, not a later edition. No DOI exists for the 2008 print edition (Crossref ISBN filter 9780415454940 → 0 results).",
+    "note": "First published 1975; Routledge reissue 2008. The DOI resolves to the Routledge e-book of this same 2008 first edition (Taylor & Francis landing page: “Edition 1st Edition, First Published 2008, eBook Published 27 January 2013”); Crossref issued 2013-01-28 is that e-book's publication date, not a later edition. No DOI exists for the 2008 print edition (Crossref ISBN filter 9780415454940 → 0 results). Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "bhaskar2008",
     "DOI": "10.4324/9780203090732",
     "URL": "https://doi.org/10.4324/9780203090732"
@@ -914,7 +930,8 @@
     "issue": "4",
     "page": "045007",
     "DOI": "10.1103/PhysRevD.85.045007",
-    "citation-key": "boussosusskind2012"
+    "citation-key": "boussosusskind2012",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "borger2009",
@@ -936,7 +953,7 @@
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.0906.3146",
     "URL": "https://arxiv.org/abs/0906.3146",
-    "note": "arXiv:0906.3146",
+    "note": "arXiv:0906.3146. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "borger2009"
   },
   {
@@ -963,7 +980,7 @@
     },
     "publisher": "Teubner",
     "publisher-place": "Leipzig",
-    "note": "Book I, chapter 1. No DOI exists for the 1867 Friedlein/Teubner original: the only Crossref record for the work, 10.3792/chmm/1424377201, is the Cornell University Library Historical Math Monographs digitized facsimile on Project Euclid (deposit created 2020-11-01), and DataCite holds only other witnesses (10.11588/diglit.28456, 10.11588/diglit.19722, 10.7891/e-manuscripta-193194, 10.7916/d8-zv47-tj16).",
+    "note": "Book I, chapter 1. No DOI exists for the 1867 Friedlein/Teubner original: the only Crossref record for the work, 10.3792/chmm/1424377201, is the Cornell University Library Historical Math Monographs digitized facsimile on Project Euclid (deposit created 2020-11-01), and DataCite holds only other witnesses (10.11588/diglit.28456, 10.11588/diglit.19722, 10.7891/e-manuscripta-193194, 10.7916/d8-zv47-tj16). Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "boecio"
   },
   {
@@ -987,7 +1004,8 @@
     "volume": "12",
     "issue": "1",
     "page": "19-25",
-    "DOI": "10.2307/1574078"
+    "DOI": "10.2307/1574078",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "boussopolchinski2000",
@@ -1015,7 +1033,8 @@
     "issue": "06",
     "page": "006",
     "DOI": "10.1088/1126-6708/2000/06/006",
-    "citation-key": "boussopolchinski2000"
+    "citation-key": "boussopolchinski2000",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "ashokdouglas2004",
@@ -1043,7 +1062,7 @@
     "issue": "01",
     "page": "060",
     "DOI": "10.1088/1126-6708/2004/01/060",
-    "note": "arXiv:hep-th/0307049.",
+    "note": "arXiv:hep-th/0307049. Registry check: Crossref, 2026-12-20; fields match.",
     "citation-key": "ashokdouglas2004"
   },
   {
@@ -1067,7 +1086,8 @@
     "volume": "85",
     "page": "1491-1540",
     "DOI": "10.1103/RevModPhys.85.1491",
-    "URL": "https://doi.org/10.1103/RevModPhys.85.1491"
+    "URL": "https://doi.org/10.1103/RevModPhys.85.1491",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "dorst2003",
@@ -1098,7 +1118,8 @@
     },
     "container-title": "Expertise in Design: Design Thinking Research Symposium 6",
     "publisher": "Creativity and Cognition Studios Press",
-    "publisher-place": "Sydney"
+    "publisher-place": "Sydney",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "dorstcross2001",
@@ -1125,7 +1146,8 @@
     "volume": "22",
     "issue": "5",
     "page": "425-437",
-    "DOI": "10.1016/S0142-694X(01)00009-6"
+    "DOI": "10.1016/S0142-694X(01)00009-6",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "lawsonB2005",
@@ -1146,7 +1168,8 @@
     },
     "edition": "4th",
     "publisher": "Architectural Press",
-    "publisher-place": "Oxford"
+    "publisher-place": "Oxford",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "collier1998",
@@ -1190,7 +1213,8 @@
     ],
     "publisher": "Routledge",
     "page": "258-281",
-    "chapter-number": "9"
+    "chapter-number": "9",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "harremadden1998",
@@ -1240,7 +1264,7 @@
     "page": "104-119",
     "publisher": "Routledge",
     "publisher-place": "London",
-    "note": "Chapter 4 of the Routledge reprint; taken from Causal Powers: A Theory of Natural Necessity, Blackwell, Oxford (1975), ch. 1."
+    "note": "Chapter 4 of the Routledge reprint; taken from Causal Powers: A Theory of Natural Necessity, Blackwell, Oxford (1975), ch. 1. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "veneziano1968",
@@ -1262,7 +1286,8 @@
     "container-title": "Il Nuovo Cimento A",
     "volume": "57",
     "page": "190-197",
-    "DOI": "10.1007/BF02824451"
+    "DOI": "10.1007/BF02824451",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "polandrychkovvichi2019",
@@ -1293,7 +1318,8 @@
     "volume": "91",
     "issue": "1",
     "page": "015002",
-    "DOI": "10.1103/RevModPhys.91.015002"
+    "DOI": "10.1103/RevModPhys.91.015002",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "alexander1964",
@@ -1314,7 +1340,8 @@
     },
     "publisher": "Harvard University Press",
     "publisher-place": "Cambridge, Mass.",
-    "citation-key": "alexander1964"
+    "citation-key": "alexander1964",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "douglas2003",
@@ -1337,7 +1364,8 @@
     "volume": "2003",
     "issue": "05",
     "page": "046",
-    "DOI": "10.1088/1126-6708/2003/05/046"
+    "DOI": "10.1088/1126-6708/2003/05/046",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "graham2004",
@@ -1357,7 +1385,8 @@
       ]
     },
     "publisher": "O’Reilly",
-    "publisher-place": "Sebastopol"
+    "publisher-place": "Sebastopol",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gubser2017",
@@ -1396,7 +1425,8 @@
     "volume": "352",
     "issue": "3",
     "page": "1019-1059",
-    "DOI": "10.1007/s00220-016-2813-6"
+    "DOI": "10.1007/s00220-016-2813-6",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "haraway1988",
@@ -1419,7 +1449,8 @@
     "volume": "14",
     "issue": "3",
     "page": "575-599",
-    "DOI": "10.2307/3178066"
+    "DOI": "10.2307/3178066",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "heydeman2016",
@@ -1452,7 +1483,7 @@
     },
     "container-title": "arXiv",
     "URL": "https://doi.org/10.48550/arXiv.1605.07639",
-    "note": "arXiv:1605.07639. Published version: Advances in Theoretical and Mathematical Physics 22 (2018) 93-176.",
+    "note": "arXiv:1605.07639. Published version: Advances in Theoretical and Mathematical Physics 22 (2018) 93-176. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.48550/arXiv.1605.07639"
   },
   {
@@ -1495,7 +1526,8 @@
     "page": "367-381",
     "publisher": "Elsevier",
     "publisher-place": "Amsterdam",
-    "DOI": "10.1016/B978-044481862-1.50082-0"
+    "DOI": "10.1016/B978-044481862-1.50082-0",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "lim2008",
@@ -1527,7 +1559,7 @@
     "issue": "2",
     "page": "1-27",
     "DOI": "10.1145/1375761.1375762",
-    "note": "Article 7 (Crossref gives the page range 1-27)."
+    "note": "Article 7 (Crossref gives the page range 1-27). Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "liu2021",
@@ -1565,7 +1597,8 @@
     "container-title": "Nature Communications",
     "volume": "12",
     "page": "5392",
-    "DOI": "10.1038/s41467-021-25477-8"
+    "DOI": "10.1038/s41467-021-25477-8",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "polyakov1981",
@@ -1588,7 +1621,8 @@
     "volume": "103",
     "issue": "3",
     "page": "207-210",
-    "DOI": "10.1016/0370-2693(81)90743-7"
+    "DOI": "10.1016/0370-2693(81)90743-7",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "dhokerphong1988",
@@ -1615,7 +1649,8 @@
     "volume": "60",
     "issue": "4",
     "page": "917-1065",
-    "DOI": "10.1103/RevModPhys.60.917"
+    "DOI": "10.1103/RevModPhys.60.917",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "maldacena1998",
@@ -1638,7 +1673,8 @@
     "volume": "2",
     "issue": "2",
     "page": "231-252",
-    "DOI": "10.4310/atmp.1998.v2.n2.a1"
+    "DOI": "10.4310/atmp.1998.v2.n2.a1",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "maclane1971",
@@ -1660,7 +1696,8 @@
     "publisher": "Springer",
     "publisher-place": "New York",
     "DOI": "10.1007/978-1-4612-9839-7",
-    "URL": "https://doi.org/10.1007/978-1-4612-9839-7"
+    "URL": "https://doi.org/10.1007/978-1-4612-9839-7",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "manin2004",
@@ -1693,7 +1730,8 @@
     "page": "685-727",
     "publisher": "Springer",
     "publisher-place": "Berlin",
-    "DOI": "10.1007/978-3-642-18908-1_23"
+    "DOI": "10.1007/978-3-642-18908-1_23",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "manin2008",
@@ -1714,7 +1752,7 @@
     },
     "container-title": "arXiv",
     "URL": "https://doi.org/10.48550/arXiv.0809.1564",
-    "note": "Preprint; arXiv:0809.1564.",
+    "note": "Preprint; arXiv:0809.1564. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.48550/arXiv.0809.1564"
   },
   {
@@ -1738,7 +1776,8 @@
     "volume": "5",
     "issue": "4",
     "page": "313-325",
-    "DOI": "10.1134/S2070046613040055"
+    "DOI": "10.1134/S2070046613040055",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "manin1995",
@@ -1760,7 +1799,7 @@
     "container-title": "Astérisque",
     "volume": "228",
     "page": "121-163",
-    "note": "Columbia University Number Theory Seminar, New York, 1992."
+    "note": "Columbia University Number Theory Seminar, New York, 1992. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "march1991",
@@ -1784,7 +1823,7 @@
     "issue": "1",
     "page": "71-87",
     "DOI": "10.1287/orsc.2.1.71",
-    "note": "DOI absent from the bibitem; added from Crossref and verified there."
+    "note": "DOI absent from the bibitem; added from Crossref and verified there. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "abernathy1978",
@@ -1811,7 +1850,8 @@
     "volume": "80",
     "issue": "7",
     "page": "40-47",
-    "citation-key": "abernathy1978"
+    "citation-key": "abernathy1978",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "schubring2001",
@@ -1842,7 +1882,8 @@
     "issue": "2",
     "page": "125-146",
     "publisher": "Det Kongelige Danske Videnskabernes Selskab",
-    "publisher-place": "Copenhagen"
+    "publisher-place": "Copenhagen",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "fraser2003",
@@ -1862,7 +1903,7 @@
       ]
     },
     "container-title": "Mathematical Reviews",
-    "note": "MR1943162 (2003k:01014)."
+    "note": "MR1943162 (2003k:01014). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "mactutorargand",
@@ -1897,7 +1938,7 @@
         ]
       ]
     },
-    "note": "Web page; the bibitem gives no publication year, so the year 2000 is taken from the family record (01-hilbert-polya); accessed 4 November 2026."
+    "note": "Web page; the bibitem gives no publication year, so the year 2000 is taken from the family record (01-hilbert-polya); accessed 4 November 2026. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "mermin1989",
@@ -1921,7 +1962,7 @@
     "issue": "4",
     "page": "9-11",
     "DOI": "10.1063/1.2810963",
-    "note": "DOI absent from the bibitem; added from Crossref and verified there."
+    "note": "DOI absent from the bibitem; added from Crossref and verified there. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "bettini1642",
@@ -1943,7 +1984,7 @@
     "publisher": "Giovanni Battista Ferroni",
     "publisher-place": "Bologna",
     "number-of-volumes": "2",
-    "note": "2 vols., 1641–1642.",
+    "note": "2 vols., 1641–1642. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "bettini1642"
   },
   {
@@ -1975,7 +2016,8 @@
     },
     "container-title": "Antiquus. Viejos inventos",
     "URL": "https://antiquus.es/nuevo/anamorfosis-espejo-magico/",
-    "citation-key": "antiquus2026"
+    "citation-key": "antiquus2026",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "niceron1638",
@@ -1994,7 +2036,7 @@
         ]
       ]
     },
-    "note": "Published in Paris (1638)."
+    "note": "Published in Paris (1638). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "reutlinger2018",
@@ -2025,7 +2067,8 @@
     "volume": "69",
     "issue": "4",
     "page": "1069-1099",
-    "DOI": "10.1093/bjps/axx005"
+    "DOI": "10.1093/bjps/axx005",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "giddingsstrominger1989",
@@ -2052,7 +2095,8 @@
     "volume": "321",
     "issue": "2",
     "page": "481-508",
-    "DOI": "10.1016/0550-3213(89)90353-2"
+    "DOI": "10.1016/0550-3213(89)90353-2",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "marolfmaxfield2020",
@@ -2079,7 +2123,8 @@
     "volume": "2020",
     "issue": "08",
     "page": "044",
-    "DOI": "10.1007/JHEP08(2020)044"
+    "DOI": "10.1007/JHEP08(2020)044",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "saad2019",
@@ -2107,7 +2152,7 @@
       ]
     },
     "container-title": "arXiv",
-    "note": "arXiv:1903.11115",
+    "note": "arXiv:1903.11115. Registry check: DataCite, 2026-12-20; fields match.",
     "DOI": "10.48550/arXiv.1903.11115",
     "URL": "https://doi.org/10.48550/arXiv.1903.11115"
   },
@@ -2137,7 +2182,7 @@
     "container-title": "Le Opere di Galileo Galilei (Edizione Nazionale, vol. XIX)",
     "publisher": "Barbera",
     "publisher-place": "Florence",
-    "note": "Written 1654. English trans. in S. Gattei (ed.), On the Life of Galileo: Viviani's Historical Account and Other Early Biographies, Princeton University Press, Princeton (2019), pp. 1-93."
+    "note": "Written 1654. English trans. in S. Gattei (ed.), On the Life of Galileo: Viviani's Historical Account and Other Early Biographies, Princeton University Press, Princeton (2019), pp. 1-93. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "vitruvio",
@@ -2163,7 +2208,7 @@
     },
     "publisher": "Teubner",
     "publisher-place": "Leipzig",
-    "note": "Original work written c. 30-15 BC; record describes the 1912 Teubner edition cited.",
+    "note": "Original work written c. 30-15 BC; record describes the 1912 Teubner edition cited. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "DOI": "10.1515/9783111327549",
     "URL": "https://doi.org/10.1515/9783111327549"
   },
@@ -2187,7 +2232,7 @@
     "edition": "2",
     "publisher": "Giunti",
     "publisher-place": "Florence",
-    "note": "Cited: introduction to painting, ch. I."
+    "note": "Cited: introduction to painting, ch. I. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "wensveen2014",
@@ -2225,7 +2270,8 @@
     "publisher-place": "London",
     "page": "262-276",
     "DOI": "10.4324/9781315758466-25",
-    "URL": "https://doi.org/10.4324/9781315758466-25"
+    "URL": "https://doi.org/10.4324/9781315758466-25",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "munsell1905",
@@ -2245,7 +2291,8 @@
       ]
     },
     "publisher": "Geo. H. Ellis Co.",
-    "publisher-place": "Boston"
+    "publisher-place": "Boston",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "cie1931",
@@ -2263,7 +2310,7 @@
         ]
       ]
     },
-    "note": "8th session, Cambridge (1931)."
+    "note": "8th session, Cambridge (1931). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "cie1976",
@@ -2283,7 +2330,7 @@
     },
     "publisher": "Commission Internationale de l’Éclairage",
     "publisher-place": "Paris",
-    "note": "Supplement No. 2 to CIE Publication No. 15."
+    "note": "Supplement No. 2 to CIE Publication No. 15. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "bertin1967",
@@ -2304,7 +2351,8 @@
     },
     "publisher": "Gauthier-Villars and Mouton",
     "publisher-place": "Paris",
-    "citation-key": "bertin1967"
+    "citation-key": "bertin1967",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "tufte1983",
@@ -2324,7 +2372,8 @@
       ]
     },
     "publisher": "Graphics Press",
-    "publisher-place": "Cheshire (Conn.)"
+    "publisher-place": "Cheshire (Conn.)",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "tukey1977",
@@ -2344,7 +2393,8 @@
       ]
     },
     "publisher": "Addison-Wesley",
-    "publisher-place": "Reading (Mass.)"
+    "publisher-place": "Reading (Mass.)",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "benioff1976",
@@ -2368,7 +2418,7 @@
     "issue": "5",
     "page": "618-628 and 629-640",
     "DOI": "10.1063/1.522953",
-    "note": "Two separate papers in one issue; part II has DOI 10.1063/1.522954.",
+    "note": "Two separate papers in one issue; part II has DOI 10.1063/1.522954. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "benioff1976"
   },
   {
@@ -2389,7 +2439,7 @@
       ]
     },
     "publisher": "Oxford University Press",
-    "note": "Cite key says 2017; Oxford University Press published the book on 21 February 2018.",
+    "note": "Cite key says 2017; Oxford University Press published the book on 21 February 2018. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "caramello2017",
     "DOI": "10.1093/oso/9780198758914.001.0001",
     "URL": "https://doi.org/10.1093/oso/9780198758914.001.0001"
@@ -2419,7 +2469,8 @@
     "volume": "49",
     "issue": "5",
     "page": "053515",
-    "DOI": "10.1063/1.2883740"
+    "DOI": "10.1063/1.2883740",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "kapustinwitten2007",
@@ -2447,7 +2498,8 @@
     "issue": "1",
     "page": "1-236",
     "DOI": "10.4310/cntp.2007.v1.n1.a1",
-    "URL": "https://doi.org/10.4310/cntp.2007.v1.n1.a1"
+    "URL": "https://doi.org/10.4310/cntp.2007.v1.n1.a1",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "takeuti1981",
@@ -2479,7 +2531,8 @@
     "container-title": "Current Issues in Quantum Logic",
     "page": "303-322",
     "publisher": "Plenum",
-    "DOI": "10.1007/978-1-4613-3228-2_19"
+    "DOI": "10.1007/978-1-4613-3228-2_19",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "crary1990",
@@ -2499,7 +2552,8 @@
       ]
     },
     "publisher": "MIT Press",
-    "publisher-place": "Cambridge, Mass."
+    "publisher-place": "Cambridge, Mass.",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "najar2022",
@@ -2522,7 +2576,8 @@
     "volume": "38",
     "issue": "1",
     "page": "29-38",
-    "DOI": "10.1162/desi_a_00668"
+    "DOI": "10.1162/desi_a_00668",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "murrayvonneumann1936",
@@ -2550,7 +2605,8 @@
     "issue": "1",
     "page": "116-229",
     "DOI": "10.2307/1968693",
-    "URL": "https://doi.org/10.2307/1968693"
+    "URL": "https://doi.org/10.2307/1968693",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "clpw2023",
@@ -2585,7 +2641,8 @@
     "volume": "2023",
     "issue": "02",
     "page": "082",
-    "DOI": "10.1007/jhep02(2023)082"
+    "DOI": "10.1007/jhep02(2023)082",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "baakegrimm2019",
@@ -2613,7 +2670,8 @@
     "issue": "5",
     "page": "054003",
     "DOI": "10.1088/1742-5468/ab02f2",
-    "citation-key": "baakegrimm2019"
+    "citation-key": "baakegrimm2019",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "merlin1985",
@@ -2653,7 +2711,8 @@
     "issue": "17",
     "page": "1768-1770",
     "DOI": "10.1103/PhysRevLett.55.1768",
-    "URL": "https://doi.org/10.1103/PhysRevLett.55.1768"
+    "URL": "https://doi.org/10.1103/PhysRevLett.55.1768",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "alonsoserrano2019",
@@ -2681,7 +2740,8 @@
     "issue": "10",
     "page": "212",
     "DOI": "10.3390/universe5100212",
-    "citation-key": "alonsoserrano2019"
+    "citation-key": "alonsoserrano2019",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "hawking1977",
@@ -2705,7 +2765,8 @@
     "issue": "2",
     "page": "133-148",
     "DOI": "10.1007/BF01626516",
-    "URL": "https://doi.org/10.1007/BF01626516"
+    "URL": "https://doi.org/10.1007/BF01626516",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "holly2001",
@@ -2729,7 +2790,8 @@
     "issue": "8",
     "page": "721-728",
     "DOI": "10.1080/00029890.2001.11919803",
-    "URL": "https://doi.org/10.1080/00029890.2001.11919803"
+    "URL": "https://doi.org/10.1080/00029890.2001.11919803",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "viereck1929",
@@ -2752,7 +2814,7 @@
     },
     "container-title": "The Saturday Evening Post",
     "page": "17, 117",
-    "note": "Interview of Albert Einstein by George Sylvester Viereck."
+    "note": "Interview of Albert Einstein by George Sylvester Viereck. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "witten2024",
@@ -2775,7 +2837,8 @@
     "volume": "2024",
     "issue": "03",
     "page": "077",
-    "DOI": "10.1007/JHEP03(2024)077"
+    "DOI": "10.1007/JHEP03(2024)077",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "witten2001",
@@ -2795,7 +2858,7 @@
       ]
     },
     "container-title": "arXiv",
-    "note": "arXiv:hep-th/0106109",
+    "note": "arXiv:hep-th/0106109. Registry check: DataCite, 2026-12-20; fields match.",
     "DOI": "10.48550/arXiv.hep-th/0106109",
     "URL": "https://doi.org/10.48550/arXiv.hep-th/0106109"
   },
@@ -2823,7 +2886,7 @@
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.2610.31458",
     "URL": "https://arxiv.org/abs/2610.31458",
-    "note": "contribution to the European Strategy for future accelerators; arXiv:2610.31458"
+    "note": "contribution to the European Strategy for future accelerators; arXiv:2610.31458. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "rs1999",
@@ -2849,7 +2912,8 @@
     "container-title": "Physical Review Letters",
     "volume": "83",
     "page": "3370-3373",
-    "DOI": "10.1103/PhysRevLett.83.3370"
+    "DOI": "10.1103/PhysRevLett.83.3370",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "carroll1865",
@@ -2870,7 +2934,8 @@
     },
     "publisher": "Macmillan",
     "publisher-place": "London",
-    "citation-key": "carroll1865"
+    "citation-key": "carroll1865",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "carroll1871",
@@ -2891,7 +2956,8 @@
     },
     "publisher": "Macmillan",
     "publisher-place": "London",
-    "citation-key": "carroll1871"
+    "citation-key": "carroll1871",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "danermark2002",
@@ -2923,7 +2989,8 @@
       ]
     },
     "publisher": "Routledge",
-    "publisher-place": "London"
+    "publisher-place": "London",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "fletcher2017",
@@ -2946,7 +3013,8 @@
     "volume": "20",
     "issue": "2",
     "page": "181-194",
-    "DOI": "10.1080/13645579.2016.1144401"
+    "DOI": "10.1080/13645579.2016.1144401",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "frigghartmann",
@@ -2981,7 +3049,7 @@
     },
     "container-title": "The Stanford Encyclopedia of Philosophy",
     "URL": "https://plato.stanford.edu/archives/spr2025/entries/models-science/",
-    "note": "Spring 2025 edition; substantive revision of 2 April 2025."
+    "note": "Spring 2025 edition; substantive revision of 2 April 2025. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "frigghartmann2012",
@@ -3012,7 +3080,7 @@
     },
     "container-title": "The Stanford Encyclopedia of Philosophy",
     "URL": "https://plato.stanford.edu/archives/fall2012/entries/models-science/",
-    "note": "Fall 2012 edition; substantive revision of 25 June 2012."
+    "note": "Fall 2012 edition; substantive revision of 25 June 2012. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "kant1783",
@@ -3033,7 +3101,7 @@
     },
     "publisher": "Hartknoch",
     "publisher-place": "Riga",
-    "note": "English translation by G. Hatfield: Prolegomena to Any Future Metaphysics (Cambridge University Press, 2004)"
+    "note": "English translation by G. Hatfield: Prolegomena to Any Future Metaphysics (Cambridge University Press, 2004). Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "archer1988",
@@ -3053,7 +3121,8 @@
       ]
     },
     "publisher": "Cambridge University Press",
-    "citation-key": "archer1988"
+    "citation-key": "archer1988",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "lawson1997",
@@ -3075,7 +3144,8 @@
     "publisher": "Routledge",
     "publisher-place": "London",
     "DOI": "10.4324/9780203195390",
-    "URL": "https://doi.org/10.4324/9780203195390"
+    "URL": "https://doi.org/10.4324/9780203195390",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "kaplan1964",
@@ -3095,7 +3165,8 @@
       ]
     },
     "publisher": "Chandler",
-    "publisher-place": "San Francisco"
+    "publisher-place": "San Francisco",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "maslow1966",
@@ -3115,7 +3186,8 @@
       ]
     },
     "publisher": "Harper & Row",
-    "publisher-place": "New York"
+    "publisher-place": "New York",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "johnsonpimpinelli2008",
@@ -3141,7 +3213,7 @@
     "container-title": "Nature Precedings",
     "DOI": "10.1038/npre.2008.2153.1",
     "URL": "https://doi.org/10.1038/npre.2008.2153.1",
-    "note": "Preprint"
+    "note": "Preprint. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "mackie2012",
@@ -3165,7 +3237,8 @@
     "issue": "1-2",
     "page": "89-107",
     "DOI": "10.46472/cc.01216.0215",
-    "URL": "https://doi.org/10.46472/cc.01216.0215"
+    "URL": "https://doi.org/10.46472/cc.01216.0215",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "fanton2019",
@@ -3187,7 +3260,8 @@
     "container-title": "International Journal of Metrology and Quality Engineering",
     "volume": "10",
     "page": "5",
-    "DOI": "10.1051/ijmqe/2019005"
+    "DOI": "10.1051/ijmqe/2019005",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "darvill2022",
@@ -3210,7 +3284,8 @@
     "volume": "96",
     "issue": "386",
     "page": "319-335",
-    "DOI": "10.15184/aqy.2022.5"
+    "DOI": "10.15184/aqy.2022.5",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "maglibelmonte2023",
@@ -3238,7 +3313,8 @@
     "issue": "393",
     "page": "745-751",
     "DOI": "10.15184/aqy.2023.33",
-    "URL": "https://doi.org/10.15184/aqy.2023.33"
+    "URL": "https://doi.org/10.15184/aqy.2023.33",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "quack2018",
@@ -3261,7 +3337,8 @@
     "volume": "168",
     "issue": "1",
     "page": "15-40",
-    "DOI": "10.13173/zeitdeutmorggese.168.1.0015"
+    "DOI": "10.13173/zeitdeutmorggese.168.1.0015",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "boltz2019",
@@ -3284,7 +3361,7 @@
     "publisher": "Edition Open Access",
     "publisher-place": "Berlin",
     "DOI": "10.34663/9783945561355-05",
-    "note": "Chapter 5; Max Planck Research Library for the History and Development of Knowledge, Proceedings 11.",
+    "note": "Chapter 5; Max Planck Research Library for the History and Development of Knowledge, Proceedings 11. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "boltz2019"
   },
   {
@@ -3312,7 +3389,7 @@
     },
     "container-title": "The Stanford Encyclopedia of Philosophy",
     "URL": "https://plato.stanford.edu/entries/scientific-realism/",
-    "note": "Summer 2017 edition."
+    "note": "Summer 2017 edition. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "anninos2009",
@@ -3336,7 +3413,8 @@
     "issue": "09",
     "page": "075",
     "DOI": "10.1088/1126-6708/2009/09/075",
-    "citation-key": "anninos2009"
+    "citation-key": "anninos2009",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "adams1960",
@@ -3360,7 +3438,8 @@
     "issue": "1",
     "page": "20-104",
     "DOI": "10.2307/1970147",
-    "citation-key": "adams1960"
+    "citation-key": "adams1960",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "frobenius1878",
@@ -3382,7 +3461,8 @@
     "container-title": "Journal für die reine und angewandte Mathematik",
     "volume": "84",
     "page": "1-63",
-    "DOI": "10.1515/crll.1878.84.1"
+    "DOI": "10.1515/crll.1878.84.1",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "freundwitten1987",
@@ -3409,7 +3489,8 @@
     "volume": "199",
     "issue": "2",
     "page": "191-194",
-    "DOI": "10.1016/0370-2693(87)91357-8"
+    "DOI": "10.1016/0370-2693(87)91357-8",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "manin1989",
@@ -3443,7 +3524,8 @@
     "publisher-place": "Boston",
     "page": "293-303",
     "DOI": "10.1016/B978-0-12-218100-9.50017-0",
-    "URL": "https://doi.org/10.1016/B978-0-12-218100-9.50017-0"
+    "URL": "https://doi.org/10.1016/B978-0-12-218100-9.50017-0",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "jaffewitten2006",
@@ -3483,7 +3565,8 @@
     "container-title": "The Millennium Prize Problems",
     "publisher": "Clay Mathematics Institute and American Mathematical Society",
     "publisher-place": "Providence",
-    "page": "129-152"
+    "page": "129-152",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "alpoge2026",
@@ -3505,7 +3588,7 @@
       ]
     },
     "URL": "https://alpo.ge/remark.pdf",
-    "note": "Personal announcement of 20 November 2026; title supplied editorially.",
+    "note": "Personal announcement of 20 November 2026; title supplied editorially. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "alpoge2026"
   },
   {
@@ -3528,7 +3611,7 @@
       ]
     },
     "URL": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-    "note": "Joint statement, 21 November 2026"
+    "note": "Joint statement, 21 November 2026. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "penrose2020",
@@ -3553,7 +3636,7 @@
     "genre": "Nobel Lecture",
     "page": "58-94",
     "URL": "https://www.nobelprize.org/uploads/2024/02/penrose-lecture.pdf",
-    "note": "Nobel Lecture, 8 December 2020."
+    "note": "Nobel Lecture, 8 December 2020. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "penroselexfridman2020",
@@ -3578,7 +3661,7 @@
     "number": "85",
     "medium": "Podcast",
     "URL": "https://lexfridman.com/roger-penrose/",
-    "note": "Episode 85; the quoted passage runs 01:16:34–01:17:43."
+    "note": "Episode 85; the quoted passage runs 01:16:34–01:17:43. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "ludlow2015",
@@ -3618,7 +3701,8 @@
     "issue": "2",
     "page": "637-701",
     "DOI": "10.1103/RevModPhys.87.637",
-    "URL": "https://doi.org/10.1103/RevModPhys.87.637"
+    "URL": "https://doi.org/10.1103/RevModPhys.87.637",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "hauy1784",
@@ -3638,7 +3722,8 @@
       ]
     },
     "publisher": "Gogué et Née de la Rochelle",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "julia1990",
@@ -3664,7 +3749,7 @@
     "publisher": "Springer",
     "publisher-place": "Berlin",
     "DOI": "10.1007/978-3-642-75405-0_30",
-    "note": "Family record's DOI 10.1007/978-3-642-75405-0_3 resolves to Ooguri, 'Conformal Field Theory on a Riemann Surface', pp. 33-43 (wrong article); replaced with the Crossref-verified DOI of this chapter."
+    "note": "Family record's DOI 10.1007/978-3-642-75405-0_3 resolves to Ooguri, 'Conformal Field Theory on a Riemann Surface', pp. 33-43 (wrong article); replaced with the Crossref-verified DOI of this chapter. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "goodong2015",
@@ -3690,7 +3775,8 @@
     "container-title": "Physical Review D",
     "volume": "91",
     "page": "044031",
-    "DOI": "10.1103/PhysRevD.91.044031"
+    "DOI": "10.1103/PhysRevD.91.044031",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "weil1948",
@@ -3711,7 +3797,7 @@
     },
     "publisher": "Hermann",
     "publisher-place": "Paris",
-    "note": "Actualités scientifiques et industrielles, no. 1041."
+    "note": "Actualités scientifiques et industrielles, no. 1041. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "aristotelesfisica",
@@ -3737,7 +3823,7 @@
     },
     "publisher": "Clarendon Press",
     "publisher-place": "Oxford",
-    "note": "Cited by Bekker numbers.",
+    "note": "Cited by Bekker numbers. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "aristotelesfisica",
     "DOI": "10.1093/actrade/9780198720683.book.1",
     "URL": "https://doi.org/10.1093/actrade/9780198720683.book.1"
@@ -3763,7 +3849,8 @@
     "volume": "52",
     "issue": "3",
     "page": "221-278",
-    "DOI": "10.1007/s004070050017"
+    "DOI": "10.1007/s004070050017",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "euler1748",
@@ -3782,7 +3869,8 @@
         ]
       ]
     },
-    "volume": "1"
+    "volume": "1",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "newton1672",
@@ -3805,7 +3893,8 @@
     "volume": "6",
     "issue": "80",
     "page": "3075-3087",
-    "DOI": "10.1098/rstl.1671.0072"
+    "DOI": "10.1098/rstl.1671.0072",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "newton1704",
@@ -3827,7 +3916,8 @@
     "publisher": "Smith and Walford",
     "publisher-place": "London",
     "DOI": "10.5479/sil.302475.39088000644674",
-    "URL": "https://doi.org/10.5479/sil.302475.39088000644674"
+    "URL": "https://doi.org/10.5479/sil.302475.39088000644674",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "ferreiros2007",
@@ -3848,7 +3938,8 @@
     },
     "publisher": "Birkhäuser",
     "publisher-place": "Basel",
-    "DOI": "10.1007/978-3-7643-8350-3"
+    "DOI": "10.1007/978-3-7643-8350-3",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "rudwick1976",
@@ -3871,7 +3962,8 @@
     "volume": "14",
     "issue": "3",
     "page": "149-195",
-    "DOI": "10.1177/007327537601400301"
+    "DOI": "10.1177/007327537601400301",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "barthes1953",
@@ -3891,7 +3983,8 @@
       ]
     },
     "publisher": "Seuil",
-    "citation-key": "barthes1953"
+    "citation-key": "barthes1953",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "sayer1981",
@@ -3913,7 +4006,7 @@
     "container-title": "Radical Philosophy",
     "volume": "28",
     "page": "6-15",
-    "note": "Reprinted in M. Archer, R. Bhaskar, A. Collier, T. Lawson and A. Norrie (eds.), Critical Realism: Essential Readings, Routledge, London (1998), ch. 5."
+    "note": "Reprinted in M. Archer, R. Bhaskar, A. Collier, T. Lawson and A. Norrie (eds.), Critical Realism: Essential Readings, Routledge, London (1998), ch. 5. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "crowther2014",
@@ -3935,7 +4028,8 @@
     "publisher": "University of Sydney",
     "genre": "PhD thesis",
     "DOI": "10.48550/arXiv.1410.0345",
-    "URL": "https://doi.org/10.48550/arXiv.1410.0345"
+    "URL": "https://doi.org/10.48550/arXiv.1410.0345",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "huggettwuthrich",
@@ -3960,7 +4054,8 @@
     },
     "publisher": "Oxford University Press",
     "publisher-place": "Oxford",
-    "DOI": "10.1093/oso/9780198758501.001.0001"
+    "DOI": "10.1093/oso/9780198758501.001.0001",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "mason2015",
@@ -3983,7 +4078,8 @@
     "volume": "14",
     "issue": "2",
     "page": "137-163",
-    "DOI": "10.1179/1572513814Y.0000000009"
+    "DOI": "10.1179/1572513814Y.0000000009",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "luczak2017",
@@ -4006,7 +4102,7 @@
     "volume": "57",
     "page": "1-7",
     "DOI": "10.1016/j.shpsb.2016.11.002",
-    "note": "Online-first 2016 (reflected in the DOI suffix); volume 57 published 2017."
+    "note": "Online-first 2016 (reflected in the DOI suffix); volume 57 published 2017. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "mueller1958",
@@ -4029,7 +4125,8 @@
     "volume": "19",
     "issue": "3",
     "page": "411-414",
-    "DOI": "10.2307/2708045"
+    "DOI": "10.2307/2708045",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "domingo2020",
@@ -4071,7 +4168,8 @@
     "container-title": "Proceedings of the Design Society: DESIGN Conference",
     "volume": "1",
     "page": "1687-1696",
-    "DOI": "10.1017/dsd.2020.176"
+    "DOI": "10.1017/dsd.2020.176",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "bushnell2013",
@@ -4125,7 +4223,7 @@
       ]
     },
     "container-title": "3rd International Conference on Integration of Design, Engineering and Management for Innovation (IDEMI 2013)",
-    "note": "Conference held in Porto (2013).",
+    "note": "Conference held in Porto (2013). Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-002).",
     "citation-key": "bushnell2013"
   },
   {
@@ -4146,7 +4244,8 @@
       ]
     },
     "publisher": "Crown Business",
-    "publisher-place": "New York"
+    "publisher-place": "New York",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "nguyen2020",
@@ -4170,7 +4269,7 @@
     "issue": "3",
     "page": "1013-1041",
     "DOI": "10.1093/bjps/axz010",
-    "note": "Cite key year 2020 is the volume year; first published online in 2019."
+    "note": "Cite key year 2020 is the volume year; first published online in 2019. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "susskind2003",
@@ -4190,7 +4289,7 @@
       ]
     },
     "container-title": "arXiv",
-    "note": "arXiv:hep-th/0302219",
+    "note": "arXiv:hep-th/0302219. Registry check: DataCite, 2026-12-20; fields match.",
     "DOI": "10.48550/arXiv.hep-th/0302219",
     "URL": "https://doi.org/10.48550/arXiv.hep-th/0302219"
   },
@@ -4211,7 +4310,7 @@
         ]
       ]
     },
-    "note": "Published in Paris (1639)."
+    "note": "Published in Paris (1639). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "poncelet1822",
@@ -4231,7 +4330,8 @@
       ]
     },
     "publisher": "Bachelier",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "monge1799",
@@ -4252,7 +4352,7 @@
     },
     "publisher": "Baudouin",
     "publisher-place": "Paris",
-    "note": "Dated an VII of the French Republic (1799)."
+    "note": "Dated an VII of the French Republic (1799). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "farish1822",
@@ -4273,7 +4373,8 @@
     },
     "container-title": "Transactions of the Cambridge Philosophical Society",
     "volume": "1",
-    "page": "1-19"
+    "page": "1-19",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gabrysiak2012",
@@ -4318,7 +4419,8 @@
     "publisher": "Springer",
     "publisher-place": "Berlin, Heidelberg",
     "page": "107-126",
-    "DOI": "10.1007/978-3-642-21643-5_7"
+    "DOI": "10.1007/978-3-642-21643-5_7",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "brenner2016",
@@ -4355,7 +4457,8 @@
     "publisher": "Springer",
     "publisher-place": "Cham",
     "page": "ix-xvi",
-    "citation-key": "brenner2016"
+    "citation-key": "brenner2016",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "brennerabrell2016",
@@ -4397,7 +4500,8 @@
     "publisher-place": "Cham",
     "page": "3-21",
     "DOI": "10.1007/978-3-319-26100-3_1",
-    "citation-key": "brennerabrell2016"
+    "citation-key": "brennerabrell2016",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "meinelleifer2012",
@@ -4439,7 +4543,7 @@
     "publisher": "Springer",
     "publisher-place": "Berlin and Heidelberg",
     "DOI": "10.1007/978-3-642-21643-5_1",
-    "note": "Crossref deposits the chapter in 2011; the volume is cited as 2012 per the bibitem."
+    "note": "Crossref deposits the chapter in 2011; the volume is cited as 2012 per the bibitem. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "dolata2016",
@@ -4476,7 +4580,8 @@
     "publisher": "Springer",
     "publisher-place": "Cham",
     "page": "67-83",
-    "DOI": "10.1007/978-3-319-26100-3_5"
+    "DOI": "10.1007/978-3-319-26100-3_5",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "shamiyeh2016",
@@ -4509,7 +4614,8 @@
     "publisher": "Springer",
     "publisher-place": "Cham",
     "page": "193-219",
-    "DOI": "10.1007/978-3-319-26100-3_14"
+    "DOI": "10.1007/978-3-319-26100-3_14",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "thompsonklein2017",
@@ -4546,7 +4652,8 @@
     "publisher": "Springer",
     "publisher-place": "Singapore",
     "page": "53-68",
-    "DOI": "10.1007/978-981-10-7524-7_4"
+    "DOI": "10.1007/978-981-10-7524-7_4",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "vial2017",
@@ -4583,7 +4690,8 @@
     "publisher": "Springer",
     "publisher-place": "Singapore",
     "page": "135-148",
-    "DOI": "10.1007/978-981-10-7524-7_9"
+    "DOI": "10.1007/978-981-10-7524-7_9",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "lindberg2012",
@@ -4633,7 +4741,7 @@
     "publisher": "Springer",
     "publisher-place": "Berlin and Heidelberg",
     "DOI": "10.1007/978-3-642-21643-5_13",
-    "note": "Crossref deposits the chapter in 2011; the volume is cited as 2012 per the bibitem."
+    "note": "Crossref deposits the chapter in 2011; the volume is cited as 2012 per the bibitem. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "abrell2016",
@@ -4667,7 +4775,8 @@
     "publisher-place": "Cham",
     "page": "25-39",
     "DOI": "10.1007/978-3-319-26100-3_2",
-    "citation-key": "abrell2016"
+    "citation-key": "abrell2016",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "muratovski2017",
@@ -4704,7 +4813,8 @@
     "publisher": "Springer",
     "publisher-place": "Singapore",
     "page": "3-15",
-    "DOI": "10.1007/978-981-10-7524-7_1"
+    "DOI": "10.1007/978-981-10-7524-7_1",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   },
   {
     "id": "cross1982",
@@ -4727,7 +4837,8 @@
     "volume": "3",
     "issue": "4",
     "page": "221-227",
-    "DOI": "10.1016/0142-694X(82)90040-0"
+    "DOI": "10.1016/0142-694X(82)90040-0",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "buchanan1992",
@@ -4751,7 +4862,8 @@
     "issue": "2",
     "page": "5-21",
     "DOI": "10.2307/1511637",
-    "citation-key": "buchanan1992"
+    "citation-key": "buchanan1992",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "rittelwebber1973",
@@ -4778,7 +4890,8 @@
     "volume": "4",
     "issue": "2",
     "page": "155-169",
-    "DOI": "10.1007/BF01405730"
+    "DOI": "10.1007/BF01405730",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "edelman2012",
@@ -4831,7 +4944,8 @@
     "publisher": "Springer",
     "publisher-place": "Berlin, Heidelberg",
     "page": "31-51",
-    "DOI": "10.1007/978-3-642-21643-5_3"
+    "DOI": "10.1007/978-3-642-21643-5_3",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "dow2012",
@@ -4888,7 +5002,8 @@
     "publisher": "Springer",
     "publisher-place": "Berlin, Heidelberg",
     "page": "127-153",
-    "DOI": "10.1007/978-3-642-21643-5_8"
+    "DOI": "10.1007/978-3-642-21643-5_8",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "currano2012",
@@ -4933,7 +5048,8 @@
     "publisher": "Springer",
     "publisher-place": "Berlin, Heidelberg",
     "page": "89-105",
-    "DOI": "10.1007/978-3-642-21643-5_6"
+    "DOI": "10.1007/978-3-642-21643-5_6",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "artLT",
@@ -4957,7 +5073,7 @@
         "family": "Dressler"
       }
     ],
-    "note": "In preparation.",
+    "note": "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "artLT"
   },
   {
@@ -4982,7 +5098,7 @@
         "family": "Dressler"
       }
     ],
-    "note": "In preparation.",
+    "note": "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search).",
     "citation-key": "artHCP"
   },
   {
@@ -5006,7 +5122,8 @@
     "volume": "28",
     "page": "581-600",
     "DOI": "10.1007/BF02105068",
-    "citation-key": "penrose1996"
+    "citation-key": "penrose1996",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "penrose2015",
@@ -5029,7 +5146,8 @@
     "volume": "373",
     "page": "20140237",
     "DOI": "10.1098/rsta.2014.0237",
-    "citation-key": "penrose2015"
+    "citation-key": "penrose2015",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "taylorzhu2024",
@@ -5056,6 +5174,7 @@
     "volume": "132",
     "page": "221602",
     "DOI": "10.1103/PhysRevLett.132.221602",
-    "citation-key": "taylorzhu2024"
+    "citation-key": "taylorzhu2024",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
   }
 ]
