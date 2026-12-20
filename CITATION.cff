@@ -84,7 +84,9 @@ references:
     title: Genealogy and Graph Ontology
     date-published: 2026-01-01
     year: 2026
-    notes: "In preparation; original in Spanish: Genealogía y ontología de grafo."
+    notes: "In preparation; original in Spanish: Genealogía y ontología de grafo.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: historical-work
   - authors:
       - family-names: González
@@ -99,7 +101,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     notes: "In preparation; original in Spanish: Ontología de grafo: especificación
-      técnica."
+      técnica. Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: historical-work
   - authors:
       - family-names: González
@@ -110,7 +113,8 @@ references:
     year: 2026
     thesis-type: Undergraduate (licenciatura) thesis in Visual Arts
     notes: "English gloss as cited: The zero degree of figurative representation and
-      classification up to equivalence."
+      classification up to equivalence. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     institution:
       name: ENPEG “La Esmeralda”
     type: thesis
@@ -132,7 +136,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Preprint, Zenodo
     type: article
@@ -154,7 +159,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Preprint, Zenodo
     type: article
@@ -176,7 +182,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Preprint, Zenodo
     type: article
@@ -201,7 +208,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
     publisher:
       name: Zenodo
     type: article
@@ -225,7 +232,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Preprint, Zenodo
     type: article
@@ -239,7 +247,8 @@ references:
       - family-names: Dressler
         given-names: I.
     title: Ledger
-    notes: In preparation.
+    notes: "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no
+      DOI record (negative title search)."
     type: historical-work
   - authors:
       - family-names: Almheiri
@@ -257,6 +266,7 @@ references:
     year: 2015
     issue: "04"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "163"
     type: article
     volume: "2015"
@@ -279,6 +289,7 @@ references:
     year: 2015
     issue: "06"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "149"
     type: article
     volume: "2015"
@@ -298,6 +309,7 @@ references:
     date-published: 2006-01-01
     year: 2006
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "181602"
     type: article
     volume: "96"
@@ -313,6 +325,7 @@ references:
     year: 2012
     issue: "6"
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "065007"
     type: article
     volume: "86"
@@ -326,7 +339,8 @@ references:
     url: https://agilemanifesto.org
     date-published: 2001-01-01
     year: 2001
-    notes: Signed by Kent Beck and 16 others.
+    notes: "Signed by Kent Beck and 16 others. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     type: website
   - authors:
       - family-names: Al-Amoudi
@@ -340,6 +354,7 @@ references:
     year: 2007
     issue: "4"
     journal: Organization
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "543"
     end: "563"
     type: article
@@ -352,6 +367,8 @@ references:
     year: 2008
     issue: "6"
     journal: Harvard Business Review
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "84"
     end: "92"
     type: article
@@ -377,6 +394,7 @@ references:
     url: https://doi.org/10.7551/mitpress/9248.001.0001
     date-published: 2012-01-01
     year: 2012
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: MIT Press
       city: Cambridge
@@ -394,6 +412,8 @@ references:
     date-published: 2016-01-01
     year: 2016
     journal: DH Early Career Conference 2016
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: King's College London
     type: conference-paper
@@ -413,6 +433,7 @@ references:
     editors:
       - name: M. Burghardt et al.
     journal: INF-DH-2018
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Gesellschaft für Informatik
     type: conference-paper
@@ -425,7 +446,8 @@ references:
     url: https://www.designcouncil.org.uk/our-resources/framework-for-innovation
     date-published: 2019-01-01
     year: 2019
-    notes: CC BY 4.0 licence.
+    notes: "CC BY 4.0 licence. Registry check: Crossref and DataCite, 2026-12-20; no
+      DOI record (negative title search)."
     publisher:
       name: Design Council
     type: report
@@ -450,6 +472,7 @@ references:
     url: https://doi.org/10.4324/9781315008592
     date-published: 1998-01-01
     year: 1998
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Routledge
     type: book
@@ -459,6 +482,8 @@ references:
       Design Process"
     date-published: 2007-01-01
     year: 2007
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Design Council
     type: report
@@ -468,6 +493,8 @@ references:
     title: Surveiller et punir. Naissance de la prison
     date-published: 1975-01-01
     year: 1975
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -478,7 +505,8 @@ references:
     date-published: 1966-01-01
     year: 1966
     notes: "English translation: The Order of Things: An Archaeology of the Human
-      Sciences, Tavistock, London (1970)."
+      Sciences, Tavistock, London (1970). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -490,7 +518,8 @@ references:
     year: 1969
     notes: "English translation by A. M. Sheridan Smith: The Archaeology of
       Knowledge, Tavistock, London (1972); cited by the pages of the
-      translation."
+      translation. Registry check: Crossref and DataCite, 2026-12-20; no DOI
+      record (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -501,7 +530,8 @@ references:
     date-published: 1973-01-01
     year: 1973
     notes: "English translation by J. Harkness: This Is Not a Pipe, University of
-      California Press, Berkeley (1983)."
+      California Press, Berkeley (1983). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Fata Morgana
     type: book
@@ -517,6 +547,7 @@ references:
     year: 2006
     issue: 3-4
     journal: Journal of Literary Studies
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "211"
     end: "228"
     type: article
@@ -528,6 +559,8 @@ references:
     date-published: 1993-01-01
     year: 1993
     journal: AA Files
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "52"
     end: "60"
     type: article
@@ -542,6 +575,7 @@ references:
     title: Foucault for Architects
     date-published: 2013-01-01
     year: 2013
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Routledge
     type: book
@@ -557,7 +591,8 @@ references:
     url: https://scrumguides.org
     date-published: 2020-01-01
     year: 2020
-    notes: The Scrum Guide, November 2020 revision.
+    notes: "The Scrum Guide, November 2020 revision. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     type: report
   - authors:
       - family-names: Baltrušaitis
@@ -565,6 +600,8 @@ references:
     title: Anamorphoses ou perspectives curieuses
     date-published: 1955-01-01
     year: 1955
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Olivier Perrin
     type: book
@@ -586,7 +623,8 @@ references:
       page: “Edition 1st Edition, First Published 2008, eBook Published 27
       January 2013”); Crossref issued 2013-01-28 is that e-book's publication
       date, not a later edition. No DOI exists for the 2008 print edition
-      (Crossref ISBN filter 9780415454940 → 0 results)."
+      (Crossref ISBN filter 9780415454940 → 0 results). Registry check:
+      Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Routledge
     type: book
@@ -604,6 +642,7 @@ references:
     year: 2012
     issue: "4"
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "045007"
     type: article
     volume: "85"
@@ -621,7 +660,8 @@ references:
     date-published: 2009-01-01
     year: 2009
     journal: arXiv
-    notes: arXiv:0906.3146
+    notes: "arXiv:0906.3146. Registry check: DataCite, 2026-12-20; discrepancy
+      reported (CIT-002)."
     type: article
   - authors:
       - family-names: Boethius
@@ -636,7 +676,8 @@ references:
       is the Cornell University Library Historical Math Monographs digitized
       facsimile on Project Euclid (deposit created 2020-11-01), and DataCite
       holds only other witnesses (10.11588/diglit.28456, 10.11588/diglit.19722,
-      10.7891/e-manuscripta-193194, 10.7916/d8-zv47-tj16)."
+      10.7891/e-manuscripta-193194, 10.7916/d8-zv47-tj16). Registry check:
+      Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Teubner
     type: book
@@ -652,6 +693,7 @@ references:
     year: 1979
     issue: "1"
     journal: Leonardo
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "19"
     end: "25"
     type: article
@@ -671,6 +713,7 @@ references:
     year: 2000
     issue: "06"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "006"
     type: article
     volume: "2000"
@@ -688,7 +731,7 @@ references:
     year: 2004
     issue: "01"
     journal: Journal of High Energy Physics
-    notes: arXiv:hep-th/0307049.
+    notes: "arXiv:hep-th/0307049. Registry check: Crossref, 2026-12-20; fields match."
     start: "060"
     type: article
     volume: "2004"
@@ -706,6 +749,7 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1491"
     end: "1540"
     type: article
@@ -722,6 +766,8 @@ references:
       - family-names: Edmonds
         given-names: E.
     journal: "Expertise in Design: Design Thinking Research Symposium 6"
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Creativity and Cognition Studios Press
     type: generic
@@ -739,6 +785,7 @@ references:
     year: 2001
     issue: "5"
     journal: Design Studies
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "425"
     end: "437"
     type: article
@@ -750,6 +797,8 @@ references:
     date-published: 2005-01-01
     year: 2005
     edition: 4th
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Architectural Press
     type: book
@@ -771,6 +820,8 @@ references:
       - family-names: Norrie
         given-names: A.
     journal: "Critical Realism: Essential Readings"
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     start: "258"
@@ -797,7 +848,8 @@ references:
         given-names: A.
     journal: "Critical Realism: Essential Readings"
     notes: "Chapter 4 of the Routledge reprint; taken from Causal Powers: A Theory
-      of Natural Necessity, Blackwell, Oxford (1975), ch. 1."
+      of Natural Necessity, Blackwell, Oxford (1975), ch. 1. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Routledge
     start: "104"
@@ -815,6 +867,7 @@ references:
     date-published: 1968-01-01
     year: 1968
     journal: Il Nuovo Cimento A
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "190"
     end: "197"
     type: article
@@ -835,6 +888,7 @@ references:
     year: 2019
     issue: "1"
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "015002"
     type: article
     volume: "91"
@@ -844,6 +898,8 @@ references:
     title: Notes on the Synthesis of Form
     date-published: 1964-01-01
     year: 1964
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Harvard University Press
       city: Cambridge
@@ -860,6 +916,7 @@ references:
     year: 2003
     issue: "05"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "046"
     type: article
     volume: "2003"
@@ -869,6 +926,8 @@ references:
     title: "Hackers and Painters: Big Ideas from the Computer Age"
     date-published: 2004-01-01
     year: 2004
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: O’Reilly
     type: book
@@ -892,6 +951,7 @@ references:
     year: 2017
     issue: "3"
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1019"
     end: "1059"
     type: article
@@ -909,6 +969,7 @@ references:
     year: 1988
     issue: "3"
     journal: Feminist Studies
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "575"
     end: "599"
     type: article
@@ -935,7 +996,8 @@ references:
     year: 2016
     journal: arXiv
     notes: "arXiv:1605.07639. Published version: Advances in Theoretical and
-      Mathematical Physics 22 (2018) 93-176."
+      Mathematical Physics 22 (2018) 93-176. Registry check: DataCite,
+      2026-12-20; discrepancy reported (CIT-002)."
     type: article
   - authors:
       - family-names: Houde
@@ -958,6 +1020,7 @@ references:
       - family-names: Prabhu
         given-names: P.
     journal: Handbook of Human-Computer Interaction
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Elsevier
     start: "367"
@@ -980,7 +1043,8 @@ references:
     year: 2008
     issue: "2"
     journal: ACM Transactions on Computer-Human Interaction
-    notes: Article 7 (Crossref gives the page range 1-27).
+    notes: "Article 7 (Crossref gives the page range 1-27). Registry check:
+      Crossref, 2026-12-20; fields match."
     start: "1"
     end: "27"
     type: article
@@ -1005,6 +1069,7 @@ references:
     date-published: 2021-01-01
     year: 2021
     journal: Nature Communications
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "5392"
     type: article
     volume: "12"
@@ -1020,6 +1085,7 @@ references:
     year: 1981
     issue: "3"
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "207"
     end: "210"
     type: article
@@ -1038,6 +1104,7 @@ references:
     year: 1988
     issue: "4"
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "917"
     end: "1065"
     type: article
@@ -1054,6 +1121,7 @@ references:
     year: 1998
     issue: "2"
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "231"
     end: "252"
     type: article
@@ -1071,6 +1139,7 @@ references:
     url: https://doi.org/10.1007/978-1-4612-9839-7
     date-published: 1971-01-01
     year: 1971
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     type: book
@@ -1090,6 +1159,7 @@ references:
       - family-names: Piene
         given-names: R.
     journal: The Legacy of Niels Henrik Abel
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "685"
@@ -1109,7 +1179,8 @@ references:
     date-published: 2008-01-01
     year: 2008
     journal: arXiv
-    notes: Preprint; arXiv:0809.1564.
+    notes: "Preprint; arXiv:0809.1564. Registry check: DataCite, 2026-12-20;
+      discrepancy reported (CIT-002)."
     type: article
   - authors:
       - family-names: Manin
@@ -1123,6 +1194,7 @@ references:
     year: 2013
     issue: "4"
     journal: p-Adic Numbers, Ultrametric Analysis and Applications
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "313"
     end: "325"
     type: article
@@ -1134,7 +1206,9 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Astérisque
-    notes: Columbia University Number Theory Seminar, New York, 1992.
+    notes: "Columbia University Number Theory Seminar, New York, 1992. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     start: "121"
     end: "163"
     type: article
@@ -1151,7 +1225,8 @@ references:
     year: 1991
     issue: "1"
     journal: Organization Science
-    notes: DOI absent from the bibitem; added from Crossref and verified there.
+    notes: "DOI absent from the bibitem; added from Crossref and verified there.
+      Registry check: Crossref, 2026-12-20; fields match."
     start: "71"
     end: "87"
     type: article
@@ -1166,6 +1241,8 @@ references:
     year: 1978
     issue: "7"
     journal: Technology Review
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "40"
     end: "47"
     type: article
@@ -1183,6 +1260,8 @@ references:
         given-names: J.
     issue: "2"
     journal: Around Caspar Wessel and the Geometric Representation of Complex Numbers
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Det Kongelige Danske Videnskabernes Selskab
     start: "125"
@@ -1197,7 +1276,8 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: Mathematical Reviews
-    notes: MR1943162 (2003k:01014).
+    notes: "MR1943162 (2003k:01014). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     type: generic
   - authors:
       - family-names: O'Connor
@@ -1213,8 +1293,10 @@ references:
     date-published: 2000-01-01
     year: 2000
     journal: MacTutor History of Mathematics Archive
-    notes: Web page; the bibitem gives no publication year, so the year 2000 is
+    notes: "Web page; the bibitem gives no publication year, so the year 2000 is
       taken from the family record (01-hilbert-polya); accessed 4 November 2026.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     publisher:
       name: University of St Andrews
     type: website
@@ -1230,7 +1312,8 @@ references:
     year: 1989
     issue: "4"
     journal: Physics Today
-    notes: DOI absent from the bibitem; added from Crossref and verified there.
+    notes: "DOI absent from the bibitem; added from Crossref and verified there.
+      Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "9"
     end: "11"
     type: article
@@ -1242,7 +1325,8 @@ references:
       pleraque machinamenta ad usus eximios traducta
     date-published: 1642-01-01
     year: 1642
-    notes: 2 vols., 1641–1642.
+    notes: "2 vols., 1641–1642. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     publisher:
       name: Giovanni Battista Ferroni
     type: book
@@ -1258,6 +1342,8 @@ references:
     date-published: 2026-01-11
     year: 2026
     journal: Antiquus. Viejos inventos
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: website
   - authors:
       - family-names: Niceron
@@ -1265,7 +1351,8 @@ references:
     title: La perspective curieuse
     date-published: 1638-01-01
     year: 1638
-    notes: Published in Paris (1638).
+    notes: "Published in Paris (1638). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     type: book
   - authors:
       - family-names: Reutlinger
@@ -1283,6 +1370,7 @@ references:
     year: 2018
     issue: "4"
     journal: The British Journal for the Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1069"
     end: "1099"
     type: article
@@ -1301,6 +1389,7 @@ references:
     year: 1989
     issue: "2"
     journal: Nuclear Physics B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "481"
     end: "508"
     type: article
@@ -1320,6 +1409,7 @@ references:
     year: 2020
     issue: "08"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "044"
     type: article
     volume: "2020"
@@ -1341,7 +1431,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: arXiv
-    notes: arXiv:1903.11115
+    notes: "arXiv:1903.11115. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Viviani
@@ -1355,7 +1445,8 @@ references:
     journal: Le Opere di Galileo Galilei (Edizione Nazionale, vol. XIX)
     notes: "Written 1654. English trans. in S. Gattei (ed.), On the Life of Galileo:
       Viviani's Historical Account and Other Early Biographies, Princeton
-      University Press, Princeton (2019), pp. 1-93."
+      University Press, Princeton (2019), pp. 1-93. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Barbera
     type: generic
@@ -1374,8 +1465,9 @@ references:
     editors:
       - family-names: Krohn
         given-names: F.
-    notes: Original work written c. 30-15 BC; record describes the 1912 Teubner
-      edition cited.
+    notes: "Original work written c. 30-15 BC; record describes the 1912 Teubner
+      edition cited. Registry check: Crossref, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Teubner
     type: book
@@ -1386,7 +1478,8 @@ references:
     date-published: 1568-01-01
     year: 1568
     edition: "2"
-    notes: "Cited: introduction to painting, ch. I."
+    notes: "Cited: introduction to painting, ch. I. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Giunti
     type: book
@@ -1411,6 +1504,7 @@ references:
       - family-names: Yee
         given-names: J.
     journal: The Routledge Companion to Design Research
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Routledge
     start: "262"
@@ -1422,6 +1516,8 @@ references:
     title: A Color Notation
     date-published: 1905-01-01
     year: 1905
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Geo. H. Ellis Co.
     type: book
@@ -1430,7 +1526,8 @@ references:
     title: Compte rendu de la 8e session
     date-published: 1931-01-01
     year: 1931
-    notes: 8th session, Cambridge (1931).
+    notes: "8th session, Cambridge (1931). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     type: report
   - authors:
       - name: Commission Internationale de l’Éclairage
@@ -1438,7 +1535,8 @@ references:
       Psychometric Color Terms
     date-published: 1978-01-01
     year: 1978
-    notes: Supplement No. 2 to CIE Publication No. 15.
+    notes: "Supplement No. 2 to CIE Publication No. 15. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Commission Internationale de l’Éclairage
     type: report
@@ -1448,6 +1546,8 @@ references:
     title: Sémiologie graphique. Les diagrammes, les réseaux, les cartes
     date-published: 1967-01-01
     year: 1967
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gauthier-Villars and Mouton
     type: book
@@ -1457,6 +1557,8 @@ references:
     title: The Visual Display of Quantitative Information
     date-published: 1983-01-01
     year: 1983
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Graphics Press
     type: book
@@ -1466,6 +1568,8 @@ references:
     title: Exploratory Data Analysis
     date-published: 1977-01-01
     year: 1977
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Addison-Wesley
     type: book
@@ -1482,7 +1586,8 @@ references:
     year: 1976
     issue: "5"
     journal: Journal of Mathematical Physics
-    notes: Two separate papers in one issue; part II has DOI 10.1063/1.522954.
+    notes: "Two separate papers in one issue; part II has DOI 10.1063/1.522954.
+      Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "618"
     end: 628 and 629
     type: article
@@ -1501,8 +1606,9 @@ references:
     url: https://doi.org/10.1093/oso/9780198758914.001.0001
     date-published: 2018-01-01
     year: 2018
-    notes: Cite key says 2017; Oxford University Press published the book on 21
-      February 2018.
+    notes: "Cite key says 2017; Oxford University Press published the book on 21
+      February 2018. Registry check: Crossref, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Oxford University Press
     type: book
@@ -1521,6 +1627,7 @@ references:
     year: 2008
     issue: "5"
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "053515"
     type: article
     volume: "49"
@@ -1541,6 +1648,7 @@ references:
     year: 2007
     issue: "1"
     journal: Communications in Number Theory and Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "236"
     type: article
@@ -1561,6 +1669,7 @@ references:
       - family-names: van Fraassen
         given-names: B. C.
     journal: Current Issues in Quantum Logic
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Plenum
     start: "303"
@@ -1573,6 +1682,8 @@ references:
       Century"
     date-published: 1990-01-01
     year: 1990
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: MIT Press
       city: Cambridge
@@ -1589,6 +1700,7 @@ references:
     year: 2022
     issue: "1"
     journal: Design Issues
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "29"
     end: "38"
     type: article
@@ -1610,6 +1722,7 @@ references:
     year: 1936
     issue: "1"
     journal: Annals of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "116"
     end: "229"
     type: article
@@ -1632,6 +1745,7 @@ references:
     year: 2023
     issue: "02"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "082"
     type: article
     volume: "2023"
@@ -1649,6 +1763,7 @@ references:
     year: 2019
     issue: "5"
     journal: "Journal of Statistical Mechanics: Theory and Experiment"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "054003"
     type: article
     volume: "2019"
@@ -1675,6 +1790,7 @@ references:
     year: 1985
     issue: "17"
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1768"
     end: "1770"
     type: article
@@ -1693,6 +1809,7 @@ references:
     year: 2019
     issue: "10"
     journal: Universe
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "212"
     type: article
     volume: "5"
@@ -1711,6 +1828,7 @@ references:
     year: 1977
     issue: "2"
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "133"
     end: "148"
     type: article
@@ -1730,6 +1848,7 @@ references:
     year: 2001
     issue: "8"
     journal: The American Mathematical Monthly
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "721"
     end: "728"
     type: article
@@ -1741,7 +1860,9 @@ references:
     date-published: 1929-10-26
     year: 1929
     journal: The Saturday Evening Post
-    notes: Interview of Albert Einstein by George Sylvester Viereck.
+    notes: "Interview of Albert Einstein by George Sylvester Viereck. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     start: 17, 117
     type: magazine-article
   - authors:
@@ -1756,6 +1877,7 @@ references:
     year: 2024
     issue: "03"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "077"
     type: article
     volume: "2024"
@@ -1773,7 +1895,7 @@ references:
     date-published: 2001-01-01
     year: 2001
     journal: arXiv
-    notes: arXiv:hep-th/0106109
+    notes: "arXiv:hep-th/0106109. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Le Yaouanc
@@ -1792,8 +1914,9 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: arXiv
-    notes: contribution to the European Strategy for future accelerators;
-      arXiv:2610.31458
+    notes: "contribution to the European Strategy for future accelerators;
+      arXiv:2610.31458. Registry check: DataCite, 2026-12-20; discrepancy
+      reported (CIT-002)."
     type: article
   - authors:
       - family-names: Randall
@@ -1808,6 +1931,7 @@ references:
     date-published: 1999-01-01
     year: 1999
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "3370"
     end: "3373"
     type: article
@@ -1818,6 +1942,8 @@ references:
     title: Alice's Adventures in Wonderland
     date-published: 1865-01-01
     year: 1865
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Macmillan
     type: book
@@ -1827,6 +1953,8 @@ references:
     title: Through the Looking-Glass, and What Alice Found There
     date-published: 1871-01-01
     year: 1871
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Macmillan
     type: book
@@ -1842,6 +1970,8 @@ references:
     title: "Explaining Society: Critical Realism in the Social Sciences"
     date-published: 2002-01-01
     year: 2002
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     type: book
@@ -1858,6 +1988,7 @@ references:
     year: 2017
     issue: "2"
     journal: International Journal of Social Research Methodology
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "181"
     end: "194"
     type: article
@@ -1880,7 +2011,9 @@ references:
       - family-names: Nodelman
         given-names: U.
     journal: The Stanford Encyclopedia of Philosophy
-    notes: Spring 2025 edition; substantive revision of 2 April 2025.
+    notes: "Spring 2025 edition; substantive revision of 2 April 2025. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     type: website
   - authors:
       - family-names: Frigg
@@ -1898,7 +2031,8 @@ references:
       - family-names: Zalta
         given-names: E. N.
     journal: The Stanford Encyclopedia of Philosophy
-    notes: Fall 2012 edition; substantive revision of 25 June 2012.
+    notes: "Fall 2012 edition; substantive revision of 25 June 2012. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     type: website
   - authors:
       - family-names: Kant
@@ -1908,7 +2042,8 @@ references:
     date-published: 1783-01-01
     year: 1783
     notes: "English translation by G. Hatfield: Prolegomena to Any Future
-      Metaphysics (Cambridge University Press, 2004)"
+      Metaphysics (Cambridge University Press, 2004). Registry check: Crossref
+      and DataCite, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Hartknoch
     type: book
@@ -1918,6 +2053,8 @@ references:
     title: "Culture and Agency: The Place of Culture in Social Theory"
     date-published: 1988-01-01
     year: 1988
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -1934,6 +2071,7 @@ references:
     url: https://doi.org/10.4324/9780203195390
     date-published: 1997-01-01
     year: 1997
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Routledge
     type: book
@@ -1943,6 +2081,8 @@ references:
     title: "The Conduct of Inquiry: Methodology for Behavioral Science"
     date-published: 1964-01-01
     year: 1964
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Chandler
     type: book
@@ -1952,6 +2092,8 @@ references:
     title: "The Psychology of Science: A Reconnaissance"
     date-published: 1966-01-01
     year: 1966
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Harper & Row
     type: book
@@ -1971,7 +2113,8 @@ references:
     date-published: 2008-01-01
     year: 2008
     journal: Nature Precedings
-    notes: Preprint
+    notes: "Preprint. Registry check: Crossref, 2026-12-20; discrepancy reported
+      (CIT-002)."
     type: article
   - authors:
       - family-names: MacKie
@@ -1988,6 +2131,7 @@ references:
     year: 2012
     issue: 1-2
     journal: Culture and Cosmos
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "89"
     end: "107"
     type: article
@@ -2003,6 +2147,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: International Journal of Metrology and Quality Engineering
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "5"
     type: article
     volume: "10"
@@ -2018,6 +2163,7 @@ references:
     year: 2022
     issue: "386"
     journal: Antiquity
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "319"
     end: "335"
     type: article
@@ -2039,6 +2185,7 @@ references:
     year: 2023
     issue: "393"
     journal: Antiquity
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "745"
     end: "751"
     type: article
@@ -2056,6 +2203,7 @@ references:
     year: 2018
     issue: "1"
     journal: Zeitschrift der Deutschen Morgenländischen Gesellschaft
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "15"
     end: "40"
     type: article
@@ -2071,8 +2219,9 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: "Culture and Cognition: Essays in Honor of Peter Damerow"
-    notes: Chapter 5; Max Planck Research Library for the History and Development of
-      Knowledge, Proceedings 11.
+    notes: "Chapter 5; Max Planck Research Library for the History and Development
+      of Knowledge, Proceedings 11. Registry check: Crossref, 2026-12-20;
+      discrepancy reported (CIT-002)."
     publisher:
       name: Edition Open Access
     type: generic
@@ -2090,7 +2239,8 @@ references:
       - family-names: Zalta
         given-names: Edward N.
     journal: The Stanford Encyclopedia of Philosophy
-    notes: Summer 2017 edition.
+    notes: "Summer 2017 edition. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     type: website
   - authors:
       - family-names: Anninos
@@ -2104,6 +2254,7 @@ references:
     year: 2009
     issue: "09"
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "075"
     type: article
     volume: "2009"
@@ -2119,6 +2270,7 @@ references:
     year: 1960
     issue: "1"
     journal: The Annals of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "20"
     end: "104"
     type: article
@@ -2134,6 +2286,7 @@ references:
     date-published: 1878-01-01
     year: 1878
     journal: Journal für die reine und angewandte Mathematik
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1"
     end: "63"
     type: article
@@ -2152,6 +2305,7 @@ references:
     year: 1987
     issue: "2"
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "191"
     end: "194"
     type: article
@@ -2175,6 +2329,7 @@ references:
       - family-names: Georgescu
         given-names: V.
     journal: Conformal Invariance and String Theory
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Academic Press
     start: "293"
@@ -2196,6 +2351,8 @@ references:
       - family-names: Wiles
         given-names: A.
     journal: The Millennium Prize Problems
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Clay Mathematics Institute and American Mathematical Society
     start: "129"
@@ -2211,7 +2368,9 @@ references:
     url: https://alpo.ge/remark.pdf
     date-published: 2026-11-20
     year: 2026
-    notes: Personal announcement of 20 November 2026; title supplied editorially.
+    notes: "Personal announcement of 20 November 2026; title supplied editorially.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: website
   - authors:
       - name: Lean FRO
@@ -2223,7 +2382,8 @@ references:
     url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
     date-published: 2026-01-01
     year: 2026
-    notes: Joint statement, 21 November 2026
+    notes: "Joint statement, 21 November 2026. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     type: website
   - authors:
       - family-names: Penrose
@@ -2236,7 +2396,8 @@ references:
     date-published: 2020-12-08
     year: 2020
     data-type: Nobel Lecture
-    notes: Nobel Lecture, 8 December 2020.
+    notes: "Nobel Lecture, 8 December 2020. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     publisher:
       name: The Nobel Foundation
     start: "58"
@@ -2254,7 +2415,8 @@ references:
     year: 2020
     medium: Podcast
     journal: Lex Fridman Podcast
-    notes: Episode 85; the quoted passage runs 01:16:34–01:17:43.
+    notes: "Episode 85; the quoted passage runs 01:16:34–01:17:43. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     number: "85"
     type: film-broadcast
   - authors:
@@ -2280,6 +2442,7 @@ references:
     year: 2015
     issue: "2"
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "637"
     end: "701"
     type: article
@@ -2291,6 +2454,8 @@ references:
       genres de substances crystallisées
     date-published: 1784-01-01
     year: 1784
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Gogué et Née de la Rochelle
     type: book
@@ -2306,9 +2471,10 @@ references:
     date-published: 1990-01-01
     year: 1990
     journal: Number Theory and Physics
-    notes: Family record's DOI 10.1007/978-3-642-75405-0_3 resolves to Ooguri,
+    notes: "Family record's DOI 10.1007/978-3-642-75405-0_3 resolves to Ooguri,
       'Conformal Field Theory on a Riemann Surface', pp. 33-43 (wrong article);
-      replaced with the Crossref-verified DOI of this chapter.
+      replaced with the Crossref-verified DOI of this chapter. Registry check:
+      Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "276"
@@ -2327,6 +2493,7 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "044031"
     type: article
     volume: "91"
@@ -2336,7 +2503,8 @@ references:
     title: Sur les courbes algébriques et les variétés qui s'en déduisent
     date-published: 1948-01-01
     year: 1948
-    notes: Actualités scientifiques et industrielles, no. 1041.
+    notes: "Actualités scientifiques et industrielles, no. 1041. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Hermann
     type: book
@@ -2352,7 +2520,8 @@ references:
     url: https://doi.org/10.1093/actrade/9780198720683.book.1
     date-published: 1983-01-01
     year: 1983
-    notes: Cited by Bekker numbers.
+    notes: "Cited by Bekker numbers. Registry check: Crossref, 2026-12-20;
+      discrepancy reported (CIT-002)."
     publisher:
       name: Clarendon Press
     translators:
@@ -2371,6 +2540,7 @@ references:
     year: 1998
     issue: "3"
     journal: Archive for History of Exact Sciences
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "221"
     end: "278"
     type: article
@@ -2381,6 +2551,8 @@ references:
     title: Introductio in analysin infinitorum
     date-published: 1748-01-01
     year: 1748
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: book
     volume: "1"
   - authors:
@@ -2396,6 +2568,7 @@ references:
     year: 1672
     issue: "80"
     journal: Philosophical Transactions of the Royal Society
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "3075"
     end: "3087"
     type: article
@@ -2414,6 +2587,7 @@ references:
     url: https://doi.org/10.5479/sil.302475.39088000644674
     date-published: 1704-01-01
     year: 1704
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Smith and Walford
     type: book
@@ -2428,6 +2602,7 @@ references:
       Mathematics"
     date-published: 2007-01-01
     year: 2007
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Birkhäuser
     type: book
@@ -2443,6 +2618,7 @@ references:
     year: 1976
     issue: "3"
     journal: History of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "149"
     end: "195"
     type: article
@@ -2453,6 +2629,8 @@ references:
     title: Le degré zéro de l'écriture
     date-published: 1953-01-01
     year: 1953
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Seuil
     type: book
@@ -2465,7 +2643,8 @@ references:
     journal: Radical Philosophy
     notes: "Reprinted in M. Archer, R. Bhaskar, A. Collier, T. Lawson and A. Norrie
       (eds.), Critical Realism: Essential Readings, Routledge, London (1998),
-      ch. 5."
+      ch. 5. Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "6"
     end: "15"
     type: article
@@ -2484,6 +2663,7 @@ references:
     date-published: 2014-01-01
     year: 2014
     thesis-type: PhD thesis
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     institution:
       name: University of Sydney
     type: thesis
@@ -2499,6 +2679,7 @@ references:
     title: "Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity"
     date-published: 2025-01-01
     year: 2025
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Oxford University Press
     type: book
@@ -2514,6 +2695,7 @@ references:
     year: 2015
     issue: "2"
     journal: Journal of Critical Realism
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "137"
     end: "163"
     type: article
@@ -2529,7 +2711,8 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Studies in History and Philosophy of Modern Physics
-    notes: Online-first 2016 (reflected in the DOI suffix); volume 57 published 2017.
+    notes: "Online-first 2016 (reflected in the DOI suffix); volume 57 published
+      2017. Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "7"
     type: article
@@ -2546,6 +2729,7 @@ references:
     year: 1958
     issue: "3"
     journal: Journal of the History of Ideas
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "411"
     end: "414"
     type: article
@@ -2572,6 +2756,7 @@ references:
     date-published: 2020-01-01
     year: 2020
     journal: "Proceedings of the Design Society: DESIGN Conference"
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1687"
     end: "1696"
     type: conference-paper
@@ -2601,7 +2786,8 @@ references:
         given-names: A.
     journal: 3rd International Conference on Integration of Design, Engineering and
       Management for Innovation (IDEMI 2013)
-    notes: Conference held in Porto (2013).
+    notes: "Conference held in Porto (2013). Registry check: Crossref and DataCite,
+      2026-12-20; discrepancy reported (CIT-002)."
     type: conference-paper
   - authors:
       - family-names: Ries
@@ -2610,6 +2796,8 @@ references:
       Create Radically Successful Businesses"
     date-published: 2011-01-01
     year: 2011
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Crown Business
     type: book
@@ -2625,7 +2813,8 @@ references:
     year: 2020
     issue: "3"
     journal: The British Journal for the Philosophy of Science
-    notes: Cite key year 2020 is the volume year; first published online in 2019.
+    notes: "Cite key year 2020 is the volume year; first published online in 2019.
+      Registry check: Crossref, 2026-12-20; fields match."
     start: "1013"
     end: "1041"
     type: article
@@ -2644,7 +2833,7 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: arXiv
-    notes: arXiv:hep-th/0302219
+    notes: "arXiv:hep-th/0302219. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Desargues
@@ -2653,7 +2842,8 @@ references:
       avec un plan
     date-published: 1639-01-01
     year: 1639
-    notes: Published in Paris (1639).
+    notes: "Published in Paris (1639). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     type: book
   - authors:
       - family-names: Poncelet
@@ -2661,6 +2851,8 @@ references:
     title: Traité des propriétés projectives des figures
     date-published: 1822-01-01
     year: 1822
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Bachelier
     type: book
@@ -2671,7 +2863,8 @@ references:
       République
     date-published: 1799-01-01
     year: 1799
-    notes: Dated an VII of the French Republic (1799).
+    notes: "Dated an VII of the French Republic (1799). Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Baudouin
     type: book
@@ -2682,6 +2875,8 @@ references:
     date-published: 1822-01-01
     year: 1822
     journal: Transactions of the Cambridge Philosophical Society
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "1"
     end: "19"
     type: article
@@ -2709,6 +2904,7 @@ references:
       - family-names: Leifer
         given-names: Larry
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
       city: Berlin
@@ -2729,6 +2925,8 @@ references:
       - family-names: Uebernickel
         given-names: F.
     journal: "Design Thinking for Innovation: Research and Practice"
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Springer
     start: ix
@@ -2754,6 +2952,7 @@ references:
       - family-names: Uebernickel
         given-names: F.
     journal: "Design Thinking for Innovation: Research and Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "3"
@@ -2779,8 +2978,8 @@ references:
       - family-names: Leifer
         given-names: L.
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
-    notes: Crossref deposits the chapter in 2011; the volume is cited as 2012 per
-      the bibitem.
+    notes: "Crossref deposits the chapter in 2011; the volume is cited as 2012 per
+      the bibitem. Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "1"
@@ -2804,6 +3003,7 @@ references:
       - family-names: Uebernickel
         given-names: Falk
     journal: "Design Thinking for Innovation: Research and Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "67"
@@ -2825,6 +3025,7 @@ references:
       - family-names: Uebernickel
         given-names: F.
     journal: "Design Thinking for Innovation: Research and Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "193"
@@ -2848,6 +3049,7 @@ references:
       - family-names: Lubart
         given-names: T.
     journal: Creativity, Design Thinking and Interdisciplinarity
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "53"
@@ -2871,6 +3073,7 @@ references:
       - family-names: Lubart
         given-names: T.
     journal: Creativity, Design Thinking and Interdisciplinarity
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "135"
@@ -2901,8 +3104,8 @@ references:
       - family-names: Leifer
         given-names: L.
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
-    notes: Crossref deposits the chapter in 2011; the volume is cited as 2012 per
-      the bibitem.
+    notes: "Crossref deposits the chapter in 2011; the volume is cited as 2012 per
+      the bibitem. Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "229"
@@ -2925,6 +3128,7 @@ references:
       - family-names: Uebernickel
         given-names: F.
     journal: "Design Thinking for Innovation: Research and Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "25"
@@ -2948,6 +3152,7 @@ references:
       - family-names: Lubart
         given-names: T.
     journal: Creativity, Design Thinking and Interdisciplinarity
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "3"
@@ -2965,6 +3170,7 @@ references:
     year: 1982
     issue: "4"
     journal: Design Studies
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "221"
     end: "227"
     type: article
@@ -2981,6 +3187,7 @@ references:
     year: 1992
     issue: "2"
     journal: Design Issues
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "5"
     end: "21"
     type: article
@@ -2999,6 +3206,7 @@ references:
     year: 1973
     issue: "2"
     journal: Policy Sciences
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "155"
     end: "169"
     type: article
@@ -3029,6 +3237,7 @@ references:
       - family-names: Leifer
         given-names: Larry
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
       city: Berlin
@@ -3064,6 +3273,7 @@ references:
       - family-names: Leifer
         given-names: Larry
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
       city: Berlin
@@ -3094,6 +3304,7 @@ references:
       - family-names: Leifer
         given-names: Larry
     journal: "Design Thinking Research: Studying Co-Creation in Practice"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
       city: Berlin
@@ -3110,7 +3321,8 @@ references:
       - family-names: Dressler
         given-names: I.
     title: The Lifetime of a Superposition as the Clock of a Level
-    notes: In preparation.
+    notes: "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no
+      DOI record (negative title search)."
     type: historical-work
   - authors:
       - family-names: González
@@ -3123,7 +3335,8 @@ references:
         given-names: I.
     title: "The Holographic Celestial Palace: Between Palatial Twistor Theory,
       Celestial Holography and the 𝔽₁ Programme"
-    notes: In preparation.
+    notes: "In preparation. Registry check: Crossref and DataCite, 2026-12-20; no
+      DOI record (negative title search)."
     type: historical-work
   - authors:
       - family-names: Penrose
@@ -3136,6 +3349,7 @@ references:
     date-published: 1996-01-01
     year: 1996
     journal: General Relativity and Gravitation
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "581"
     end: "600"
     type: article
@@ -3151,6 +3365,7 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: Philosophical Transactions of the Royal Society A
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "20140237"
     type: article
     volume: "373"
@@ -3167,6 +3382,7 @@ references:
     date-published: 2024-01-01
     year: 2024
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "221602"
     type: article
     volume: "132"

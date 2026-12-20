@@ -107,3 +107,4 @@ evidence and the method.>
 | `MRG-001` | Conversion of the delivered `article` manuscript to the family's `amsart` and biblatex shape | applied | 2026-12-06 | [20261206_MRG-001_class_and_bibliography_conversion.md](20261206_MRG-001_class_and_bibliography_conversion.md) |
 | `PEND-001` | Wave status of this repository: closed, open, blocked | live list | 2026-12-17 | [20261206_PEND-001_wave_status.md](20261206_PEND-001_wave_status.md) |
 | `HAND-001` | Handoff: the real changes in the repository and the decisions still open for the principal author | current | 2026-12-17 | [20261206_HAND-001_handoff.md](20261206_HAND-001_handoff.md) |
+| `CIT-002` | Registry verification of the 185 records: the propagation wave's live pass and its 42 findings | applied | 2026-12-20 | [20261220_CIT-002_registry_verification_propagation.md](20261220_CIT-002_registry_verification_propagation.md) |
