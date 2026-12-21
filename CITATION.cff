@@ -119,20 +119,20 @@ references:
       name: ENPEG “La Esmeralda”
     type: thesis
   - authors:
-      - family-names: González
-        given-names: J.
-      - family-names: García
-        given-names: L.
-      - family-names: González
-        given-names: V.
-      - family-names: Dressler
-        given-names: I.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.21681394
     identifiers:
       - type: doi
         value: 10.5281/zenodo.21681394
-    title: Simultaneous identities of the golden ratio and Euler's identity,
-      formally verified in Lean 4 over the known Mersenne prime exponents
+    title: Simultaneous identities of the golden ratio and Euler's identity over the
+      known Mersenne prime exponents
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
@@ -142,14 +142,14 @@ references:
       name: Preprint, Zenodo
     type: article
   - authors:
-      - family-names: González
-        given-names: J.
-      - family-names: García
-        given-names: L.
-      - family-names: González
-        given-names: V.
-      - family-names: Dressler
-        given-names: I.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.17619486
     identifiers:
       - type: doi
@@ -165,14 +165,14 @@ references:
       name: Preprint, Zenodo
     type: article
   - authors:
-      - family-names: González
-        given-names: J.
-      - family-names: García
-        given-names: L.
-      - family-names: González
-        given-names: V.
-      - family-names: Dressler
-        given-names: I.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.24815812
     identifiers:
       - type: doi
@@ -213,14 +213,14 @@ references:
       name: Zenodo
     type: article
   - authors:
-      - family-names: González
-        given-names: J.
-      - family-names: García
-        given-names: L.
-      - family-names: González
-        given-names: V.
-      - family-names: Dressler
-        given-names: I.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.24772101
     identifiers:
       - type: doi
@@ -3032,8 +3032,8 @@ references:
     end: "219"
     type: generic
   - authors:
-      - family-names: Thompson Klein
-        given-names: J.
+      - family-names: Klein
+        given-names: Julie Thompson
     doi: 10.1007/978-981-10-7524-7_4
     identifiers:
       - type: doi

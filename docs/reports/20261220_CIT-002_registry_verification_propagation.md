@@ -121,3 +121,41 @@ the process treats as a material difference in its own right.
   family-wide.
 - `08-sp-clock` `docs/reports/20261220_CIT-002_61_record_registry_verification.md`
   — the first application of the process.
+
+
+---
+
+## Addendum (2026-12-21) — MATERIAL fixes applied
+
+Applied on branch `wave/cit-material` under the operator's ruling on the
+triage `CIT_TRIAGE_20261221`: every MATERIAL row of that triage is applied,
+the `type` rows included at the triage's medium confidence, one rejection
+noted below. The rows of this report stay untouched as the snapshot of the
+pass; this section records the settlement.
+
+| key | field | before | after | authority |
+|---|---|---|---|---|
+| `art5` | title | `Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents` | `Simultaneous identities of the golden ratio and Euler's identity over the known Mersenne prime exponents` | DataCite 10.5281/zenodo.21681394 + `04-mersenne-cr` `package.json` description |
+| `art5` | author | González, J.; García, L.; González, V.; Dressler, I. (split surnames, reordered) | González García, Jorge Armando; González García, Víctor Manuel; Dressler Pérez, Itzel Marion; García Ordóñez, Luz María | DataCite 10.5281/zenodo.21681394 |
+| `art6` | author | same four split surnames | same four compound surnames, deposit order | DataCite 10.5281/zenodo.17619486 |
+| `art7` | author | same four split surnames | same four compound surnames, deposit order | DataCite 10.5281/zenodo.24815812 |
+| `art9` | author | same four split surnames | same four compound surnames, deposit order | DataCite 10.5281/zenodo.24772101 |
+| `thompsonklein2017` | author | family `Thompson Klein`, given `J.` | family `Klein`, given `Julie Thompson` | Crossref 10.1007/978-981-10-7524-7_4 (medium) |
+
+**Operator rejection applied:** the triage's `art6` row also proposed adding the
+deposit's fifth creator `Moreno, M.`; the operator ruled that Moreno, M. belongs
+only to article `01` of this repository's set and is **not** part of the others,
+so that part of the finding is dropped and `art6` carries the same four compound
+creators as `art5`, `art7` and `art9`. The compound-surname corrections
+themselves stand and are applied. Nothing else in `07` was touched — in
+particular `scripts/shared-files.json` and `scripts/tasks/witness-inventory.ts`
+carry another session's in-flight work and were left alone and unstaged.
+
+Derived artifacts were regenerated with `pnpm run metadata`
+(`src/bibliography.bib` and `CITATION.cff` follow the records; `.zenodo.json`
+moves only in the reference and related-identifier lines these records drive
+and is byte-identical across regeneration runs). Gates after the edit:
+`csl:check`, `csl:verify`, `selfcitations:check`, `preprint-notes:check`
+(where the repository carries it), `type-check`, `test:build` and the full
+`validate`. Nothing was pushed; the work is a local `--no-ff` merge of
+`wave/cit-material`.
