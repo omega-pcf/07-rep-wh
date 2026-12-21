@@ -1,0 +1,156 @@
+{
+ "counts": {
+  "equations": 5,
+  "imported": 0,
+  "nodes": 5,
+  "own": 0,
+  "per_state": {
+   "abierto": 0,
+   "lean": 0,
+   "literatura": 0,
+   "numerico": 0,
+   "sin_declarar": 5
+  },
+  "sin_declarar": 5,
+  "sin_etiqueta": 0,
+  "statements": 0
+ },
+ "header": {
+  "generated_by": "scripts/generate/claims.py@1.0.0",
+  "inputs": {
+   "main.tex": "3fce0c40c47578af00c00a8adb0f4b76e8c359a1c2b7ff054b4ffe1679dbbe69",
+   "package.json": "1a7faa60dc67faa613942120b5170824d685e37aea659b1ff7f39237a9b2ece0"
+  },
+  "schema": "omega-pcf/claims@1"
+ },
+ "nodes": [
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:frobenius",
+   "extracto": "\\mathrm{Frob}_p(a)\\equiv a^{p}\\pmod{p\\,\\mathbb{Z}[\\varphi]},\\quad p\\neq5,\\qquad L(1,\\chi_5)=\\frac{2\\log\\varphi}{\\sqrt5},",
+   "id": "07-rep-wh:eq:frobenius",
+   "localizacion": {
+    "archivo": "main.tex",
+    "lineas": [
+     447,
+     449
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:cw",
+   "extracto": "\\Omega(\\tau)=\\tfrac12e^{i\\tau\\log\\varphi},\\qquad \\frac{1}{4G_N}=|\\Omega|=\\tfrac12,\\qquad S(\\sigma)=\\pi\\varphi^{\\sigma},\\qquad \\delta Q=T\\,\\delta S .",
+   "id": "07-rep-wh:eq:cw",
+   "localizacion": {
+    "archivo": "main.tex",
+    "lineas": [
+     453,
+     455
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:result",
+   "extracto": "\\mathbb{Z}[\\varphi]/\\sqrt5,\\qquad A(\\varphi^{n})=e^{-\\pi\\varphi^{-2n}}>\\tfrac12\\iff\\pi\\varphi^{-2n}<\\log2,\\qquad S(\\sigma)=M_{\\rm PCF}\\,\\varepsilon(\\sigma).",
+   "id": "07-rep-wh:eq:result",
+   "localizacion": {
+    "archivo": "main.tex",
+    "lineas": [
+     505,
+     507
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:difraccion",
+   "extracto": "\\begin{gathered} k=\\frac{m+n\\varphi}{\\sqrt5}\\in\\tfrac{1}{\\sqrt5}\\,\\mathbb{Z}[\\varphi]=\\mathbb{Z}[\\varphi]^{\\vee},\\qquad I(k)=\\left(\\frac{\\sin(\\pi\\varphi k^{\\star})}{\\pi\\varphi k^{\\star}}\\right)^{2},\\q",
+   "id": "07-rep-wh:eq:difraccion",
+   "localizacion": {
+    "archivo": "main.tex",
+    "lineas": [
+     511,
+     517
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:adelic",
+   "extracto": "\\varphi=2\\cos\\tfrac{\\pi}{5}=\\zeta_{10}+\\zeta_{10}^{-1},\\qquad \\varphi=\\omega_p\\,u_p\\ \\ (p\\neq5),\\qquad \\varphi^{n}\\cdot\\varphi^{-n}\\cdot\\prod_{p}\\bigl|\\varphi^{n}\\bigr|_{p}=1.",
+   "id": "07-rep-wh:eq:adelic",
+   "localizacion": {
+    "archivo": "main.tex",
+    "lineas": [
+     521,
+     523
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  }
+ ],
+ "repository": "07-rep-wh",
+ "root": "main.tex",
+ "sin_etiqueta": []
+}
