@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.5.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.4.0...v0.5.0) (2026-12-22)
+
+### Features
+
+* **build:** propagate F4+F5 (multi-artifact build) and the merged ∞ citation emitter ([cdeb246](https://github.com/omega-pcf/07-rep-wh/commit/cdeb246afd0482da27c8ba3a49d012330705bbd7))
+* **citation:** word the CFF message for both audiences, skip verify:py without tests/ ([79d7684](https://github.com/omega-pcf/07-rep-wh/commit/79d7684e6300f1fa8532be8c38b04e9a450d675d))
+* **claims:** count the Spanish statement kinds (SPEC-001 §2) ([135b059](https://github.com/omega-pcf/07-rep-wh/commit/135b059b829c7484fbda79101e418253e1511d68))
+* **claims:** emit omega-pcf/claims@1 from our own sources (SPEC-002 §7) ([25fc68c](https://github.com/omega-pcf/07-rep-wh/commit/25fc68cf3e08cdbd1f7874fb4aca748629ed38ad))
+* **deposit:** versioned Dataverse records with an explicit subject (SPEC-006 §10.6) ([69ce243](https://github.com/omega-pcf/07-rep-wh/commit/69ce243dddc3f26737909e91e122c374309bacb1))
+* **metadata:** emit the preprint preferred-citation (R1, DEC-002 Q5) ([6679799](https://github.com/omega-pcf/07-rep-wh/commit/66797997b71f9c5edc0f6b3d322d977d08ac0c9b))
+* **paper:** land the principal author's round ([f0b5e93](https://github.com/omega-pcf/07-rep-wh/commit/f0b5e9316bb600ff13e898d8987f534de1edfad2))
+
+### Bug Fixes
+
+* **build:** fail fast on a missing Docker client; byte-identity asserts by digest ([2d3422d](https://github.com/omega-pcf/07-rep-wh/commit/2d3422d8c4b4ed792be0f12327f97b761e25a8d5))
+* **citation:** apply the MATERIAL registry fixes (CIT-002, triage 2026-12-21) ([d6d1459](https://github.com/omega-pcf/07-rep-wh/commit/d6d145927183df4fc097305055e26b3afc05a8f6))
+* **citation:** carry the registry verification gate and its evidence ([15b27d5](https://github.com/omega-pcf/07-rep-wh/commit/15b27d5490a865361e820f5d7b7ba3fe072835a0))
+* **citations:** carry free-text payload verbatim into the .bib (08 68f2e07) ([2231c67](https://github.com/omega-pcf/07-rep-wh/commit/2231c672ad8761f56f67f5c7755a1061cc2dc4ec))
+* **citations:** keep biblatex's protective brace group on literal-list fields ([21a4e37](https://github.com/omega-pcf/07-rep-wh/commit/21a4e37cc4408fda3db816cdc3b433f151838641))
+* **metadata:** print the page-1 Received only while metadata.receivedDate is non-blank ([897fbef](https://github.com/omega-pcf/07-rep-wh/commit/897fbefa6005340f8075d93d42946b88837f5250))
+* **metadata:** propagate DEC-002 (08 eb52c9d..36de36b) ([d4f24e4](https://github.com/omega-pcf/07-rep-wh/commit/d4f24e47884bf2c90ca726671afa8f935fbaca69))
+* **metadata:** sync the abstract to the manuscript's twelve works ([660793c](https://github.com/omega-pcf/07-rep-wh/commit/660793c97e28b5503d51aff140bf8ddbf8f12744))
+* **witness:** port the census span exclusion and refresh the manifest sha ([eb69daa](https://github.com/omega-pcf/07-rep-wh/commit/eb69daafea71425d50078f959c64cc167ddf7073))
+
 ## [0.4.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.3.2...v0.4.0) (2026-12-10)
 
 ### Features
