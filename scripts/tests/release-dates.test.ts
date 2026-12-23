@@ -30,7 +30,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from 'os';
 import { join } from 'path';
 import { MetadataPipeline, assembleReleaseMetadata } from '../tasks/citation.js';
-import { nextDateReleased } from '../tasks/release-date.js';
+import { nextDateReleased, reseedReleaseDateConstant } from '../tasks/release-date.js';
 import { formatCivilDate } from '../utils/builddate.js';
 import { isoAtUtc, releaseDateUtc } from '../release.js';
 
@@ -263,4 +263,35 @@ test('(4) the release writer stamps the UTC date of SOURCE_DATE_EPOCH', () => {
   const declared = (JSON.parse(pkgJson) as { metadata: { dateReleased: string } }).metadata.dateReleased;
   assert.match(declared, /^\d{4}-\d{2}-\d{2}$/);
   assert.equal(declared, DATE_RELEASED_DAY, 'seeded with the declared release date (DEC-002)');
+});
+
+test('(5) the release writer upserts DATE_RELEASED_DAY in the file that pins it', () => {
+  const sample = [
+    "/** The static Received date of this repository. */",
+    "const FIRST_DEPOSIT_DAY = '2026-12-07';",
+    "/** The declared release date: the value `metadata.dateReleased` must carry. */",
+    "const DATE_RELEASED_DAY = '2026-12-09';",
+    '',
+  ].join('\n');
+
+  const reseeded = reseedReleaseDateConstant(sample, '2026-12-23');
+  assert.equal(reseeded.changed, true, 'a stale constant is rewritten');
+  assert.match(reseeded.source, /^const DATE_RELEASED_DAY = '2026-12-23';$/m);
+  assert.match(reseeded.source, /^const FIRST_DEPOSIT_DAY = '2026-12-07';$/m, 'sibling constants are untouched');
+
+  const again = reseedReleaseDateConstant(reseeded.source, '2026-12-23');
+  assert.equal(again.changed, false, 'reseeding the declared date is a no-op');
+  assert.equal(again.source, reseeded.source, 'byte-identical on a no-op');
+
+  const untouched = reseedReleaseDateConstant('const OTHER = 1;\n', '2026-12-23');
+  assert.equal(untouched.changed, false, 'a test without the constant is left alone');
+  assert.equal(untouched.source, 'const OTHER = 1;\n');
+});
+
+test("(6) this repository's constant is one the writer's upsert still targets", () => {
+  const source = repoFile('scripts/tests/release-dates.test.ts');
+  const match = /^const DATE_RELEASED_DAY = '([^']+)';$/m.exec(source);
+  assert.ok(match, 'DATE_RELEASED_DAY is declared on its own line, single-quoted');
+  const declared = (JSON.parse(repoFile('package.json')) as { metadata: { dateReleased: string } }).metadata.dateReleased;
+  assert.equal(match![1], declared, 'the line the release writer rewrites carries the declared date');
 });
