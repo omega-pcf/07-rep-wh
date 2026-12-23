@@ -28,6 +28,15 @@ drivers; the third is a delivered asset with no script.
      unpinned).
 - An author assert that fails is reported with its traceback by `main.py`
   (exit 1); no assert was rewritten to make a run pass.
+- **Freshness stamp.** `scripts/figures/.freshness.json` records the
+  sha256 of everything that can change a render — every `*.py` under
+  `scripts/figures/`, plus `pyproject.toml` and `uv.lock` — and of every
+  file in `images/`. A run whose stamp still matches prints
+  `✓ Figures are up to date` and returns without drawing, which takes the
+  ≈9-minute `background` render out of `build:full` and `release`;
+  editing a source or a figure, or passing `--force`, invalidates it,
+  `--check` reports freshness without generating anything, and the stamp
+  is rewritten only after a successful run.
 
 ## Determinism — one module owns the pins
 
@@ -126,3 +135,21 @@ no conversion step:
 If the plate ever has to be re-rendered, that is a `fix(figures)` event
 with the converter pinned and its output compared against this asset, not
 a step of `generate:figures`.
+
+## The ultrametric figure (Figure 6) — inline, not generated
+
+The second provenance round (`261217-rep-wp`) ships
+`figura6_arbol_ultrametrico.py`, which its own `LEEME.txt` describes as
+the generator of `fig_holly_en.tex` — *"Figura 6, TikZ; ya va incluida
+dentro del .tex"* — and `main.tex` inlines exactly that TikZ for
+`fig:holly`. By decision of 2026-12-22 the script is **not** registered:
+the figure is part of the manuscript, deterministic as committed, and
+splitting the text into `\input`s would add a build step for a figure
+that does not change. Nothing of the round is copied into the tree; the
+round stays reconstructible from its archive by sha256:
+
+| File | sha256 |
+|---|---|
+| `build_articulo_presentacion_v1_en.zip` | `5215cb5cfcc8976f27528df3bab71a1e8e8d2b07e906351b87e04cf076adfe46` |
+| `figura6_arbol_ultrametrico.py` | `5cd8db17c092ea0ea6b5d505afba0794cb8f8f0d0f697193e63022f1abc0a224` |
+| `articulo_presentacion_v1_en.tex` | `e87b5dba5c6330fac1a78b793ff3c601b644598eb7730b964e26347d9a43148a` |
