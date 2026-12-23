@@ -5,17 +5,16 @@
 | **id** | `PEND-001` |
 | **title** | Wave status of this repository: closed, open, blocked |
 | **status** | live list |
-| **date** | 2026-12-17 |
-| **version** | 1.1 |
+| **date** | 2026-12-22 |
+| **version** | 1.2 |
 
 Living list — updated in place as waves close; dated reports elsewhere are
 snapshots.
 
-State of 2026-12-17, reconstructed from the tree: clean, `validate` 0
-(45/45 — `identity-parity` and `bibliography-fidelity` included), tag
-`v0.4.0` (2026-12-09) does **not** contain the principal author's round —
-`f0b5e93` and its twelve follow-ups sit after it — and three commits are
-unpushed (`897fbef`, `ab46e7a`, `60857bd`).
+State of 2026-12-22, reconstructed from the tree: `v0.5.0` released and
+pushed (`ahead=0`), `validate` green, the principal author's round and the
+waves that followed it all inside the tag, and Zenodo carrying the
+twelve-works abstract under concept `10.5281/zenodo.24948556`.
 
 ## Closed
 
@@ -38,6 +37,9 @@ unpushed (`897fbef`, `ab46e7a`, `60857bd`).
 | DEC-002 propagated from `08` | `d4f24e4` |
 | **The `∞` of the PRL title is no longer dropped by the `.bib` emitter**: free-text payload carried verbatim, the F4/F5 emitter, protective brace groups on literal-list fields; the render reads `w₁₊∞ algebra …` and a regression test (`bibliography-fidelity`) now pins it | `2231c67`, `7857bdb`, `cdeb246` / `96433ec`, `21a4e37` / `bc93d43` |
 | Page-1 `Received:` printed only while `metadata.receivedDate` is non-blank | `897fbef`, `ab46e7a`, `60857bd` |
+| **`\subjclass[2020]`** — added between `\keywords` and `\maketitle` as `Primary 81T35, 83C45, 11M26; Secondary 68V20`; every code verified against the AMS MSC2020 database, and `81T60` discarded because it is supersymmetric quantum mechanics, not quantum gravity | decision 2026-12-22, `feat(paper)` |
+| **The `fig_background` plate** — ruling: keep the pipeline's render; the delivered plate stays in the round archive by sha (`RND-001`) and the font-metric difference stays in the `docs/figures.md` ledger | decision 2026-12-22 |
+| **`figura6_arbol_ultrametrico.py`** — not registered: the round's generator emits `fig_holly_en.tex`, the TikZ of Figure 6 that `main.tex` already inlines, so the figure stays inline (deterministic, no extra build step) | decision 2026-12-22 |
 
 ## Blocked — none as of 2026-12-17
 
