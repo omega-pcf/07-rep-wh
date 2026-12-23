@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.5.0...v0.6.0) (2026-12-23)
+
+### Features
+
+* **figures:** skip regeneration while the freshness stamp matches ([13546b4](https://github.com/omega-pcf/07-rep-wh/commit/13546b48cdc2e8b74ddedf1e68f95ab773ebe79f))
+* **paper:** add the MSC 2020 classification ([edd03a0](https://github.com/omega-pcf/07-rep-wh/commit/edd03a0d0ee09c3bb0591817aa0c95f9946a5167))
+
+### Bug Fixes
+
+* **tests:** reseed the declared release date for v0.5.0 ([fd7ad7b](https://github.com/omega-pcf/07-rep-wh/commit/fd7ad7be120c0e51ff4cca938fba0a741d56a932))
+
 ## [0.5.0](https://github.com/omega-pcf/07-rep-wh/compare/v0.4.0...v0.5.0) (2026-12-22)
 
 ### Features
